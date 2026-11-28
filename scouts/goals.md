@@ -9,3 +9,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 24 Nov: Port Vale U3.5 won (1–1). Como O2.5 LOST (1–0). Chapecoense U4.5 won (3–0, rejected). Forest Green O2.5 lost (0–2, rejected). Over 2.5 on a favourite against a weak side keeps losing to 1–0/2–0: prefer the favourite's team goals or a win.
 - 25 Nov: Over 1.5 Bolton 1–3 and Sporting 2–2 won (fallback). PSG 2–2 Over 2.5 won (scouts). Real Potosí Over 1.5 pending.
 - 25 Nov: Real Potosí 0–0 Always Ready Over 1.5 LOST. In a 2nd-leg final where the away side leads on aggregate, expect them to shut the game down. Avoid Overs in those ties.
+- 28 Nov: Rangers 2–1 and Cambuur 2–2 O1.5 won; Torino 1–2 U3.5 won; Hamburg 0–0 U4.5 won; Mainz 2–1 O1.5 won.

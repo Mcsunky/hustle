@@ -42,7 +42,18 @@ window.SLATES = [
     ],
     acca: { code: "UTN1HT", legs: 9, odds: "7.18", booked: "02:15 UK", note: "Proven model: 5 home wins, one 1X, two Over 1.5 and one Under 3.5. About a 1-in-7 chance of landing (bookmaker 13.9%)." },
     mid: {
-      code: "LEH1Y6", odds: "20.28", booked: "02:18 UK", results: null, landed: null,
+      code: "LEH1Y6", odds: "20.28", booked: "02:18 UK", landed: false,
+      results: [
+        { status: "won", score: "3–0", src: "https://www.espn.co.uk/football/match/_/gameId/401875081", srcName: "ESPN" },
+        { status: "won", score: "0–0", src: "https://www.espn.com/soccer/report/_/gameId/401884722", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://www.fc-union-berlin.de/en/news/union-loses-to-mainz-12-gXHBmv", srcName: "Union Berlin" },
+        { status: "won", score: "1–2 (HT 0–1)", src: "https://www.stockportcounty.com/match-report-county-1-2-leyton-orient/", srcName: "Stockport County" },
+        { status: "won", score: "3–0", src: "https://www.espn.co.uk/football/match/_/gameId/401879227", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://www.chicagofirefc.com/news/match-recap-chicago-fire-fc-eliminated-from-mls-cup-playoffs-with-2-1-loss-at-charlotte-fc", srcName: "Chicago Fire" },
+        { status: "won", score: "5–0", src: "https://www.espn.com/soccer/match/_/gameId/401934520", srcName: "ESPN" },
+        { status: "won", score: "4–0", src: "https://www.flashscore.co.za/news/inter-milan-genoa-serie-a-report-28-november-2026/W0Ec518U/", srcName: "Flashscore" },
+        { status: "lost", score: "2–0 (14 corners)", src: "https://www.espn.com/soccer/team-stats/_/gameId/401876387/league/fra.1", srcName: "ESPN" }
+      ],
       note: "9 legs over 7 market types, no fixture shared with the Slate. About a 4% chance (implied 4.9%), so a long shot. No home-team corners (new rule).",
       legs: [
         { fx: "Frosinone v Parma", comp: "Serie A", ko: "14:00", mk: "Home Win", odds: "1.52" },
@@ -56,7 +67,18 @@ window.SLATES = [
         { fx: "PSG v Lorient", comp: "Ligue 1", ko: "19:45", mk: "Total Corners Under 9.5", odds: "1.87" }
       ]
     },
-    results: null
+    results: {
+      1: { status: "won", score: "4–0", src: "https://sport.sky.de/fussball/hertha-bsc-vs-karlsruhe/spielbericht/563726", srcName: "Sky DE" },
+      2: { status: "lost", score: "0–1", src: "https://www.espn.com/soccer/match/_/gameId/401882796", srcName: "ESPN" },
+      3: { status: "won", score: "4–2", src: "https://sharjah24.ae/en/Articles/2026/11/28/a14", srcName: "Sharjah24" },
+      4: { status: "won", score: "2–1", src: "https://www.skysports.com/football/rangers-vs-falkirk/report/558421", srcName: "Sky Sports" },
+      5: { status: "won", score: "1–2", src: "https://www.espn.in/football/match/_/gameId/401874826", srcName: "ESPN" },
+      6: { status: "won", score: "3–1", src: "https://www.arabnews.com/saudi-pro-league/al-ahli-beat-al-taawoun-as-pusic-out-chants-ring-around-jeddah-3014422", srcName: "Arab News" },
+      7: { status: "won", score: "4–0", src: "https://www.ga-eagles.nl/psv-toont-zich-tegen-go-ahead-eagles-de-sterkste-in-eindhoven-4-0/", srcName: "Go Ahead Eagles" },
+      8: { status: "won", score: "2–2", src: "https://africa.espn.com/football/match/_/gameId/401875530", srcName: "ESPN" },
+      9: { status: "lost", score: "1–2", src: "https://africa.espn.com/football/match/_/gameId/401882789", srcName: "ESPN" }
+    },
+    settled: "Settled 23:20 UK: Slate UTN1HT went 7 of 9 and LOST (Betis 0–1 Rayo beat the 1X; Real Madrid lost 1–2 to Alavés). The Banker treble lost on Madrid; the Value double (Hertha 4–0, Torino 1–2 Under 3.5) LANDED. Medium LEH1Y6 went 8 of 9 and lost only on PSG v Lorient corners (14, line Under 9.5)."
   },
   {
     date: "2026-11-26",

@@ -6,3 +6,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 21-22 Nov: 2H Over 0.5 has won every time (NEC v PSV, Telstar v Zwolle, Hull v Brighton 2-0 after HT 0-0).
 - 23 Nov: Brentford 4–0 (HT 2–0) and Levante 1–1 (HT 0–0) both won. 2H Over 0.5 is now 5 of 5.
 - 25 Nov: 2H Multigoals 1–3 WON on first use (Slavia 0–1, HT 0–0).
+- 28 Nov: Stockport v Orient 2H O0.5 won (HT 0–1, FT 1–2). Now 7 of 7.
