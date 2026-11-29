@@ -100,3 +100,7 @@ Status is recorded in /Users/user/bloom-website/hustle/slate-mode.txt ("scouts" 
 
 ## 12. Home team corners discontinued (user, 2026-11-28)
 Never use the "Home Team Total Corners" market in any slip (Slate, Medium or Mega). It lost on Middlesbrough (3 corners) and in total-corner form on Twente. Total corners and away-team corners are still allowed for the Medium and Mega, subject to the corners scout's lessons.
+
+
+## 13. Weekend Mega is mandatory (user, 2026-11-29)
+On every Saturday and Sunday, a Mega MUST be built and booked: 12-15 legs, each 1.45-2.25, total 200-500+, mixed markets (no type above a third), with no fixture shared with the Slate or Medium. All bans apply. On weekends, do not skip it because of a lack of "genuine" legs. Widen the search across all leagues and pick the best-evidenced legs in the band, and state its honest (low) chance of landing.
