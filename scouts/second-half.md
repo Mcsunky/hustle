@@ -7,3 +7,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 23 Nov: Brentford 4–0 (HT 2–0) and Levante 1–1 (HT 0–0) both won. 2H Over 0.5 is now 5 of 5.
 - 25 Nov: 2H Multigoals 1–3 WON on first use (Slavia 0–1, HT 0–0).
 - 28 Nov: Stockport v Orient 2H O0.5 won (HT 0–1, FT 1–2). Now 7 of 7.
+- 29 Nov: Freiburg (HT 2–0, FT 2–2) and Dortmund (HT 1–0, FT 1–2) 2H O0.5 won. Now 9 of 9.

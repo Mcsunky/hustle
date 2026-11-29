@@ -8,3 +8,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 24 Nov: Leipzig 2+ won (3–1). Porto to score won (0–1). Galatasaray to score won (1–0, rejected).
 - 25 Nov: Stoke to score won (2–1). Brugge to score LOST (0–3 v Liverpool). Team-to-score is now off the Slate (fallback mode); use it only in the Medium or Mega.
 - 28 Nov: Inter 2+ won (4–0).
+- 29 Nov: Hajduk 2+ (4–1) and Viking 2+ (7–2) won.

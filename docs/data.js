@@ -38,7 +38,19 @@ window.SLATES = [
     ],
     acca: { code: "ZZ9NCP", legs: 9, odds: "3.91", booked: "01:45 UK", note: "Proven model: 2 home wins, 6 Over 1.5 and one Under 3.5. About a 1-in-5 chance (bookmaker 25.6%)." },
     mid: {
-      code: "P8KVZK", odds: "20.22", booked: "01:48 UK", results: null, landed: null,
+      code: "P8KVZK", odds: "20.22", booked: "01:48 UK", landed: false,
+      results: [
+        { status: "won", score: "1–1", src: "https://www.espn.com/soccer/match/_/gameId/401875535", srcName: "ESPN" },
+        { status: "lost", score: "0–1", src: "https://www.espn.com/soccer/match/_/gameId/401879231", srcName: "ESPN" },
+        { status: "won", score: "2–2 (HT 2–0)", src: "https://www.espn.com/soccer/match/_/gameId/401884724", srcName: "ESPN" },
+        { status: "lost", score: "0–1", src: "https://www.rts.ch/sport/2026/article/super-league-young-boys-bat-sion-1-0-et-conserve-sa-2e-place-29431456.html", srcName: "RTS" },
+        { status: "won", score: "0–4", src: "https://www.espn.com/soccer/match/_/gameId/401884725", srcName: "ESPN" },
+        { status: "won", score: "1–0", src: "https://www.teraz.sk/sport/fc-spartak-trnava-porazil-as-trencin-1/1011492-clanok.html", srcName: "TASR" },
+        { status: "won", score: "4–1", src: "https://hajduk.hr/vijest/split-hajduk--rudes-4-1/18734", srcName: "Hajduk" },
+        { status: "won", score: "7–2", src: "https://www.espn.com/soccer/match/_/gameId/401843493", srcName: "ESPN" },
+        { status: "won", score: "1–2 (HT 1–0)", src: "https://www.espn.com/soccer/match/_/gameId/401884727", srcName: "ESPN" },
+        { status: "won", score: "1–0", src: "https://www.espn.com/soccer/match/_/gameId/401883106", srcName: "ESPN" }
+      ],
       note: "10 legs over 5 market types; no fixture shared with the Slate. About a 3–4% chance, so a long shot.",
       legs: [
         { fx: "Feyenoord v Ajax", comp: "Eredivisie", ko: "13:30", mk: "Both Teams to Score (GG)", odds: "1.38" },
@@ -54,7 +66,22 @@ window.SLATES = [
       ]
     },
     mega: {
-      code: "N739H3", odds: "402.65", booked: "07:45 UK", results: null, landed: null,
+      code: "N739H3", odds: "402.65", booked: "07:45 UK", landed: false,
+      results: [
+        { status: "won", score: "2–1", src: "https://www.espn.com/soccer/match/_/gameId/401885042", srcName: "ESPN" },
+        { status: "won", score: "1–1", src: "https://www.espn.com/soccer/match/_/gameId/401882787", srcName: "ESPN" },
+        { status: "won", score: "4–3", src: "https://www.espn.com/soccer/match/_/gameId/401843495", srcName: "ESPN" },
+        { status: "lost", score: "0–0", src: "https://www.espn.com/soccer/match/_/gameId/401881741", srcName: "ESPN" },
+        { status: "lost", score: "0–3", src: "https://kkslech.com/2026/11/29/bramki-i-skrot-z-meczu-lech-pogon-03/", srcName: "Lech Poznań" },
+        { status: "won", score: "1–2", src: "https://www.espn.com/soccer/match/_/gameId/401879228", srcName: "ESPN" },
+        { status: "won", score: "1–2", src: "https://www.espn.com/soccer/match/_/gameId/401876063", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://www.espn.com/soccer/match/_/gameId/401843491", srcName: "ESPN" },
+        { status: "won", score: "2–2", src: "https://www.espn.com/soccer/match/_/gameId/401843498", srcName: "ESPN" },
+        { status: "won", score: "2–0", src: "https://legia.com/articles/sevcik-z-dubletem-i-trzy-punkty-zostaja-w-stolicy-legia-warszawa-wieczysta-krakow-2-0", srcName: "Legia" },
+        { status: "won", score: "1–3", src: "https://www.espn.com/soccer/match/_/gameId/401883105", srcName: "ESPN" },
+        { status: "won", score: "1–2", src: "https://www.espn.com/soccer/match/_/gameId/401882795", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://ekstraklasa.org/mecz/3430d024-5d97-4f8e-ba7e-2fb0f5993ba2/jagiellonia-bialystok-radomiak-radom/relacja/", srcName: "Ekstraklasa" }
+      ],
       note: "Weekend Mega (now mandatory on Saturdays and Sundays). 13 legs: 4 Over 2.5, 4 GG, 2 home wins, 2 1X, 1 Under 2.5. No fixture shared with the Slate or Medium. Honest chance of landing is about 0.25% (1 in 400).",
       legs: [
         { fx: "Magdeburg v Energie Cottbus", comp: "2. Bundesliga", ko: "12:30", mk: "Home Win", odds: "1.53" },
@@ -72,7 +99,18 @@ window.SLATES = [
         { fx: "Jagiellonia v Radomiak", comp: "Ekstraklasa", ko: "19:15", mk: "Over 2.5 Goals", odds: "1.53" }
       ]
     },
-    results: null,
+    results: {
+      1: { status: "won", score: "3–2", src: "https://www.archynewsy.com/slavia-overturn-halftime-deficit-to-beat-banik-ostrava-3-2-on-konecny-own-goal/", srcName: "Archynewsy" },
+      2: { status: "won", score: "2–2", src: "https://www.nau.ch/sport/fussball/dezimierter-fc-luzern-erkampft-sich-gegen-lugano-22-67208251", srcName: "nau.ch" },
+      3: { status: "won", score: "3–1", src: "https://www.espn.com/soccer/match/_/gameId/401878330", srcName: "ESPN" },
+      4: { status: "won", score: "2–0", src: "https://www.srf.ch/sport/fussball/super-league/spaetes-2-0-gegen-st-gallen-maier-erst-torschuetze-dann-im-lattenglueck-heimsieg-fuer-thun", srcName: "SRF" },
+      5: { status: "won", score: "4–0", src: "https://www.espn.com/soccer/match/_/gameId/401932110", srcName: "ESPN" },
+      6: { status: "won", score: "2–0", src: "https://www.espn.com/soccer/match/_/gameId/401843494", srcName: "ESPN" },
+      7: { status: "won", score: "1–1", src: "https://www.espn.com/soccer/match/_/gameId/401881742", srcName: "ESPN" },
+      8: { status: "lost", score: "0–1", src: "https://www.espn.com/soccer/match/_/gameId/401875533", srcName: "ESPN" },
+      9: { status: "won", score: "2–0", src: "https://www.espn.com/soccer/match/_/gameId/401885387", srcName: "ESPN" }
+    },
+    settled: "Settled 23:45 UK: Slate ZZ9NCP went 8 of 9 and LOST on NEC 0–1 Twente (Over 1.5). Goals treble landed (Thun 2–0, Brann 2–0, Hearts 3–1). Medium P8KVZK 8 of 10 (lost on Brighton and Sion GG). Mega N739H3 went 11 of 13, equal to our best ever (lost on Ried 0–0 and Lech 0–3).",
     audit: {
       of: "Saturday 28 November 2026",
       note: "Settled on 90-minute results. Each result has at least one reliable source; one is linked below.",
