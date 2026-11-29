@@ -5,6 +5,83 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-11-29",
+    label: "Sunday 29 November 2026",
+    built: "Built 01:50 UK (fallback model, scouts + Chief Punter)",
+    comps: [
+      { name: "Czech First League", windows: [ { ko: "12:00 UK", picks: [
+        { n: 1, fx: "Slavia Prague v Baník Ostrava", mk: "Home Win", odds: "1.23" } ] } ] },
+      { name: "Swiss Super League", windows: [ { ko: "13:00 UK", picks: [
+        { n: 2, fx: "Luzern v Lugano", mk: "Over 1.5 Goals", odds: "1.13" } ] } ] },
+      { name: "Scottish Premiership", windows: [ { ko: "15:00 UK", picks: [
+        { n: 3, fx: "Hearts v Celtic", mk: "Over 1.5 Goals", odds: "1.15" } ] } ] },
+      { name: "Swiss Super League", windows: [ { ko: "15:30 UK", picks: [
+        { n: 4, fx: "Thun v St. Gallen", mk: "Over 1.5 Goals", odds: "1.11" } ] } ] },
+      { name: "CAF Confederation Cup", windows: [ { ko: "16:00 UK", picks: [
+        { n: 5, fx: "Al Ahly v Primeiro de Agosto", mk: "Home Win", odds: "1.12" } ] } ] },
+      { name: "Eliteserien", windows: [ { ko: "16:00 UK", picks: [
+        { n: 6, fx: "Brann v Kristiansund", mk: "Over 1.5 Goals", odds: "1.11" } ] } ] },
+      { name: "Austrian Bundesliga", windows: [ { ko: "16:00 UK", picks: [
+        { n: 7, fx: "Salzburg v LASK", mk: "Over 1.5 Goals", odds: "1.13" } ] } ] },
+      { name: "Eredivisie", windows: [ { ko: "19:00 UK", picks: [
+        { n: 8, fx: "NEC v Twente", mk: "Over 1.5 Goals", odds: "1.12" } ] } ] },
+      { name: "Liga Portugal", windows: [ { ko: "20:30 UK", picks: [
+        { n: 9, fx: "Porto v Sporting", mk: "Under 3.5 Goals", odds: "1.40" } ] } ] }
+    ],
+    passes: "FALLBACK MODE, built by the scouts and the Chief Punter. Many of today's home favourites played in Europe midweek (yesterday Betis and Real Madrid both lost in that situation), so the Slate leans on Over 1.5 in open games and stops at 3.91 rather than adding them. Passed: Roma, Viking and Fenerbahçe to win (all played midweek; edges +1 or less), Boca 1X (cup final next week; kicks off 23:30), Pyunik, Spezia, Modena and Panionios (low confidence), Hoffenheim Over 1.5 (1.09, too short). Corners: no picks met the bar. No Mega: only about 6 genuine legs priced 1.45–2.25. No Arsenal fixtures.",
+    tickets: [
+      { name: "Goals treble", legs: [
+        ["Thun v St. Gallen: Over 1.5", "1.11"],
+        ["Brann v Kristiansund: Over 1.5", "1.11"],
+        ["Hearts v Celtic: Over 1.5", "1.15"]
+      ], total: "1.42" }
+    ],
+    acca: { code: "ZZ9NCP", legs: 9, odds: "3.91", booked: "01:45 UK", note: "Proven model: 2 home wins, 6 Over 1.5 and one Under 3.5. About a 1-in-5 chance (bookmaker 25.6%)." },
+    mid: {
+      code: "P8KVZK", odds: "20.22", booked: "01:48 UK", results: null, landed: null,
+      note: "10 legs over 5 market types; no fixture shared with the Slate. About a 3–4% chance, so a long shot.",
+      legs: [
+        { fx: "Feyenoord v Ajax", comp: "Eredivisie", ko: "13:30", mk: "Both Teams to Score (GG)", odds: "1.38" },
+        { fx: "Brighton v Newcastle", comp: "Premier League", ko: "14:05", mk: "Home Win", odds: "1.61" },
+        { fx: "Freiburg v RB Leipzig", comp: "Bundesliga", ko: "14:30", mk: "2nd Half Over 0.5 Goals", odds: "1.16" },
+        { fx: "Sion v Young Boys", comp: "Swiss Super League", ko: "15:30", mk: "Both Teams to Score (GG)", odds: "1.32" },
+        { fx: "Hoffenheim v Augsburg", comp: "Bundesliga", ko: "16:30", mk: "Over 2.5 Goals", odds: "1.32" },
+        { fx: "Spartak Trnava v Trenčín", comp: "Slovak Niké Liga", ko: "17:00", mk: "Home Win", odds: "1.52" },
+        { fx: "Hajduk Split v Rudeš", comp: "HNL", ko: "17:00", mk: "Hajduk Over 1.5 Goals", odds: "1.36" },
+        { fx: "Viking v Vålerenga", comp: "Eliteserien", ko: "18:15", mk: "Viking Over 1.5 Goals", odds: "1.23" },
+        { fx: "Dortmund v Leverkusen", comp: "Bundesliga", ko: "18:30", mk: "2nd Half Over 0.5 Goals", odds: "1.15" },
+        { fx: "Almería v Sporting Gijón", comp: "LaLiga Hypermotion", ko: "20:00", mk: "Home Win", odds: "1.54" }
+      ]
+    },
+    results: null,
+    audit: {
+      of: "Saturday 28 November 2026",
+      note: "Settled on 90-minute results. Each result has at least one reliable source; one is linked below.",
+      picks: [
+        { fx: "Hertha v Karlsruher SC", mk: "Home Win", odds: "1.42", score: "4–0", status: "won", src: "https://sport.sky.de/fussball/hertha-bsc-vs-karlsruhe/spielbericht/563726", srcName: "Sky DE" },
+        { fx: "Betis v Rayo Vallecano", mk: "Double Chance 1X", odds: "1.19", score: "0–1", status: "lost", src: "https://www.espn.com/soccer/match/_/gameId/401882796", srcName: "ESPN" },
+        { fx: "Al Wasl v Al Dhafra", mk: "Home Win", odds: "1.22", score: "4–2", status: "won", src: "https://sharjah24.ae/en/Articles/2026/11/28/a14", srcName: "Sharjah24" },
+        { fx: "Rangers v Falkirk", mk: "Over 1.5 Goals", odds: "1.12", score: "2–1", status: "won", src: "https://www.skysports.com/football/rangers-vs-falkirk/report/558421", srcName: "Sky Sports" },
+        { fx: "Torino v Lazio", mk: "Under 3.5 Goals", odds: "1.39", score: "1–2", status: "won", src: "https://www.espn.in/football/match/_/gameId/401874826", srcName: "ESPN" },
+        { fx: "Al Ahli v Al-Taawoun", mk: "Home Win", odds: "1.40", score: "3–1", status: "won", src: "https://www.arabnews.com/saudi-pro-league/al-ahli-beat-al-taawoun-as-pusic-out-chants-ring-around-jeddah-3014422", srcName: "Arab News" },
+        { fx: "PSV v Go Ahead Eagles", mk: "Home Win", odds: "1.24", score: "4–0", status: "won", src: "https://www.ga-eagles.nl/psv-toont-zich-tegen-go-ahead-eagles-de-sterkste-in-eindhoven-4-0/", srcName: "Go Ahead Eagles" },
+        { fx: "Cambuur v Sparta Rotterdam", mk: "Over 1.5 Goals", odds: "1.13", score: "2–2", status: "won", src: "https://africa.espn.com/football/match/_/gameId/401875530", srcName: "ESPN" },
+        { fx: "Real Madrid v Alavés", mk: "Home Win", odds: "1.14", score: "1–2", status: "lost", src: "https://africa.espn.com/football/match/_/gameId/401882789", srcName: "ESPN" }
+      ],
+      tickets: [
+        { name: "Banker treble", total: "1.44", landed: false },
+        { name: "Value double", total: "1.97", landed: true },
+        { name: "Full accumulator UTN1HT", total: "7.18", landed: false },
+        { name: "Medium LEH1Y6", total: "20.28", landed: false }
+      ],
+      lessons: [
+        "Slate UTN1HT went 7 of 9 and lost on Betis 1X (0–1 to Rayo, De Frutos 72') and Real Madrid (1–2 to Alavés; Bellingham sent off 86'). Both were flagged before kickoff: Betis had played in Europe midweek with 5 players out, and Madrid had just played PSV. Short-priced favourites straight after a midweek European game are the weak spot in the proven model.",
+        "Medium LEH1Y6 went 8 of 9 and lost only on PSG v Lorient total corners Under 9.5: PSG took 10 on their own (14 in total). Every other market landed, including both 1.50+ home wins (Frosinone 3–0, Leeds 3–0), GG, 2H Over 0.5 and Under 4.5 on a 0–0.",
+        "Corners have now lost on the Medium as well. Treat total-corner Unders against an elite home side as unreliable, and keep corners out unless the evidence is overwhelming."
+      ]
+    }
+  },
+  {
     date: "2026-11-28",
     label: "Saturday 28 November 2026",
     built: "Built 02:20 UK (fallback model, scouts + Chief Punter)",
