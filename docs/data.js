@@ -53,6 +53,25 @@ window.SLATES = [
         { fx: "Almería v Sporting Gijón", comp: "LaLiga Hypermotion", ko: "20:00", mk: "Home Win", odds: "1.54" }
       ]
     },
+    mega: {
+      code: "N739H3", odds: "402.65", booked: "07:45 UK", results: null, landed: null,
+      note: "Weekend Mega (now mandatory on Saturdays and Sundays). 13 legs: 4 Over 2.5, 4 GG, 2 home wins, 2 1X, 1 Under 2.5. No fixture shared with the Slate or Medium. Honest chance of landing is about 0.25% (1 in 400).",
+      legs: [
+        { fx: "Magdeburg v Energie Cottbus", comp: "2. Bundesliga", ko: "12:30", mk: "Home Win", odds: "1.53" },
+        { fx: "Valencia v Osasuna", comp: "LaLiga", ko: "13:00", mk: "Under 2.5 Goals", odds: "1.67" },
+        { fx: "Fredrikstad v Aalesund", comp: "Eliteserien", ko: "13:30", mk: "Over 2.5 Goals", odds: "1.48" },
+        { fx: "Ried v Hartberg", comp: "Austrian Bundesliga", ko: "13:30", mk: "Over 2.5 Goals", odds: "1.59" },
+        { fx: "Lech Poznań v Pogoń Szczecin", comp: "Ekstraklasa", ko: "13:45", mk: "Both Teams to Score (GG)", odds: "1.55" },
+        { fx: "Fulham v Bournemouth", comp: "Premier League", ko: "14:05", mk: "Both Teams to Score (GG)", odds: "1.69" },
+        { fx: "Roda JC v De Graafschap", comp: "Eerste Divisie", ko: "15:45", mk: "Both Teams to Score (GG)", odds: "1.53" },
+        { fx: "Start v Sarpsborg", comp: "Eliteserien", ko: "16:00", mk: "Double Chance 1X", odds: "1.57" },
+        { fx: "Sandefjord v Tromsø", comp: "Eliteserien", ko: "16:00", mk: "Double Chance 1X", odds: "1.53" },
+        { fx: "Legia Warsaw v Wieczysta Kraków", comp: "Ekstraklasa", ko: "16:30", mk: "Home Win", odds: "1.66" },
+        { fx: "Cádiz v Córdoba", comp: "LaLiga Hypermotion", ko: "17:30", mk: "Over 2.5 Goals", odds: "1.67" },
+        { fx: "Celta v Villarreal", comp: "LaLiga", ko: "17:30", mk: "Both Teams to Score (GG)", odds: "1.64" },
+        { fx: "Jagiellonia v Radomiak", comp: "Ekstraklasa", ko: "19:15", mk: "Over 2.5 Goals", odds: "1.53" }
+      ]
+    },
     results: null,
     audit: {
       of: "Saturday 28 November 2026",
