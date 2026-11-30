@@ -8,3 +8,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 25 Nov: 2H Multigoals 1–3 WON on first use (Slavia 0–1, HT 0–0).
 - 28 Nov: Stockport v Orient 2H O0.5 won (HT 0–1, FT 1–2). Now 7 of 7.
 - 29 Nov: Freiburg (HT 2–0, FT 2–2) and Dortmund (HT 1–0, FT 1–2) 2H O0.5 won. Now 9 of 9.
+- 30 Nov: Lillestrøm 2H won (HT 1–0, FT 2–0). Beşiktaş v Galatasaray LOST (HT 1–1, FT 1–1): first loss, now 10 of 11. Avoid tense derbies.

@@ -35,7 +35,15 @@ window.SLATES = [
     ],
     acca: { code: "U68X26", legs: 8, odds: "3.93", booked: "01:40 UK", note: "Proven model: 4 home/1X, 3 Over 1.5 and one Under 3.5. About a 1-in-5 chance." },
     mid: {
-      code: "MXAUZD", odds: "6.87", booked: "01:42 UK", results: null, landed: null,
+      code: "MXAUZD", odds: "6.87", booked: "01:42 UK", landed: false,
+      results: [
+        { status: "won", score: "0–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261130", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://tylkoslask.pl/miedz-legnica-polonia-bytom-wynik-30-11-2026/", srcName: "TylkoŚląsk" },
+        { status: "lost", score: "1–1 (HT 1–1)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261130", srcName: "ESPN" },
+        { status: "won", score: "2–0 (HT 1–0)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261130", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261130", srcName: "ESPN" },
+        { status: "won", score: "0–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261130", srcName: "ESPN" }
+      ],
       note: "Short Medium (6 legs, 6.87): there weren't enough clean legs on a thin Monday to reach 20 honestly. 2 GG, 2 Under 3.5, 2 second-half goals.",
       legs: [
         { fx: "Göztepe v Trabzonspor", comp: "Süper Lig", ko: "16:00", mk: "Under 3.5 Goals", odds: "1.55" },
@@ -46,7 +54,17 @@ window.SLATES = [
         { fx: "Cagliari v Milan", comp: "Serie A", ko: "19:45", mk: "Under 3.5 Goals", odds: "1.38" }
       ]
     },
-    results: null,
+    results: {
+      1: { status: "won", score: "3–1", src: "https://gazetasportal.com/dukagjini-ndal-ballkanin-3-0-kurse-drenica-mposht-vushtrrine-3-1/", srcName: "Gazeta Sportal" },
+      2: { status: "won", score: "2–0", src: "https://www.championat.com/football/news-6720768-ural-shinnik-rezultat-matcha-30-noyabrya-2026-schyot-2-0-20-j-tur-pari-pervoj-ligi-sezona-2026-2027.html", srcName: "Championat" },
+      3: { status: "won", score: "3–1", src: "https://golazo.ro/liga-2-live-etapa-15-193174", srcName: "Golazo" },
+      4: { status: "won", score: "1–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261130", srcName: "ESPN" },
+      5: { status: "won", score: "3–1", src: "https://www.news.ro/sport/universitatea-craiova-a-invins-dinamo-scor-3-1-si-redevine-lider-in-superliga-craiovenii-au-evoluat-in-inferioritate-numerica-din-minutul-50-1922405730572026112123020325", srcName: "News.ro" },
+      6: { status: "won", score: "2–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/den.1/scoreboard?dates=20261130", srcName: "ESPN" },
+      7: { status: "won", score: "4–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261130", srcName: "ESPN" },
+      8: { status: "won", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261130", srcName: "ESPN" }
+    },
+    settled: "Settled 23:30 UK: Slate U68X26 LANDED, 8 of 8 at 3.93. The Goals double landed too. Medium MXAUZD went 5 of 6 and lost only on Beşiktaş 1–1 Galatasaray (no second-half goal).",
     audit: {
       of: "Sunday 29 November 2026",
       note: "Settled on 90-minute results. Each result has at least one reliable source; one is linked below.",
