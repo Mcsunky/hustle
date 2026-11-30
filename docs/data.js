@@ -5,6 +5,76 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-11-30",
+    label: "Monday 30 November 2026",
+    built: "Built 01:45 UK (fallback model, scouts + Chief Punter)",
+    comps: [
+      { name: "Kosovo Superliga", windows: [ { ko: "12:00 UK", picks: [
+        { n: 1, fx: "KF Drenica v KF Vushtrria", mk: "Double Chance 1X", odds: "1.11" } ] } ] },
+      { name: "Russian First League", windows: [ { ko: "14:00 UK", picks: [
+        { n: 2, fx: "Ural v Shinnik Yaroslavl", mk: "Double Chance 1X", odds: "1.12" } ] } ] },
+      { name: "Romanian Liga 2", windows: [ { ko: "15:00 UK", picks: [
+        { n: 3, fx: "Chindia Târgoviște v Râmnicu Vâlcea", mk: "Home Win", odds: "1.27" } ] } ] },
+      { name: "Serie A", windows: [ { ko: "17:30 UK", picks: [
+        { n: 4, fx: "Lecce v Atalanta", mk: "Over 1.5 Goals", odds: "1.19" } ] } ] },
+      { name: "Romanian Superliga", windows: [ { ko: "18:00 UK", picks: [
+        { n: 5, fx: "Universitatea Craiova v Dinamo București", mk: "Double Chance 1X", odds: "1.19" } ] } ] },
+      { name: "Danish Superliga", windows: [ { ko: "18:00 UK", picks: [
+        { n: 6, fx: "Odense v Nordsjælland", mk: "Over 1.5 Goals", odds: "1.14" } ] } ] },
+      { name: "Liga Portugal", windows: [ { ko: "20:15 UK", picks: [
+        { n: 7, fx: "Benfica v Famalicão", mk: "Over 1.5 Goals", odds: "1.15" } ] } ] },
+      { name: "Liga Portugal", windows: [ { ko: "20:15 UK", picks: [
+        { n: 8, fx: "Casa Pia v Braga", mk: "Under 3.5 Goals", odds: "1.34" } ] } ] }
+    ],
+    passes: "Thin Monday (76 fixtures). FALLBACK MODE, built by the scouts and the Chief Punter. The Slate is 3.93. The first reserve, Rustavi 1X (1.14), was cut by the weakest-link test. The Medium is short at 6.87, because only 6 clean legs remained once the Slate fixtures were excluded. Reaching 20 would have meant padding with unscouted legs. No Mega (weekday; only about 6 legs at 1.45+). Passed: Lillestrøm 1X (played the Europa League midweek), Göztepe Over 1.5 (the lowest edge), Benfica to win (−2 edge after losing 0–4 midweek). Corners: none qualified. No Arsenal fixtures.",
+    tickets: [
+      { name: "Goals double", legs: [
+        ["Lecce v Atalanta: Over 1.5", "1.19"],
+        ["Odense v Nordsjælland: Over 1.5", "1.14"]
+      ], total: "1.36" }
+    ],
+    acca: { code: "U68X26", legs: 8, odds: "3.93", booked: "01:40 UK", note: "Proven model: 4 home/1X, 3 Over 1.5 and one Under 3.5. About a 1-in-5 chance." },
+    mid: {
+      code: "MXAUZD", odds: "6.87", booked: "01:42 UK", results: null, landed: null,
+      note: "Short Medium (6 legs, 6.87): there weren't enough clean legs on a thin Monday to reach 20 honestly. 2 GG, 2 Under 3.5, 2 second-half goals.",
+      legs: [
+        { fx: "Göztepe v Trabzonspor", comp: "Süper Lig", ko: "16:00", mk: "Under 3.5 Goals", odds: "1.55" },
+        { fx: "Miedź Legnica v Polonia Bytom", comp: "Polish I Liga", ko: "16:15", mk: "Both Teams to Score (GG)", odds: "1.48" },
+        { fx: "Beşiktaş v Galatasaray", comp: "Süper Lig", ko: "18:00", mk: "2nd Half Over 0.5 Goals", odds: "1.17" },
+        { fx: "Lillestrøm v HamKam", comp: "Eliteserien", ko: "18:00", mk: "2nd Half Over 0.5 Goals", odds: "1.16" },
+        { fx: "Catanzaro v Avellino", comp: "Serie B", ko: "19:30", mk: "Both Teams to Score (GG)", odds: "1.60" },
+        { fx: "Cagliari v Milan", comp: "Serie A", ko: "19:45", mk: "Under 3.5 Goals", odds: "1.38" }
+      ]
+    },
+    results: null,
+    audit: {
+      of: "Sunday 29 November 2026",
+      note: "Settled on 90-minute results. Each result has at least one reliable source; one is linked below.",
+      picks: [
+        { fx: "Slavia Prague v Baník Ostrava", mk: "Home Win", odds: "1.23", score: "3–2", status: "won", src: "https://www.archynewsy.com/slavia-overturn-halftime-deficit-to-beat-banik-ostrava-3-2-on-konecny-own-goal/", srcName: "Archynewsy" },
+        { fx: "Luzern v Lugano", mk: "Over 1.5 Goals", odds: "1.13", score: "2–2", status: "won", src: "https://www.nau.ch/sport/fussball/dezimierter-fc-luzern-erkampft-sich-gegen-lugano-22-67208251", srcName: "nau.ch" },
+        { fx: "Hearts v Celtic", mk: "Over 1.5 Goals", odds: "1.15", score: "3–1", status: "won", src: "https://www.espn.com/soccer/match/_/gameId/401878330", srcName: "ESPN" },
+        { fx: "Thun v St. Gallen", mk: "Over 1.5 Goals", odds: "1.11", score: "2–0", status: "won", src: "https://www.srf.ch/sport/fussball/super-league/spaetes-2-0-gegen-st-gallen-maier-erst-torschuetze-dann-im-lattenglueck-heimsieg-fuer-thun", srcName: "SRF" },
+        { fx: "Al Ahly v Primeiro de Agosto", mk: "Home Win", odds: "1.12", score: "4–0", status: "won", src: "https://www.espn.com/soccer/match/_/gameId/401932110", srcName: "ESPN" },
+        { fx: "Brann v Kristiansund", mk: "Over 1.5 Goals", odds: "1.11", score: "2–0", status: "won", src: "https://www.espn.com/soccer/match/_/gameId/401843494", srcName: "ESPN" },
+        { fx: "Salzburg v LASK", mk: "Over 1.5 Goals", odds: "1.13", score: "1–1", status: "won", src: "https://www.espn.com/soccer/match/_/gameId/401881742", srcName: "ESPN" },
+        { fx: "NEC v Twente", mk: "Over 1.5 Goals", odds: "1.12", score: "0–1", status: "lost", src: "https://www.espn.com/soccer/match/_/gameId/401875533", srcName: "ESPN" },
+        { fx: "Porto v Sporting", mk: "Under 3.5 Goals", odds: "1.40", score: "2–0", status: "won", src: "https://www.espn.com/soccer/match/_/gameId/401885387", srcName: "ESPN" }
+      ],
+      tickets: [
+        { name: "Goals treble", total: "1.42", landed: true },
+        { name: "Full accumulator ZZ9NCP", total: "3.91", landed: false },
+        { name: "Medium P8KVZK", total: "20.22", landed: false },
+        { name: "Mega N739H3 (11 of 13)", total: "402.65", landed: false }
+      ],
+      lessons: [
+        "Slate ZZ9NCP went 8 of 9 and lost only on NEC 0–1 Twente (Over 1.5, the scout's lowest-edge leg at +1 with 'Twente control 0-1' named as the losing path). Thun needed goals at 86' and 90+5'. Over 1.5 legs with only a +1 edge should be cut first.",
+        "Mega N739H3 went 11 of 13, equal to our best Mega ever (12 Nov). It lost on Ried 0–0 Hartberg (Over 2.5) and Lech 0–3 Pogoń (GG; Lech had played in the Europa League on Thursday). All 4 GG legs and 3 of 4 Over 2.5 still came in. The new weekend Mega mix (GG, Over 2.5, 1X and home wins across many leagues) works.",
+        "Medium P8KVZK went 8 of 10: Brighton 0–1 Newcastle (a 1.61 home win) and Sion 0–1 Young Boys (GG) lost. Home wins around 1.60 remain the weakest band."
+      ]
+    }
+  },
+  {
     date: "2026-11-29",
     label: "Sunday 29 November 2026",
     built: "Built 01:50 UK (fallback model, scouts + Chief Punter)",
