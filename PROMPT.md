@@ -104,3 +104,7 @@ Never use the "Home Team Total Corners" market in any slip (Slate, Medium or Meg
 
 ## 13. Weekend Mega is mandatory (user, 2026-11-29)
 On every Saturday and Sunday, a Mega MUST be built and booked: 12-15 legs, each 1.45-2.25, total 200-500+, mixed markets (no type above a third), with no fixture shared with the Slate or Medium. All bans apply. On weekends, do not skip it because of a lack of "genuine" legs. Widen the search across all leagues and pick the best-evidenced legs in the band, and state its honest (low) chance of landing.
+
+
+## 14. Away-to-score paused (from audit, 2026-12-01)
+Away team Over 0.5 ("away to score") has lost 3 times out of the last few uses (Copenhagen 0-5, Brugge 0-3, Leicester 0-3). Do not use it in any slip until the user says otherwise. Home team Over 1.5 is also risky when that side rotates for a cup game (Inter 1-0).
