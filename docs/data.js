@@ -5,6 +5,76 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-12-01",
+    label: "Tuesday 1 December 2026",
+    built: "Built 01:40 UK (fallback model, scouts + Chief Punter)",
+    comps: [
+      { name: "AFC Champions League Elite", windows: [ { ko: "10:00 UK", picks: [
+        { n: 1, fx: "Vissel Kobe v Newcastle Jets", mk: "Home Win", odds: "1.12" } ] } ] },
+      { name: "KNVB Beker", windows: [ { ko: "17:45 UK", picks: [
+        { n: 2, fx: "RKC Waalwijk v Cambuur", mk: "Over 1.5 Goals", odds: "1.11" } ] } ] },
+      { name: "Romania Cup", windows: [ { ko: "18:00 UK", picks: [
+        { n: 3, fx: "FCSB v Csíkszereda", mk: "Home Win", odds: "1.21" } ] } ] },
+      { name: "KNVB Beker", windows: [ { ko: "19:00 UK", picks: [
+        { n: 4, fx: "NAC Breda v Genemuiden", mk: "Home Win", odds: "1.20" } ] } ] },
+      { name: "KNVB Beker", windows: [ { ko: "19:00 UK", picks: [
+        { n: 5, fx: "Willem II v Excelsior", mk: "Over 1.5 Goals", odds: "1.21" } ] } ] },
+      { name: "League One", windows: [ { ko: "19:00 UK", picks: [
+        { n: 6, fx: "Leyton Orient v Peterborough", mk: "Over 1.5 Goals", odds: "1.18" } ] } ] },
+      { name: "League One", windows: [ { ko: "19:45 UK", picks: [
+        { n: 7, fx: "Barnsley v Wycombe", mk: "Over 1.5 Goals", odds: "1.16" } ] } ] },
+      { name: "League One", windows: [ { ko: "19:45 UK", picks: [
+        { n: 8, fx: "Plymouth v Bromley", mk: "Double Chance 1X", odds: "1.12" } ] } ] },
+      { name: "Premier League", windows: [ { ko: "20:00 UK", picks: [
+        { n: 9, fx: "Coventry v Ipswich", mk: "Over 1.5 Goals", odds: "1.21" } ] } ] }
+    ],
+    passes: "FALLBACK MODE on a cup night (KNVB Beker, Copa del Rey, Coppa Italia, Romania Cup) plus EFL midweek. Same discipline as yesterday's 8/8 Slate: 4 home wins/1X and 5 Over 1.5. No Under 3.5 this time: the only one on offer (Blackpool v Luton, 1.62, medium-low confidence) would have cut the chance of landing from about 20% to 13%, so it moved to the short Medium. Passed: Bayern v Hertha (Kane out, winless in 3), Stuttgart and Gladbach (poor form), Sabah (kickoff unverified), Reus v Racing (date unconfirmed), Go Ahead Eagles (2 straight losses), Gaziantep (rotation). No corners (no prices), no Mega (weekday). No Arsenal fixtures.",
+    tickets: [
+      { name: "Goals treble", legs: [
+        ["Barnsley v Wycombe: Over 1.5", "1.16"],
+        ["Leyton Orient v Peterborough: Over 1.5", "1.18"],
+        ["Coventry v Ipswich: Over 1.5", "1.21"]
+      ], total: "1.66" }
+    ],
+    acca: { code: "WSD4EV", legs: 9, odds: "4.05", booked: "01:35 UK", note: "Proven model: 4 home/1X and 5 Over 1.5. About a 1-in-5 chance. The Vissel Kobe leg kicks off at 10:00 UK." },
+    mid: {
+      code: "WYH654", odds: "3.51", booked: "01:38 UK", results: null, landed: null,
+      note: "Short Medium (5 legs, 3.51): only 5 clean legs were left after the Slate. 5 different market types.",
+      legs: [
+        { fx: "Cambridge United v Leicester", comp: "League One", ko: "19:45", mk: "Away to Score (Leicester Over 0.5)", odds: "1.17" },
+        { fx: "Blackpool v Luton", comp: "League One", ko: "19:45", mk: "Under 3.5 Goals", odds: "1.62" },
+        { fx: "Oxford United v Sheffield Wednesday", comp: "League One", ko: "19:45", mk: "Over 1.5 Goals", odds: "1.20" },
+        { fx: "Inter v Genoa", comp: "Coppa Italia", ko: "20:00", mk: "Inter Over 1.5 Goals", odds: "1.32" },
+        { fx: "Extremadura v Betis", comp: "Copa del Rey", ko: "20:00", mk: "2nd Half Over 0.5 Goals", odds: "1.17" }
+      ]
+    },
+    results: null,
+    audit: {
+      of: "Monday 30 November 2026",
+      note: "Settled on 90-minute results. Each result has at least one reliable source; one is linked below.",
+      picks: [
+        { fx: "KF Drenica v KF Vushtrria", mk: "Double Chance 1X", odds: "1.11", score: "3–1", status: "won", src: "https://gazetasportal.com/dukagjini-ndal-ballkanin-3-0-kurse-drenica-mposht-vushtrrine-3-1/", srcName: "Gazeta Sportal" },
+        { fx: "Ural v Shinnik Yaroslavl", mk: "Double Chance 1X", odds: "1.12", score: "2–0", status: "won", src: "https://www.championat.com/football/news-6720768-ural-shinnik-rezultat-matcha-30-noyabrya-2026-schyot-2-0-20-j-tur-pari-pervoj-ligi-sezona-2026-2027.html", srcName: "Championat" },
+        { fx: "Chindia Târgoviște v Râmnicu Vâlcea", mk: "Home Win", odds: "1.27", score: "3–1", status: "won", src: "https://golazo.ro/liga-2-live-etapa-15-193174", srcName: "Golazo" },
+        { fx: "Lecce v Atalanta", mk: "Over 1.5 Goals", odds: "1.19", score: "1–2", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261130", srcName: "ESPN" },
+        { fx: "Universitatea Craiova v Dinamo București", mk: "Double Chance 1X", odds: "1.19", score: "3–1", status: "won", src: "https://www.news.ro/sport/universitatea-craiova-a-invins-dinamo-scor-3-1-si-redevine-lider-in-superliga-craiovenii-au-evoluat-in-inferioritate-numerica-din-minutul-50-1922405730572026112123020325", srcName: "News.ro" },
+        { fx: "Odense v Nordsjælland", mk: "Over 1.5 Goals", odds: "1.14", score: "2–1", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/den.1/scoreboard?dates=20261130", srcName: "ESPN" },
+        { fx: "Benfica v Famalicão", mk: "Over 1.5 Goals", odds: "1.15", score: "4–0", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261130", srcName: "ESPN" },
+        { fx: "Casa Pia v Braga", mk: "Under 3.5 Goals", odds: "1.34", score: "1–1", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261130", srcName: "ESPN" }
+      ],
+      tickets: [
+        { name: "Goals double", total: "1.36", landed: true },
+        { name: "Full accumulator U68X26", total: "3.93", landed: true },
+        { name: "Medium MXAUZD", total: "6.87", landed: false }
+      ],
+      lessons: [
+        "SLATE LANDED: U68X26 won all 8 legs at 3.93, the first Slate to land since the fallback model came back. Strong 1X/home anchors (Drenica 3–1, Ural 2–0, Chindia 3–1, Craiova 3–1) plus Over 1.5 in open games (Lecce 1–2, Odense 2–1, Benfica 4–0) and one Under 3.5 (Casa Pia 1–1).",
+        "Medium MXAUZD went 5 of 6 and lost only on Beşiktaş 1–1 Galatasaray 2H Over 0.5: both goals came before half-time and the derby went dead after the break. That is the first 2H Over 0.5 loss (now 10 of 11). Avoid 2H Over 0.5 in tense derbies where both sides settle for a point.",
+        "Cutting the lowest-edge Over 1.5 (Göztepe) from the Slate and playing its Under 3.5 in the Medium worked (0–1)."
+      ]
+    }
+  },
+  {
     date: "2026-11-30",
     label: "Monday 30 November 2026",
     built: "Built 01:45 UK (fallback model, scouts + Chief Punter)",
