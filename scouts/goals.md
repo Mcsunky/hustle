@@ -12,3 +12,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 28 Nov: Rangers 2–1 and Cambuur 2–2 O1.5 won; Torino 1–2 U3.5 won; Hamburg 0–0 U4.5 won; Mainz 2–1 O1.5 won.
 - 29 Nov: O1.5 Luzern 2–2, Hearts 3–1, Thun 2–0 (late), Brann 2–0, Salzburg 1–1 won; NEC 0–1 LOST (the +1-edge leg). Porto U3.5 won. Hoffenheim O2.5 won (0–4). Mega O2.5: Fredrikstad 4–3, Cádiz 1–3, Jagiellonia 2–1 won; Ried 0–0 lost. Valencia U2.5 won.
 - 30 Nov: O1.5 Lecce 1–2, Odense 2–1, Benfica 4–0 won; Casa Pia U3.5 1–1 won; Göztepe U3.5 0–1 and Cagliari U3.5 0–1 won.
+- 1 Dec: O1.5 RKC 1–2, Willem II 1–1, Orient 2–1, Barnsley 2–2, Coventry 2–0 all won. Oxford O1.5 2–1 won; Blackpool U3.5 0–2 won.

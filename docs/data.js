@@ -38,7 +38,14 @@ window.SLATES = [
     ],
     acca: { code: "WSD4EV", legs: 9, odds: "4.05", booked: "01:35 UK", note: "Proven model: 4 home/1X and 5 Over 1.5. About a 1-in-5 chance. The Vissel Kobe leg kicks off at 10:00 UK." },
     mid: {
-      code: "WYH654", odds: "3.51", booked: "01:38 UK", results: null, landed: null,
+      code: "WYH654", odds: "3.51", booked: "01:38 UK", landed: false,
+      results: [
+        { status: "lost", score: "3–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261201", srcName: "ESPN" },
+        { status: "won", score: "0–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261201", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261201", srcName: "ESPN" },
+        { status: "lost", score: "1–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.coppa_italia/scoreboard?dates=20261201", srcName: "ESPN" },
+        { status: "won", score: "1–3 (HT 1–1)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/summary?event=401936406", srcName: "ESPN" }
+      ],
       note: "Short Medium (5 legs, 3.51): only 5 clean legs were left after the Slate. 5 different market types.",
       legs: [
         { fx: "Cambridge United v Leicester", comp: "League One", ko: "19:45", mk: "Away to Score (Leicester Over 0.5)", odds: "1.17" },
@@ -48,7 +55,18 @@ window.SLATES = [
         { fx: "Extremadura v Betis", comp: "Copa del Rey", ko: "20:00", mk: "2nd Half Over 0.5 Goals", odds: "1.17" }
       ]
     },
-    results: null,
+    results: {
+      1: { status: "won", score: "1–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261201", srcName: "ESPN" },
+      2: { status: "won", score: "1–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.cup/scoreboard?dates=20261201", srcName: "ESPN" },
+      3: { status: "won", score: "4–0", src: "https://www.digisport.ro/fotbal/cupa-romaniei/laurentiu-reghecampf-a-surprins-pe-toata-lumea-dupa-fcsb-csikszereda-4-0-ce-a-spus-despre-denis-alibec-4636559", srcName: "Digi Sport" },
+      4: { status: "won", score: "5–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.cup/scoreboard?dates=20261201", srcName: "ESPN" },
+      5: { status: "won", score: "1–1 (90 min)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.cup/summary?event=401932628", srcName: "ESPN" },
+      6: { status: "won", score: "2–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261201", srcName: "ESPN" },
+      7: { status: "won", score: "2–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261201", srcName: "ESPN" },
+      8: { status: "won", score: "2–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261201", srcName: "ESPN" },
+      9: { status: "won", score: "2–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201", srcName: "ESPN" }
+    },
+    settled: "Settled 23:15 UK: Slate WSD4EV LANDED, 9 of 9 at 4.05, the second Slate in a row. The Goals treble landed too. The short Medium WYH654 went 3 of 5 (Leicester didn't score in a 3–0 defeat; Inter won only 1–0).",
     audit: {
       of: "Monday 30 November 2026",
       note: "Settled on 90-minute results. Each result has at least one reliable source; one is linked below.",

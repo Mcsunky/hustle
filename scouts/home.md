@@ -9,3 +9,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 28 Nov: Hertha 4–0, Al Wasl 4–2, Al Ahli 3–1, PSV 4–0 won. Betis 1X LOST 0–1 and Real Madrid LOST 1–2: both had played midweek in Europe. Shade favourites coming off midweek European games. Medium: Frosinone 3–0, Leeds 3–0, Saint-Étienne 5–0 won.
 - 29 Nov: Slavia 3–2, Al Ahly 4–0 won. Medium: Brighton 1 LOST 0–1 (1.61); Trnava 1–0, Almería 1–0 won. Mega: Magdeburg 2–1, Legia 2–0, Start 1X, Sandefjord 1X won.
 - 30 Nov: Drenica 1X 3–1, Ural 1X 2–0, Chindia 3–1, Craiova 1X 3–1 all won (Slate LANDED).
+- 1 Dec: Kobe 1–0, FCSB 4–0, NAC 5–1, Plymouth 1X (2–2) won. Slate LANDED again.
