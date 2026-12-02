@@ -5,6 +5,76 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-12-02",
+    label: "Wednesday 2 December 2026",
+    built: "Built 01:45 UK (fallback model, scouts + Chief Punter)",
+    comps: [
+      { name: "KNVB Beker", windows: [ { ko: "17:45 UK", picks: [
+        { n: 1, fx: "Heerenveen v De Treffers", mk: "Home Win", odds: "1.19" } ] } ] },
+      { name: "Israeli Premier League", windows: [ { ko: "18:30 UK", picks: [
+        { n: 2, fx: "Maccabi Haifa v Beitar Jerusalem", mk: "Over 1.5 Goals", odds: "1.14" } ] } ] },
+      { name: "Swiss Cup", windows: [ { ko: "18:30 UK", picks: [
+        { n: 3, fx: "St. Gallen v Lugano", mk: "Over 1.5 Goals", odds: "1.14" } ] } ] },
+      { name: "Premier League", windows: [ { ko: "19:30 UK", picks: [
+        { n: 4, fx: "Liverpool v Sunderland", mk: "Home Win", odds: "1.30" } ] } ] },
+      { name: "Premier League", windows: [ { ko: "19:30 UK", picks: [
+        { n: 5, fx: "Man City v Leeds", mk: "Over 1.5 Goals", odds: "1.19" } ] } ] },
+      { name: "Premier League", windows: [ { ko: "19:30 UK", picks: [
+        { n: 6, fx: "Hull v Nottingham Forest", mk: "Under 3.5 Goals", odds: "1.37" } ] } ] },
+      { name: "Scottish Premiership", windows: [ { ko: "19:45 UK", picks: [
+        { n: 7, fx: "Hearts v Aberdeen", mk: "Over 1.5 Goals", odds: "1.18" } ] } ] }
+    ],
+    passes: "FALLBACK MODE (proven model), built by the scouts and the Chief Punter. Rangers to win was swapped for St. Gallen v Lugano Over 1.5, because Rangers' own strikers (Shankland, Chermiti) are out. Chelsea went to the Medium because the Slate was at its Premier League cap. Passed: Apollon and Vasco 1X (too short; Vasco kicks off after midnight), Bodrum (cup, medium-low confidence), Yverdon Over 1.5 (low-medium), Cruzeiro GG (after midnight). Away-to-score is paused (rule 14). No corners prices, no Mega (weekday). No Arsenal fixtures.",
+    tickets: [
+      { name: "Goals treble", legs: [
+        ["Maccabi Haifa v Beitar: Over 1.5", "1.14"],
+        ["St. Gallen v Lugano: Over 1.5", "1.14"],
+        ["Man City v Leeds: Over 1.5", "1.19"]
+      ], total: "1.55" }
+    ],
+    acca: { code: "M50WLG", legs: 7, odds: "3.87", booked: "01:40 UK", note: "Proven model: 2 home wins, 4 Over 1.5 and 1 Under 3.5. About a 1-in-4 chance." },
+    mid: {
+      code: "WZR4BT", odds: "11.80", booked: "01:43 UK", results: null, landed: null,
+      note: "Short Medium (9 legs, 11.80); 20 wasn't reachable without padding. Home team goals, GG, Over 2.5, a 2nd-half goal and one home win. About a 7–8% chance.",
+      legs: [
+        { fx: "AEK Athens v Asteras Tripolis", comp: "Greek Cup", ko: "17:00", mk: "Home Win", odds: "1.26" },
+        { fx: "Leverkusen v RB Leipzig", comp: "DFB Pokal", ko: "17:00", mk: "Both Teams to Score (GG)", odds: "1.36" },
+        { fx: "Real Sociedad v Real Madrid", comp: "LaLiga", ko: "18:00", mk: "Both Teams to Score (GG)", odds: "1.48" },
+        { fx: "Chelsea v Crystal Palace", comp: "Premier League", ko: "19:30", mk: "Over 2.5 Goals", odds: "1.49" },
+        { fx: "Bochum v Augsburg", comp: "DFB Pokal", ko: "19:45", mk: "Over 2.5 Goals", odds: "1.51" },
+        { fx: "Como v Cremonese", comp: "Coppa Italia", ko: "20:00", mk: "2nd Half Over 0.5 Goals", odds: "1.16" },
+        { fx: "Bournemouth v Brighton", comp: "Premier League", ko: "20:15", mk: "Home to Score (Bournemouth Over 0.5)", odds: "1.20" },
+        { fx: "Newcastle v Man Utd", comp: "Premier League", ko: "20:15", mk: "Home to Score (Newcastle Over 0.5)", odds: "1.17" },
+        { fx: "Barcelona v Atlético Madrid", comp: "LaLiga", ko: "20:30", mk: "Barcelona Over 1.5 Goals", odds: "1.27" }
+      ]
+    },
+    results: null,
+    audit: {
+      of: "Tuesday 1 December 2026",
+      note: "Settled on 90-minute results (cup ties at 90 minutes). Each result has at least one reliable source; one is linked below.",
+      picks: [
+        { fx: "Vissel Kobe v Newcastle Jets", mk: "Home Win", odds: "1.12", score: "1–0", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261201", srcName: "ESPN" },
+        { fx: "RKC Waalwijk v Cambuur", mk: "Over 1.5 Goals", odds: "1.11", score: "1–2", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.cup/scoreboard?dates=20261201", srcName: "ESPN" },
+        { fx: "FCSB v Csíkszereda", mk: "Home Win", odds: "1.21", score: "4–0", status: "won", src: "https://www.digisport.ro/fotbal/cupa-romaniei/laurentiu-reghecampf-a-surprins-pe-toata-lumea-dupa-fcsb-csikszereda-4-0-ce-a-spus-despre-denis-alibec-4636559", srcName: "Digi Sport" },
+        { fx: "NAC Breda v Genemuiden", mk: "Home Win", odds: "1.20", score: "5–1", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.cup/scoreboard?dates=20261201", srcName: "ESPN" },
+        { fx: "Willem II v Excelsior", mk: "Over 1.5 Goals", odds: "1.21", score: "1–1 (90 min)", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.cup/summary?event=401932628", srcName: "ESPN" },
+        { fx: "Leyton Orient v Peterborough", mk: "Over 1.5 Goals", odds: "1.18", score: "2–1", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261201", srcName: "ESPN" },
+        { fx: "Barnsley v Wycombe", mk: "Over 1.5 Goals", odds: "1.16", score: "2–2", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261201", srcName: "ESPN" },
+        { fx: "Plymouth v Bromley", mk: "Double Chance 1X", odds: "1.12", score: "2–2", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261201", srcName: "ESPN" },
+        { fx: "Coventry v Ipswich", mk: "Over 1.5 Goals", odds: "1.21", score: "2–0", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201", srcName: "ESPN" }
+      ],
+      tickets: [
+        { name: "Goals treble", total: "1.66", landed: true },
+        { name: "Full accumulator WSD4EV", total: "4.05", landed: true },
+        { name: "Medium WYH654", total: "3.51", landed: false }
+      ],
+      lessons: [
+        "SLATE LANDED AGAIN: WSD4EV went 9 of 9 at 4.05, two Slates in a row. Plymouth 2–2 Bromley shows why 1X beats a straight win when the draw is the main danger, and Willem II 1–1 after 90 minutes was just enough for Over 1.5. The proven model (home wins/1X plus Over 1.5) is working.",
+        "Medium WYH654 went 3 of 5. Leicester failed to score in a 3–0 defeat, the third away-to-score loss (after Copenhagen and Brugge), so away-to-score is now banned in practice. Inter won only 1–0 with a rotated cup XI, so team Over 1.5 is risky when a side rotates for a cup game."
+      ]
+    }
+  },
+  {
     date: "2026-12-01",
     label: "Tuesday 1 December 2026",
     built: "Built 01:40 UK (fallback model, scouts + Chief Punter)",
