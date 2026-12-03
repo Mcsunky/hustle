@@ -7,3 +7,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 28 Nov: Charlotte 2–1 Chicago GG won.
 - 29 Nov: Feyenoord 1–1 won; Sion 0–1 LOST. Mega: Fulham 1–2, Roda 1–2, Celta 1–2 won; Lech 0–3 LOST (played the Europa League Thursday).
 - 30 Nov: Miedź 2–1 and Catanzaro 2–1 GG won.
+- 2 Dec: Leverkusen 3–3 GG won; Real Sociedad 0–4 Real Madrid GG LOST.

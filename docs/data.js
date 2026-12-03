@@ -34,7 +34,18 @@ window.SLATES = [
     ],
     acca: { code: "M50WLG", legs: 7, odds: "3.87", booked: "01:40 UK", note: "Proven model: 2 home wins, 4 Over 1.5 and 1 Under 3.5. About a 1-in-4 chance." },
     mid: {
-      code: "WZR4BT", odds: "11.80", booked: "01:43 UK", results: null, landed: null,
+      code: "WZR4BT", odds: "11.80", booked: "01:43 UK", landed: false,
+      results: [
+        { status: "won", score: "1–0", src: "https://www.fotmob.com/matches/aek-athens-vs-asteras-tripolis/1ttiuk4", srcName: "FotMob" },
+        { status: "won", score: "3–3 (90 min)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.dfb_pokal/summary?event=401932936", srcName: "ESPN" },
+        { status: "lost", score: "0–4", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202", srcName: "ESPN" },
+        { status: "won", score: "1–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.dfb_pokal/summary?event=401932918", srcName: "ESPN" },
+        { status: "won", score: "0–2 (HT 0–0)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.coppa_italia/summary?event=401912495", srcName: "ESPN" },
+        { status: "lost", score: "0–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202", srcName: "ESPN" }
+      ],
       note: "Short Medium (9 legs, 11.80); 20 wasn't reachable without padding. Home team goals, GG, Over 2.5, a 2nd-half goal and one home win. About a 7–8% chance.",
       legs: [
         { fx: "AEK Athens v Asteras Tripolis", comp: "Greek Cup", ko: "17:00", mk: "Home Win", odds: "1.26" },
@@ -48,7 +59,16 @@ window.SLATES = [
         { fx: "Barcelona v Atlético Madrid", comp: "LaLiga", ko: "20:30", mk: "Barcelona Over 1.5 Goals", odds: "1.27" }
       ]
     },
-    results: null,
+    results: {
+      1: { status: "won", score: "3–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.cup/scoreboard?dates=20261202", srcName: "ESPN" },
+      2: { status: "won", score: "2–2", src: "https://www.fotmob.com/matches/beitar-jerusalem-vs-maccabi-haifa/2sc322", srcName: "FotMob" },
+      3: { status: "won", score: "1–2", src: "https://www.fotmob.com/matches/lugano-vs-st-gallen/2pdud9", srcName: "FotMob" },
+      4: { status: "won", score: "2–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202", srcName: "ESPN" },
+      5: { status: "won", score: "2–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202", srcName: "ESPN" },
+      6: { status: "won", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202", srcName: "ESPN" },
+      7: { status: "won", score: "4–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?dates=20261202", srcName: "ESPN" }
+    },
+    settled: "Settled 3 Dec: Slate M50WLG LANDED, 7 of 7 at 3.87, the third Slate in a row. Goals treble landed. Medium WZR4BT went 7 of 9 (Real Sociedad GG and Bournemouth to score lost).",
     audit: {
       of: "Tuesday 1 December 2026",
       note: "Settled on 90-minute results (cup ties at 90 minutes). Each result has at least one reliable source; one is linked below.",

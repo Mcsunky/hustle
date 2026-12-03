@@ -10,3 +10,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 28 Nov: Inter 2+ won (4–0).
 - 29 Nov: Hajduk 2+ (4–1) and Viking 2+ (7–2) won.
 - 1 Dec: Leicester to score LOST (0–3). This is the third away-to-score loss, so STOP using away-to-score. Inter O1.5 LOST (1–0, rotated cup XI).
+- 2 Dec: Newcastle to score won; Bournemouth to score LOST (0–0); Barcelona O1.5 won (2–1).
