@@ -40,7 +40,7 @@ async (page) => {
       return document.title.split(' on ')[0] + ' -> ' + el.innerText.replace(/\s+/g, ' ').trim();
     }, p));
   }
-  await page.getByText(/\d+ folds/).first().click(); await page.waitForTimeout(1800);
+  await page.getByText(/\d+ folds|^Doubles$|^Trebles$/).first().click(); await page.waitForTimeout(1800);
   const legs = await page.evaluate(() => [...new Set([...document.querySelectorAll('h4')].map(h => { let n = h; for (let i = 0; i < 5; i++) { n = n.parentElement; if (/vs/.test(n.innerText)) break; } return n.innerText.split('\n').filter(Boolean).slice(0, 3).join(' | '); }))].filter(t => /vs/.test(t)));
   const total = await page.evaluate(() => { const t = document.body.innerText.match(/Total Odds\s*([\d.,]+)/); return t ? t[1] : '?'; });
   let code = 'NOT BOOKED';
