@@ -5,6 +5,44 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-12-03",
+    label: "Thursday 3 December 2026",
+    built: "Built 19:30 UK (late: the scheduled run was lost to a session restart)",
+    comps: [
+      { name: "KNVB Beker", windows: [ { ko: "20:00 UK", picks: [
+        { n: 1, fx: "Ajax v Den Bosch", mk: "Home Win", odds: "1.11" } ] } ] },
+      { name: "Premier League", windows: [ { ko: "20:00 UK", picks: [
+        { n: 2, fx: "Tottenham v Fulham", mk: "Double Chance 1X", odds: "1.24" } ] } ] }
+    ],
+    passes: "LATE, SHORT SLATE: the session restarted, which wiped the scheduled 1am run, so today's build only started at 19:15 UK. The 17:45 games had already kicked off. Only about 8 games were left after 19:35, and a fast scout dropped 6 of them: Juventus (Yildiz, Locatelli and Thuram out), Real Jaén v Valencia, Amorebieta v Osasuna and Coria v Málaga Over 1.5 (rotated cup sides; previews tip 1-2), Zaragoza 1X (fringe XI) and Caen v Cannes (draw-heavy). Posted as a double rather than padding it. No Medium and no Mega. Schedules are now saved so a restart can't wipe them again.",
+    tickets: [],
+    acca: { code: "WPYRS2", legs: 2, odds: "1.38", booked: "19:32 UK", note: "Short evening double: the only two legs that passed the checks after the late start." },
+    results: null,
+    audit: {
+      of: "Wednesday 2 December 2026",
+      note: "Settled on 90-minute results (cup ties at 90 minutes). Each result has at least one reliable source; one is linked below.",
+      picks: [
+        { fx: "Heerenveen v De Treffers", mk: "Home Win", odds: "1.19", score: "3–0", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.cup/scoreboard?dates=20261202", srcName: "ESPN" },
+        { fx: "Maccabi Haifa v Beitar Jerusalem", mk: "Over 1.5 Goals", odds: "1.14", score: "2–2", status: "won", src: "https://www.fotmob.com/matches/beitar-jerusalem-vs-maccabi-haifa/2sc322", srcName: "FotMob" },
+        { fx: "St. Gallen v Lugano", mk: "Over 1.5 Goals", odds: "1.14", score: "1–2", status: "won", src: "https://www.fotmob.com/matches/lugano-vs-st-gallen/2pdud9", srcName: "FotMob" },
+        { fx: "Liverpool v Sunderland", mk: "Home Win", odds: "1.30", score: "2–1", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202", srcName: "ESPN" },
+        { fx: "Man City v Leeds", mk: "Over 1.5 Goals", odds: "1.19", score: "2–0", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202", srcName: "ESPN" },
+        { fx: "Hull v Nottingham Forest", mk: "Under 3.5 Goals", odds: "1.37", score: "1–1", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202", srcName: "ESPN" },
+        { fx: "Hearts v Aberdeen", mk: "Over 1.5 Goals", odds: "1.18", score: "4–1", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?dates=20261202", srcName: "ESPN" }
+      ],
+      tickets: [
+        { name: "Goals treble", total: "1.55", landed: true },
+        { name: "Full accumulator M50WLG", total: "3.87", landed: true },
+        { name: "Medium WZR4BT", total: "11.80", landed: false }
+      ],
+      lessons: [
+        "SLATE LANDED 3 days running: M50WLG 7/7 at 3.87 (after 8/8 and 9/9). The proven home-win + Over 1.5 model with one Under 3.5 is doing exactly its job. The Rangers-to-St Gallen swap held up (1–2).",
+        "Medium WZR4BT went 7 of 9: Real Sociedad 0–4 Real Madrid GG and Bournemouth 0–0 Brighton (home to score) lost. GG on a side facing an elite away attack remains shaky.",
+        "The 1am run on 3 Dec did not fire because the session restarted and session-only schedules were wiped. Schedules are now saved durably so they survive a restart."
+      ]
+    }
+  },
+  {
     date: "2026-12-02",
     label: "Wednesday 2 December 2026",
     built: "Built 01:45 UK (fallback model, scouts + Chief Punter)",
