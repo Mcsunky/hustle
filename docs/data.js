@@ -17,7 +17,11 @@ window.SLATES = [
     passes: "LATE, SHORT SLATE: the session restarted, which wiped the scheduled 1am run, so today's build only started at 19:15 UK. The 17:45 games had already kicked off. Only about 8 games were left after 19:35, and a fast scout dropped 6 of them: Juventus (Yildiz, Locatelli and Thuram out), Real Jaén v Valencia, Amorebieta v Osasuna and Coria v Málaga Over 1.5 (rotated cup sides; previews tip 1-2), Zaragoza 1X (fringe XI) and Caen v Cannes (draw-heavy). Posted as a double rather than padding it. No Medium and no Mega. Schedules are now saved so a restart can't wipe them again.",
     tickets: [],
     acca: { code: "WPYRS2", legs: 2, odds: "1.38", booked: "19:32 UK", note: "Short evening double: the only two legs that passed the checks after the late start." },
-    results: null,
+    results: {
+      1: { status: "won", score: "5–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.cup/scoreboard?dates=20261203", srcName: "ESPN" },
+      2: { status: "won", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203", srcName: "ESPN" }
+    },
+    settled: "Settled 23:10 UK: the late double WPYRS2 LANDED (Ajax 5–2 Den Bosch; Tottenham 1–1 Fulham, so the 1X won). That makes 4 Slates in a row.",
     audit: {
       of: "Wednesday 2 December 2026",
       note: "Settled on 90-minute results (cup ties at 90 minutes). Each result has at least one reliable source; one is linked below.",

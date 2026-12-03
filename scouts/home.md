@@ -11,3 +11,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 30 Nov: Drenica 1X 3–1, Ural 1X 2–0, Chindia 3–1, Craiova 1X 3–1 all won (Slate LANDED).
 - 1 Dec: Kobe 1–0, FCSB 4–0, NAC 5–1, Plymouth 1X (2–2) won. Slate LANDED again.
 - 2 Dec: Heerenveen 3–0, Liverpool 2–1 won (Slate LANDED). AEK 1–0 won (Medium).
+- 3 Dec: Ajax 5–2 won; Spurs 1X 1–1 won (a straight win would have lost).
