@@ -108,3 +108,7 @@ On every Saturday and Sunday, a Mega MUST be built and booked: 12-15 legs, each 
 
 ## 14. Away-to-score paused (from audit, 2026-12-01)
 Away team Over 0.5 ("away to score") has lost 3 times out of the last few uses (Copenhagen 0-5, Brugge 0-3, Leicester 0-3). Do not use it in any slip until the user says otherwise. Home team Over 1.5 is also risky when that side rotates for a cup game (Inter 1-0).
+
+
+## 15. Rate-limit safe runs (2026-12-04)
+On 4 Dec all five scouts failed at once with a 429 usage-limit error. From now on, run at most TWO agents at a time (home + goals, then gg + team-goals, then second-half; corners only when the odds table has corner prices), then chief-punter. If an agent hits a 429, wait a few minutes and rerun only that one.
