@@ -5,6 +5,28 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-12-04",
+    label: "Friday 4 December 2026",
+    built: "No slate",
+    noSlate: "No picks today. The 1am build failed (the analysis service hit its usage limit) and the user chose to skip today. The next slate posts at 01:00 UK on Saturday.",
+    results: null,
+    audit: {
+      of: "Thursday 3 December 2026",
+      note: "Settled on 90-minute results.",
+      picks: [
+        { fx: "Ajax v Den Bosch", mk: "Home Win", odds: "1.11", score: "5–2", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.cup/scoreboard?dates=20261203", srcName: "ESPN" },
+        { fx: "Tottenham v Fulham", mk: "Double Chance 1X", odds: "1.24", score: "1–1", status: "won", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203", srcName: "ESPN" }
+      ],
+      tickets: [
+        { name: "Full accumulator WPYRS2", total: "1.38", landed: true }
+      ],
+      lessons: [
+        "Late double WPYRS2 LANDED (Ajax 5–2, Spurs 1–1). That's 4 Slates in a row. 1X saved the Spurs leg again: the scout flagged Fulham's recent draws, and a straight home win would have lost.",
+        "The 1am run was lost to a session restart. Schedules are now saved durably."
+      ]
+    }
+  },
+  {
     date: "2026-12-03",
     label: "Thursday 3 December 2026",
     built: "Built 19:30 UK (late: the scheduled run was lost to a session restart)",
