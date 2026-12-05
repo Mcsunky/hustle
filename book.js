@@ -13,7 +13,7 @@ async (page) => {
   for (let k = 0; k < 3; k++) {
     const hasBar = await page.evaluate(() => /\d+\s*(folds|Betslip)/.test(document.body.innerText));
     if (!hasBar && !(await page.getByText('Remove All').isVisible().catch(() => false))) break;
-    if (!(await page.getByText('Remove All').isVisible().catch(() => false))) { await page.getByText(/folds|Betslip/).first().click().catch(() => {}); await page.waitForTimeout(1000); }
+    if (!(await page.getByText('Remove All').isVisible().catch(() => false))) { await page.getByText(/^\d+ folds$|^Betslip$/).first().click().catch(() => {}); await page.waitForTimeout(1000); }
     await closeDlg();
     await page.locator('text=Remove All').click({ timeout: 5000 }).catch(() => {}); await page.waitForTimeout(600);
     await page.getByRole('button', { name: 'OK' }).click({ timeout: 5000 }).catch(() => {}); await page.waitForTimeout(1200);

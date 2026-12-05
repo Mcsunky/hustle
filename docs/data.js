@@ -5,6 +5,72 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-12-05",
+    label: "Saturday 5 December 2026",
+    built: "Built 01:15 UK (fallback model, all scouts + Chief Punter)",
+    comps: [
+      { name: "Moldovan Super Liga", windows: [ { ko: "11:00 UK", picks: [
+        { n: 1, fx: "Sheriff Tiraspol v Dacia Buiucani", mk: "Home Win", odds: "1.20" } ] } ] },
+      { name: "Thai League 1", windows: [ { ko: "12:00 UK", picks: [
+        { n: 2, fx: "Bangkok United v Pattani", mk: "Home Win", odds: "1.23" } ] } ] },
+      { name: "Championship", windows: [ { ko: "12:30 UK", picks: [
+        { n: 3, fx: "Middlesbrough v Derby County", mk: "Home Win", odds: "1.24" } ] } ] },
+      { name: "Bundesliga", windows: [ { ko: "14:30 UK", picks: [
+        { n: 4, fx: "Leverkusen v Gladbach", mk: "Home Win", odds: "1.33" } ] } ] },
+      { name: "Scottish Premiership", windows: [ { ko: "15:00 UK", picks: [
+        { n: 5, fx: "Celtic v St Johnstone", mk: "Home Win", odds: "1.20" } ] } ] },
+      { name: "Scottish League One", windows: [ { ko: "15:00 UK", picks: [
+        { n: 6, fx: "Ross County v East Fife", mk: "Home Win", odds: "1.20" } ] } ] },
+      { name: "Cymru Premier", windows: [ { ko: "17:15 UK", picks: [
+        { n: 7, fx: "TNS v Penybont", mk: "Home Win", odds: "1.31" } ] } ] },
+      { name: "Eredivisie", windows: [ { ko: "19:00 UK", picks: [
+        { n: 8, fx: "AZ Alkmaar v PSV", mk: "Over 1.5 Goals", odds: "1.12" } ] } ] },
+      { name: "Ligue 1", windows: [ { ko: "19:45 UK", picks: [
+        { n: 9, fx: "Monaco v Angers", mk: "Home Win", odds: "1.28" } ] } ] },
+      { name: "Ligue 1", windows: [ { ko: "19:45 UK", picks: [
+        { n: 10, fx: "Lens v Le Havre", mk: "Home Win", odds: "1.36" } ] } ] },
+      { name: "LaLiga", windows: [ { ko: "20:00 UK", picks: [
+        { n: 11, fx: "Barcelona v Celta Vigo", mk: "Home Win", odds: "1.19" } ] } ] }
+    ],
+    passes: "FALLBACK MODE (proven model), Saturday aim of 10+ reached with 10 home wins and one Over 1.5, spread across nine leagues (only one Bundesliga leg). Weakest Slate legs: AZ v PSV Over 1.5 (shortest price), Monaco (5 players out) and Barcelona (Yamal doubtful). Passed: Bournemouth 1X, Maccabi Tel Aviv and Napoli 1X (too short, no edge), CSKA Sofia (no edge), Lille and Leipzig home (form and midweek extra time). The Medium's Napoli 2nd-half leg was dropped because the second-half scout had rejected it.",
+    tickets: [],
+    acca: { code: "PDJKZU", legs: 11, odds: "10.65", booked: "01:20 UK", note: "Proven model: 10 home wins and 1 Over 1.5, one leg per fixture." },
+    mid: {
+      code: "NMUT61", odds: "21.93", booked: "01:22 UK", landed: null,
+      results: null,
+      note: "Medium, 7 legs at 21.93: 2 GG, 2 home wins, Over 2.5, 1X and Under 3.5. No fixture shared with the Slate or Mega.",
+      legs: [
+        { fx: "Mantova v Ascoli", comp: "Serie B", ko: "14:00", mk: "Both Teams to Score (GG)", odds: "1.57" },
+        { fx: "Wolves v Southampton", comp: "Championship", ko: "15:00", mk: "Over 2.5 Goals", odds: "1.75" },
+        { fx: "Dundee v Falkirk", comp: "Scottish Premiership", ko: "15:00", mk: "Double Chance 1X", odds: "1.53" },
+        { fx: "Rayo Vallecano v Levante", comp: "LaLiga", ko: "15:15", mk: "Home Win", odds: "1.84" },
+        { fx: "AGF Aarhus v Randers", comp: "Danish Superliga", ko: "16:00", mk: "Home Win", odds: "1.49" },
+        { fx: "Eintracht Frankfurt v Werder Bremen", comp: "Bundesliga", ko: "17:30", mk: "Both Teams to Score (GG)", odds: "1.42" },
+        { fx: "Santa Clara v Porto", comp: "Liga Portugal", ko: "18:00", mk: "Under 3.5 Goals", odds: "1.34" }
+      ]
+    },
+    mega: {
+      code: "MLC4SV", odds: "252.38", booked: "01:25 UK", landed: null,
+      results: null,
+      note: "Weekend Mega (mandatory). 12 legs: 4 home wins, 4 Over 2.5, 3 GG, 1 1X, across 8 leagues. No fixture shared with the Slate or Medium. Honest chance of landing is about 0.4-0.5% (roughly 1 in 200).",
+      legs: [
+        { fx: "Racing Santander v Deportivo", comp: "LaLiga", ko: "13:00", mk: "Both Teams to Score (GG)", odds: "1.48" },
+        { fx: "RB Leipzig v Mainz", comp: "Bundesliga", ko: "14:30", mk: "Home Win", odds: "1.59" },
+        { fx: "Freiburg v Hoffenheim", comp: "Bundesliga", ko: "14:30", mk: "Home Win", odds: "1.89" },
+        { fx: "Augsburg v Cologne", comp: "Bundesliga", ko: "14:30", mk: "Over 2.5 Goals", odds: "1.45" },
+        { fx: "Istanbul BB v Fenerbahce", comp: "Super Lig", ko: "16:00", mk: "Both Teams to Score (GG)", odds: "1.50" },
+        { fx: "Motor Lublin v Lech Poznan", comp: "Ekstraklasa", ko: "16:30", mk: "Over 2.5 Goals", odds: "1.47" },
+        { fx: "Thun v Luzern", comp: "Swiss Super League", ko: "17:00", mk: "Double Chance 1X", odds: "1.48" },
+        { fx: "Villarreal v Real Sociedad", comp: "LaLiga", ko: "17:30", mk: "Home Win", odds: "1.95" },
+        { fx: "Sparta Rotterdam v NEC", comp: "Eredivisie", ko: "17:45", mk: "Over 2.5 Goals", odds: "1.45" },
+        { fx: "FC Zurich v Lugano", comp: "Swiss Super League", ko: "19:30", mk: "Both Teams to Score (GG)", odds: "1.45" },
+        { fx: "Paris FC v Le Mans", comp: "Ligue 1", ko: "19:45", mk: "Home Win", odds: "1.50" },
+        { fx: "Braga v Arouca", comp: "Liga Portugal", ko: "20:30", mk: "Over 2.5 Goals", odds: "1.95" }
+      ]
+    },
+    results: null
+  },
+  {
     date: "2026-12-04",
     label: "Friday 4 December 2026",
     built: "No slate",
