@@ -5,6 +5,13 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-12-07",
+    label: "Monday 7 December 2026",
+    built: "No slate",
+    noSlate: "No picks on Sunday 6 or Monday 7 December. The assistant session was closed, so the scheduled 1am builds did not run. Picks resume on Tuesday 8 December.",
+    results: null
+  },
+  {
     date: "2026-12-05",
     label: "Saturday 5 December 2026",
     built: "Built 01:15 UK (fallback model, all scouts + Chief Punter)",
@@ -36,8 +43,16 @@ window.SLATES = [
     tickets: [],
     acca: { code: "PDJKZU", legs: 11, odds: "10.65", booked: "01:20 UK", note: "Proven model: 10 home wins and 1 Over 1.5, one leg per fixture." },
     mid: {
-      code: "NMUT61", odds: "21.93", booked: "01:22 UK", landed: null,
-      results: null,
+      code: "NMUT61", odds: "21.93", booked: "01:22 UK", landed: false,
+      results: [
+        { status: "won", score: "2–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261205", srcName: "ESPN" },
+        { status: "won", score: "4–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205", srcName: "ESPN" },
+        { status: "won", score: "1–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?dates=20261205", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261205", srcName: "ESPN" },
+        { status: "lost", score: "2–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/den.1/scoreboard?dates=20261205", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205", srcName: "ESPN" },
+        { status: "lost", score: "2–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261205", srcName: "ESPN" }
+      ],
       note: "Medium, 7 legs at 21.93: 2 GG, 2 home wins, Over 2.5, 1X and Under 3.5. No fixture shared with the Slate or Mega.",
       legs: [
         { fx: "Mantova v Ascoli", comp: "Serie B", ko: "14:00", mk: "Both Teams to Score (GG)", odds: "1.57" },
@@ -50,8 +65,21 @@ window.SLATES = [
       ]
     },
     mega: {
-      code: "MLC4SV", odds: "252.38", booked: "01:25 UK", landed: null,
-      results: null,
+      code: "MLC4SV", odds: "252.38", booked: "01:25 UK", landed: false,
+      results: [
+        { status: "won", score: "1–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261205", srcName: "ESPN" },
+        { status: "lost", score: "1–3", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205", srcName: "ESPN" },
+        { status: "lost", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205", srcName: "ESPN" },
+        { status: "lost", score: "2–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205", srcName: "ESPN" },
+        { status: "won", score: "2–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261205", srcName: "ESPN" },
+        { status: "won", score: "2–2", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72043364", srcName: "football.com" },
+        { status: "won", score: "3–3", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:74379788", srcName: "football.com" },
+        { status: "won", score: "3–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261205", srcName: "ESPN" },
+        { status: "won", score: "0–3", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261205", srcName: "ESPN" },
+        { status: "won", score: "1–1", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:74379790", srcName: "football.com" },
+        { status: "lost", score: "0–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205", srcName: "ESPN" },
+        { status: "won", score: "3–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261205", srcName: "ESPN" }
+      ],
       note: "Weekend Mega (mandatory). 12 legs: 4 home wins, 4 Over 2.5, 3 GG, 1 1X, across 8 leagues. No fixture shared with the Slate or Medium. Honest chance of landing is about 0.4-0.5% (roughly 1 in 200).",
       legs: [
         { fx: "Racing Santander v Deportivo", comp: "LaLiga", ko: "13:00", mk: "Both Teams to Score (GG)", odds: "1.48" },
@@ -68,7 +96,20 @@ window.SLATES = [
         { fx: "Braga v Arouca", comp: "Liga Portugal", ko: "20:30", mk: "Over 2.5 Goals", odds: "1.95" }
       ]
     },
-    results: null
+    results: {
+      1: { status: "won", score: "4–0", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:73866654", srcName: "football.com" },
+      2: { status: "won", score: "4–0", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72942592", srcName: "football.com" },
+      3: { status: "lost", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205", srcName: "ESPN" },
+      4: { status: "won", score: "3–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205", srcName: "ESPN" },
+      5: { status: "won", score: "5–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?dates=20261205", srcName: "ESPN" },
+      6: { status: "won", score: "2–0", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72204004", srcName: "football.com" },
+      7: { status: "won", score: "4–2", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72522214", srcName: "football.com" },
+      8: { status: "won", score: "1–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261205", srcName: "ESPN" },
+      9: { status: "won", score: "2–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205", srcName: "ESPN" },
+      10: { status: "lost", score: "0–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205", srcName: "ESPN" },
+      11: { status: "won", score: "4–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261205", srcName: "ESPN" }
+    },
+    settled: "Settled: Slate PDJKZU went 9 of 11 (Middlesbrough 1–1 Derby and Lens 0–1 Le Havre lost), ending the run of 4 straight Slates. Medium NMUT61 5 of 7 (AGF 2–2, Santa Clara 2–2 Porto lost). Mega MLC4SV 8 of 12."
   },
   {
     date: "2026-12-04",

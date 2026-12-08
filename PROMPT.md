@@ -112,3 +112,9 @@ Away team Over 0.5 ("away to score") has lost 3 times out of the last few uses (
 
 ## 15. Rate-limit safe runs (2026-12-04)
 On 4 Dec all five scouts failed at once with a 429 usage-limit error. From now on, run at most TWO agents at a time (home + goals, then gg + team-goals, then second-half; corners only when the odds table has corner prices), then chief-punter. If an agent hits a 429, wait a few minutes and rerun only that one.
+
+## 16. Shots markets added (user, 2026-12-06)
+- New markets: Total Shots, Home Team Total Shots, Away Team Total Shots (Over/Under lines). Use them in the Medium and Mega (and the Slate only if a line is genuinely very safe, priced 1.10+).
+- Pull their prices into the odds table when football.com offers them. Run the shots-scout alongside the other scouts whenever shot prices exist.
+- Away Team Total Shots is allowed (the s14 pause covers away-to-score only).
+- Evidence: each side's shots for/against per game home/away, opponent style (low block concedes volume but blocks; favourites rack up shots), cup rotation, red-card and game-state risk. Prefer Overs on dominant favourites' own shot lines and on open games; avoid lines in cagey finals or one-sided games where the favourite stops attacking early.

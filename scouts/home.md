@@ -12,3 +12,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 1 Dec: Kobe 1–0, FCSB 4–0, NAC 5–1, Plymouth 1X (2–2) won. Slate LANDED again.
 - 2 Dec: Heerenveen 3–0, Liverpool 2–1 won (Slate LANDED). AEK 1–0 won (Medium).
 - 3 Dec: Ajax 5–2 won; Spurs 1X 1–1 won (a straight win would have lost).
+- 5 Dec: Sheriff 4–0, Bangkok Utd 4–0, Leverkusen 3–1, Celtic 5–1, Ross County 2–0, TNS 4–2, Monaco 2–1, Barcelona 4–1 won. Middlesbrough 1–1 Derby LOST (top v bottom, but Boro lost 0–2 the week before; 0 edge). Lens 0–1 Le Havre LOST (bottom side winless in 12; Lens had conceded in 17 straight, which also cuts their margin). Mega homes: Villarreal 3–1 won; Leipzig 1–3 (ET cup midweek: the flagged fatigue was real), Freiburg 1–1, Paris FC 0–0 lost. Medium: Rayo 2–1 won, Dundee 1X 1–0 won, AGF 2–2 LOST. LESSON: drop 0-edge homes and favourites coming off extra-time midweek, even at 1.25.

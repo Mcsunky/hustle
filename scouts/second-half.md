@@ -11,3 +11,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 30 Nov: Lillestrøm 2H won (HT 1–0, FT 2–0). Beşiktaş v Galatasaray LOST (HT 1–1, FT 1–1): first loss, now 10 of 11. Avoid tense derbies.
 - 1 Dec: Extremadura v Betis won (HT 1–1, FT 1–3). Now 11 of 12.
 - 2 Dec: Como 2H won (HT 0–0, FT 0–2). Now 12 of 13.
+- 5 Dec (none used): Paris FC 0–0 would have LOST. Half-time splits for Freiburg, Lens, Monaco and Augsburg not checked.
