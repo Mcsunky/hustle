@@ -26,6 +26,7 @@ async (page) => {
     if (p.tab) { await page.getByText(p.tab, { exact: true }).first().click(); await page.waitForTimeout(1500); }
     log.push(await page.evaluate(async (p) => {
       const sleep = ms => new Promise(r => setTimeout(r, ms));
+      try { const ev = (await (await fetch('/api/ng/factsCenter/event?eventId=sr%3Amatch%3A' + p.id)).json()).data; if (ev && ev.estimateStartTime && ev.estimateStartTime <= Date.now()) return 'ERR already started ' + p.id; } catch (e) {}
       for (let i = 0; i < 8; i++) { window.scrollTo(0, document.body.scrollHeight); await sleep(400); }
       const hp = [...document.querySelectorAll('p')].find(x => x.textContent.trim() === p.hdr && x.parentElement?.parentElement?.parentElement?.querySelector('button'));
       if (!hp) return 'ERR no header ' + p.hdr;
