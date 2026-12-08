@@ -20,7 +20,7 @@ window.SLATES = [
       { name: "Championship", windows: [ { ko: "20:00 UK", picks: [
         { n: 5, fx: "Birmingham v Watford", mk: "Home Win", odds: "1.48" } ] } ] }
     ],
-    passes: "FALLBACK MODE, Champions League night. Short Slate of 5 legs (weekday, no odds target). Passed: Villarreal and Bayern home wins (injuries, no edge after the 5 Dec lesson on 0-edge homes), VVV Over 1.5 (last meeting 0-0), Napoli (194 minutes without a goal). NEW: shots markets (rule 16) start today as a pilot, one shots leg per slip. The planned QPR v Wolves shots Over 25.5 was suspended at booking, so the Medium took Over 24.5 (1.59) and finishes at 18.88, a little under the usual 20. No Mega (weekday, not 12 genuine legs).",
+    passes: "FALLBACK MODE, Champions League night. Short Slate of 5 legs (weekday, no odds target). Passed: Villarreal and Bayern home wins (injuries, no edge after the 5 Dec lesson on 0-edge homes), VVV Over 1.5 (last meeting 0-0), Napoli (194 minutes without a goal). NEW: shots markets (rule 16) start today as a pilot, one shots leg per slip. The planned QPR v Wolves shots Over 25.5 was suspended at booking, so the Medium took Over 24.5 (1.59) and finishes at 18.88, a little under the usual 20. A weekday Mega (T4VF6S) was added on request.",
     tickets: [],
     acca: { code: "WD06F5", legs: 5, odds: "3.72", booked: "09:40 UK", note: "Proven model: 2 home wins, 2 Over 1.5 and 1 Under 3.5. About a 30% chance." },
     mid: {
@@ -35,6 +35,25 @@ window.SLATES = [
         { fx: "Roma v Sporting", comp: "Champions League", ko: "20:00", mk: "2nd Half Over 0.5 Goals", odds: "1.15" },
         { fx: "Aston Villa v PSG", comp: "Champions League", ko: "20:00", mk: "Both Teams to Score (GG)", odds: "1.47" },
         { fx: "Barcelona v Man City", comp: "Champions League", ko: "20:00", mk: "Under 3.5 Goals", odds: "2.10" }
+      ]
+    },
+    mega: {
+      code: "T4VF6S", odds: "361.10", booked: "10:35 UK", landed: null,
+      results: null,
+      note: "Weekday Mega on request. 12 legs: 4 home wins, 4 GG, 3 Over 2.5 and 1 total shots, mostly English non-league and Serie B. No fixture shared with the Slate or Medium. Honest chance of landing is about 0.3% (roughly 1 in 300).",
+      legs: [
+        { fx: "Al Shorta v East Bengal", comp: "AFC Champions League Two", ko: "16:00", mk: "Home Win", odds: "1.50" },
+        { fx: "Ascoli v Juve Stabia", comp: "Serie B", ko: "16:15", mk: "Both Teams to Score (GG)", odds: "1.85" },
+        { fx: "VVV Venlo v RKC Waalwijk", comp: "Eerste Divisie", ko: "17:45", mk: "Over 2.5 Goals", odds: "1.45" },
+        { fx: "Sampdoria v Modena", comp: "Serie B", ko: "18:30", mk: "Both Teams to Score (GG)", odds: "1.88" },
+        { fx: "Southend v Boston United", comp: "National League", ko: "19:45", mk: "Home Win", odds: "1.47" },
+        { fx: "Hereford v Buxton", comp: "National League North", ko: "19:45", mk: "Home Win", odds: "1.66" },
+        { fx: "Hednesford v Merthyr", comp: "National League North", ko: "19:45", mk: "Home Win", odds: "1.73" },
+        { fx: "Blackburn v Norwich", comp: "Championship", ko: "19:45", mk: "Both Teams to Score (GG)", odds: "1.75" },
+        { fx: "Brackley v Telford", comp: "National League North", ko: "19:45", mk: "Both Teams to Score (GG)", odds: "1.65" },
+        { fx: "Spennymoor v Morecambe", comp: "National League North", ko: "19:45", mk: "Over 2.5 Goals", odds: "1.55" },
+        { fx: "Aldershot v Altrincham", comp: "National League", ko: "19:45", mk: "Over 2.5 Goals", odds: "1.55" },
+        { fx: "Bayern Munich v Slavia Prague", comp: "Champions League", ko: "20:00", mk: "Total Shots Over 30.5", odds: "1.63" }
       ]
     },
     results: null

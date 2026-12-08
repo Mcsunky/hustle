@@ -33,7 +33,7 @@ async (page) => {
       if (!/\d\.\d\d/.test(blk().innerText)) { hp.click(); await sleep(1000); }
       const b = blk(); let el;
       if (p.grid) { const rp = [...b.querySelectorAll('p')].find(x => x.textContent.trim() === 'Home'); el = rp?.parentElement.children[1]?.children[1]; }
-      else if (p.row) { const rp = [...b.querySelectorAll('p')].find(x => x.textContent.trim() === p.row); el = rp?.parentElement.parentElement.children[1]?.children[p.col||0]; }
+      else if (p.row) { let rp = [...b.querySelectorAll('p')].find(x => x.textContent.trim() === p.row); if (!rp || !rp.parentElement.parentElement.children[1]?.innerText.trim()) { const sm = [...b.querySelectorAll('*')].find(e => e.children.length === 0 && e.textContent.trim() === 'Show more'); if (sm) { sm.click(); await sleep(1200); } rp = [...b.querySelectorAll('p')].find(x => x.textContent.trim() === p.row); } el = rp?.parentElement.parentElement.children[1]?.children[p.col||0]; }
       else { const c = [...b.querySelectorAll('div')].filter(d => new RegExp('^' + p.label + '\\s+\\d+\\.\\d+$').test(d.innerText.trim())); c.sort((a, z) => a.querySelectorAll('*').length - z.querySelectorAll('*').length); el = c[0]; }
       if (!el) return 'ERR no outcome';
       el.scrollIntoView({ block: 'center' }); el.click(); await sleep(900);
@@ -45,6 +45,7 @@ async (page) => {
   const total = await page.evaluate(() => { const t = document.body.innerText.match(/Total Odds\s*([\d.,]+)/); return t ? t[1] : '?'; });
   let code = 'NOT BOOKED';
   if (legs.length === PICKS.length && !legs.some(l => /Unavailable/.test(l))) {
+    if (await page.getByText('Accept Changes', { exact: true }).last().isVisible().catch(() => false)) { await page.getByText('Accept Changes', { exact: true }).last().click(); await page.waitForTimeout(1500); }
     await page.getByText('Book Bet', { exact: true }).last().click();
     await page.getByText('Booking Code').first().waitFor({ timeout: 15000 });
     await page.waitForTimeout(1500);
