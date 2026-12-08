@@ -7,7 +7,7 @@ window.SLATES = [
   {
     date: "2026-12-08",
     label: "Tuesday 8 December 2026",
-    built: "Built 11:50 UK (late: no 1am run after two missed days; fallback model, 7 scouts + Chief Punter)",
+    built: "Built 09:50 UK (late: no 1am run after two missed days; fallback model, 7 scouts + Chief Punter)",
     comps: [
       { name: "National League", windows: [ { ko: "19:00 UK", picks: [
         { n: 1, fx: "Boreham Wood v Sutton United", mk: "Home Win", odds: "1.32" } ] } ] },
@@ -22,9 +22,9 @@ window.SLATES = [
     ],
     passes: "FALLBACK MODE, Champions League night. Short Slate of 5 legs (weekday, no odds target). Passed: Villarreal and Bayern home wins (injuries, no edge after the 5 Dec lesson on 0-edge homes), VVV Over 1.5 (last meeting 0-0), Napoli (194 minutes without a goal). NEW: shots markets (rule 16) start today as a pilot, one shots leg per slip. The planned QPR v Wolves shots Over 25.5 was suspended at booking, so the Medium took Over 24.5 (1.59) and finishes at 18.88, a little under the usual 20. No Mega (weekday, not 12 genuine legs).",
     tickets: [],
-    acca: { code: "WD06F5", legs: 5, odds: "3.72", booked: "11:40 UK", note: "Proven model: 2 home wins, 2 Over 1.5 and 1 Under 3.5. About a 30% chance." },
+    acca: { code: "WD06F5", legs: 5, odds: "3.72", booked: "09:40 UK", note: "Proven model: 2 home wins, 2 Over 1.5 and 1 Under 3.5. About a 30% chance." },
     mid: {
-      code: "L79KES", odds: "18.88", booked: "11:55 UK", landed: null,
+      code: "L79KES", odds: "18.88", booked: "09:50 UK", landed: null,
       results: null,
       note: "Medium, 7 legs: 2 home wins, total corners, total shots (first shots pick), 2nd-half goal, GG and Under 3.5. No fixture shared with the Slate. About a 5% chance.",
       legs: [
