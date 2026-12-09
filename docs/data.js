@@ -24,8 +24,16 @@ window.SLATES = [
     tickets: [],
     acca: { code: "WD06F5", legs: 5, odds: "3.72", booked: "09:40 UK", note: "Proven model: 2 home wins, 2 Over 1.5 and 1 Under 3.5. About a 30% chance." },
     mid: {
-      code: "L79KES", odds: "18.88", booked: "09:50 UK", landed: null,
-      results: null,
+      code: "L79KES", odds: "18.88", booked: "09:50 UK", landed: false,
+      results: [
+        { status: "lost", score: "0–1", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72759578", srcName: "football.com" },
+        { status: "won", score: "1–1, 15 corners", src: "https://site.web.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401880107", srcName: "ESPN" },
+        { status: "lost", score: "0–1, 24 shots", src: "https://site.web.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401880109", srcName: "ESPN" },
+        { status: "lost", score: "1–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261208", srcName: "ESPN" },
+        { status: "lost", score: "0–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208", srcName: "ESPN" },
+        { status: "won", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208", srcName: "ESPN" }
+      ],
       note: "Medium, 7 legs: 2 home wins, total corners, total shots (first shots pick), 2nd-half goal, GG and Under 3.5. No fixture shared with the Slate. About a 5% chance.",
       legs: [
         { fx: "South Shields v Scarborough", comp: "National League North", ko: "19:45", mk: "Home Win", odds: "1.35" },
@@ -38,8 +46,21 @@ window.SLATES = [
       ]
     },
     mega: {
-      code: "WD0BBZ", odds: "378.63", booked: "16:28 UK", landed: null,
-      results: null,
+      code: "WD0BBZ", odds: "378.63", booked: "16:28 UK", landed: false,
+      results: [
+        { status: "won", score: "0–3", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261208", srcName: "ESPN" },
+        { status: "lost", score: "1–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261208", srcName: "ESPN" },
+        { status: "won", score: "3–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261208", srcName: "ESPN" },
+        { status: "lost", score: "0–1", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72759574", srcName: "football.com" },
+        { status: "won", score: "1–0", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72759572", srcName: "football.com" },
+        { status: "won", score: "2–1", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72759576", srcName: "football.com" },
+        { status: "won", score: "2–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261208", srcName: "ESPN" },
+        { status: "won", score: "2–4", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72759566", srcName: "football.com" },
+        { status: "won", score: "1–3", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72758424", srcName: "football.com" },
+        { status: "lost", score: "0–1", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72759584", srcName: "football.com" },
+        { status: "lost", score: "1–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261208", srcName: "ESPN" },
+        { status: "lost", score: "3–5, 30 shots", src: "https://site.web.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915284", srcName: "ESPN" }
+      ],
       note: "Weekday Mega on request. 12 legs: 4 home wins, 4 GG, 3 Over 2.5 and 1 total shots, mostly English non-league and Serie B. No fixture shared with the Slate or Medium. Honest chance of landing is about 0.3% (roughly 1 in 300). Rebooked at 16:28: the first code included two games that had already kicked off, so they were swapped for Macclesfield and Horsham GG.",
       legs: [
         { fx: "VVV Venlo v RKC Waalwijk", comp: "Eerste Divisie", ko: "17:45", mk: "Over 2.5 Goals", odds: "1.45" },
@@ -56,7 +77,14 @@ window.SLATES = [
         { fx: "Bayern Munich v Slavia Prague", comp: "Champions League", ko: "20:00", mk: "Total Shots Over 30.5", odds: "1.63" }
       ]
     },
-    results: null
+    results: {
+      1: { status: "lost", score: "2–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261208", srcName: "ESPN" },
+      2: { status: "won", score: "2–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261208", srcName: "ESPN" },
+      3: { status: "won", score: "0–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261208", srcName: "ESPN" },
+      4: { status: "won", score: "3–3", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208", srcName: "ESPN" },
+      5: { status: "lost", score: "3–3", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261208", srcName: "ESPN" }
+    },
+    settled: "Settled: Slate WD06F5 went 3 of 5 (Boreham Wood 2–2 Sutton and Birmingham 3–3 Watford lost). Medium L79KES 3 of 7. Mega WD0BBZ 7 of 12. Both shots legs missed by one shot (QPR v Wolves 24, Bayern v Slavia 30); West Brom v Cardiff corners won with 15."
   },
   {
     date: "2026-12-07",

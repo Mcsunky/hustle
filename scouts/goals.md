@@ -15,3 +15,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 1 Dec: O1.5 RKC 1–2, Willem II 1–1, Orient 2–1, Barnsley 2–2, Coventry 2–0 all won. Oxford O1.5 2–1 won; Blackpool U3.5 0–2 won.
 - 2 Dec: O1.5 Haifa 2–2, St Gallen 1–2, Man City 2–0, Hearts 4–1 won; Hull U3.5 1–1 won. O2.5 Chelsea 2–1 and Bochum 1–2 won.
 - 5 Dec: AZ v PSV O1.5 1–2 won. Medium: Wolves O2.5 4–1 won; Santa Clara v Porto U3.5 LOST (2–2). Mega O2.5: Motor 2–2, Sparta 0–3, Braga 3–2 won; Augsburg 2–0 LOST. Unscored O1.5 picks: Frankfurt 2–1, Celtic 5–1, Zurich 1–1, Thun 3–3, Leverkusen 3–1, Freiburg 1–1, Motor 2–2 all would have won; Leipzig 1–3 too.
+- 8 Dec: O1.5 West Ham 0–2 and AEK 3–3 won; Wrexham U3.5 2–0 won; Barca v City U3.5 2–1 won. Mega O2.5: VVV 0–3 won; Spennymoor 0–1 and Aldershot 1–0 LOST (non-league Overs on thin data).

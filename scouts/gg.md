@@ -9,3 +9,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 30 Nov: Miedź 2–1 and Catanzaro 2–1 GG won.
 - 2 Dec: Leverkusen 3–3 GG won; Real Sociedad 0–4 Real Madrid GG LOST.
 - 5 Dec: Medium: Mantova 2–2 and Frankfurt 2–1 GG won. Mega: Racing 1–2, Başakşehir 2–2, Zurich 1–1 GG won (3/3). Unused: Sparta 0–3 lost, AZ 1–2, Villarreal 3–1, Thun 3–3 won.
+- 8 Dec: Villa 1–1 PSG GG won. Mega: Blackburn 2–2, Brackley 2–4, Horsham 1–3 won; Sampdoria 1–0 Modena LOST (Modena's defence, flagged).
