@@ -13,3 +13,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 2 Dec: Como 2H won (HT 0–0, FT 0–2). Now 12 of 13.
 - 5 Dec (none used): Paris FC 0–0 would have LOST. Half-time splits for Freiburg, Lens, Monaco and Augsburg not checked.
 - 8 Dec: Roma 0–0 Sporting 2H O0.5 LOST (high-confidence pick; first loss since the derby rule). Now 12 of 15 incl. the unused Paris FC.
+- 9 Dec: Verona v Avellino 2H O0.5 LOST (1–0, goal at 45+1, nothing after HT). Second loss in a row on low-edge picks (Roma 0–0). Now 12 of 16. Only take 2H legs with a verified edge, not 'unverified' ones.

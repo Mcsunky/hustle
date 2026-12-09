@@ -9,3 +9,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 28 Nov: USER RULE: the Home Team Total Corners market is discontinued in all slips.
 - 28 Nov: PSG v Lorient total U9.5 LOST (14; PSG took 10). Total-corner Unders against an elite home side are unreliable.
 - 8 Dec: West Brom v Cardiff total O9.5 WON (6+9 = 15).
+- 9 Dec: Dortmund v Inter total O8.5 WON (4+6 = 10).

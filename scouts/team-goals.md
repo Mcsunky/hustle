@@ -12,3 +12,4 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 1 Dec: Leicester to score LOST (0–3). This is the third away-to-score loss, so STOP using away-to-score. Inter O1.5 LOST (1–0, rotated cup XI).
 - 2 Dec: Newcastle to score won; Bournemouth to score LOST (0–0); Barcelona O1.5 won (2–1).
 - 5 Dec (unused): Ross County O1.5 won (2–0); Barcelona O1.5 won (4–1); Racing to score won (1–2); Leipzig O1.5 LOST (1–3).
+- 9 Dec: Mohun Bagan O1.5 LOST (0–1 v Bengaluru; a top-5 side, home record built on 8–0/6–0 v weak teams).

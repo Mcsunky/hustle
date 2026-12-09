@@ -22,8 +22,15 @@ window.SLATES = [
     tickets: [],
     acca: { code: "WD0HSZ", legs: 4, odds: "2.84", booked: "01:28 UK", note: "Proven model: 2 Over 1.5, 1 double chance and 1 Under 3.5. About a 40% chance." },
     mid: {
-      code: "U4HWUY", odds: "21.63", booked: "01:30 UK", landed: null,
-      results: null,
+      code: "U4HWUY", odds: "21.63", booked: "01:30 UK", landed: false,
+      results: [
+        { status: "lost", score: "0–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ind.1/scoreboard?dates=20261209", srcName: "ESPN" },
+        { status: "lost", score: "1–0 (goal 45+1, none after HT)", src: "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.2/summary?event=401899503", srcName: "ESPN" },
+        { status: "lost", score: "2–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261209", srcName: "ESPN" },
+        { status: "won", score: "2–0, 26 shots", src: "https://site.web.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401880103", srcName: "ESPN" },
+        { status: "won", score: "2–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209", srcName: "ESPN" },
+        { status: "won", score: "2–1, 10 corners", src: "https://site.web.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915368", srcName: "ESPN" }
+      ],
       note: "Medium, 6 legs: home team goals, 2nd-half goal, home win, total shots Under, Under 3.5 and total corners. No fixture shared with the Slate. About a 5% chance.",
       legs: [
         { fx: "Mohun Bagan v Bengaluru", comp: "Indian Super League", ko: "14:00", mk: "Mohun Bagan Over 1.5 Goals", odds: "1.90" },
@@ -34,7 +41,13 @@ window.SLATES = [
         { fx: "Dortmund v Inter", comp: "Champions League", ko: "20:00", mk: "Total Corners Over 8.5", odds: "1.61" }
       ]
     },
-    results: null
+    results: {
+      1: { status: "lost", score: "0–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209", srcName: "ESPN" },
+      2: { status: "won", score: "1–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209", srcName: "ESPN" },
+      3: { status: "won", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261209", srcName: "ESPN" },
+      4: { status: "won", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209", srcName: "ESPN" }
+    },
+    settled: "Settled: Slate WD0HSZ went 3 of 4 (Betis 0–0 Como, the Over 1.5 leg, lost). Medium U4HWUY 3 of 6. First shots win: Lincoln v Stoke had 26 shots v the Under 26.5 line; Dortmund v Inter corners won with 10."
   },
   {
     date: "2026-12-08",

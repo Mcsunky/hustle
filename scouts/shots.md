@@ -1,2 +1,3 @@
 # Shots scout record (from 2026-12-06)
 - 8 Dec (first day): QPR v Wolves total shots O24.5 LOST with 24 (12+12). Bayern v Slavia O30.5 LOST with 30 (23+7). ESPN totalShots matched the line definition. LESSON: the market lines were accurate; the scout's 15-19/game source averages overstated volume. Shade source averages down ~15% and only take lines 2+ shots below the adjusted mean.
+- 9 Dec: Lincoln v Stoke total shots U26.5 WON with 26 (15+11) — by half a shot. Raw-average method (no extra shade) worked; line was close to fair, so keep picks only where the raw average sits 2+ shots from the line. Record 1 of 3.
