@@ -5,6 +5,38 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-12-09",
+    label: "Wednesday 9 December 2026",
+    built: "Built 01:30 UK (fallback model, 7 scouts + Chief Punter)",
+    comps: [
+      { name: "Champions League", windows: [ { ko: "17:45 UK", picks: [
+        { n: 1, fx: "Betis v Como", mk: "Over 1.5 Goals", odds: "1.16" } ] } ] },
+      { name: "Champions League", windows: [ { ko: "20:00 UK", picks: [
+        { n: 2, fx: "Liverpool v Porto", mk: "Over 1.5 Goals", odds: "1.16" } ] } ] },
+      { name: "Championship", windows: [ { ko: "20:00 UK", picks: [
+        { n: 3, fx: "Southampton v Burnley", mk: "Double Chance 1X", odds: "1.20" } ] } ] },
+      { name: "Champions League", windows: [ { ko: "20:00 UK", picks: [
+        { n: 4, fx: "PSV v Atlético Madrid", mk: "Under 3.5 Goals", odds: "1.76" } ] } ] }
+    ],
+    passes: "FALLBACK MODE, Champions League night two. After yesterday's two home-win draws the Slate is short and safe: two Over 1.5, Southampton 1X (not the straight win at 1.66) and PSV v Atlético Under 3.5 (PSV under 1.5 goals in 7 straight UCL games). Arsenal v Real Madrid excluded (Arsenal rule). Passed: National League home wins (lost 4 of 7 yesterday), Lens (1–9 recent defeat), Betis GG (Como blanked twice). Medium: two weak Chief Punter legs (Derby 2nd half, Lens 1X) replaced by scout-backed Mohun Bagan Over 1.5 and Verona 2nd half. Shots pick is an Under after both Overs missed by one shot yesterday. No Mega (weekday, not 12 genuine legs).",
+    tickets: [],
+    acca: { code: "WD0HSZ", legs: 4, odds: "2.84", booked: "01:28 UK", note: "Proven model: 2 Over 1.5, 1 double chance and 1 Under 3.5. About a 40% chance." },
+    mid: {
+      code: "U4HWUY", odds: "21.63", booked: "01:30 UK", landed: null,
+      results: null,
+      note: "Medium, 6 legs: home team goals, 2nd-half goal, home win, total shots Under, Under 3.5 and total corners. No fixture shared with the Slate. About a 5% chance.",
+      legs: [
+        { fx: "Mohun Bagan v Bengaluru", comp: "Indian Super League", ko: "14:00", mk: "Mohun Bagan Over 1.5 Goals", odds: "1.90" },
+        { fx: "Hellas Verona v Avellino", comp: "Serie B", ko: "18:00", mk: "2nd Half Over 0.5 Goals", odds: "1.22" },
+        { fx: "Palermo v Cremonese", comp: "Serie B", ko: "19:00", mk: "Home Win", odds: "1.84" },
+        { fx: "Lincoln v Stoke", comp: "Championship", ko: "19:45", mk: "Total Shots Under 26.5", odds: "1.80" },
+        { fx: "LASK v Fenerbahçe", comp: "Champions League", ko: "20:00", mk: "Under 3.5 Goals", odds: "1.75" },
+        { fx: "Dortmund v Inter", comp: "Champions League", ko: "20:00", mk: "Total Corners Over 8.5", odds: "1.61" }
+      ]
+    },
+    results: null
+  },
+  {
     date: "2026-12-08",
     label: "Tuesday 8 December 2026",
     built: "Built 09:50 UK (late: no 1am run after two missed days; fallback model, 7 scouts + Chief Punter)",
