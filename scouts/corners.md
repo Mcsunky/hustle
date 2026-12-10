@@ -10,3 +10,6 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 28 Nov: PSG v Lorient total U9.5 LOST (14; PSG took 10). Total-corner Unders against an elite home side are unreliable.
 - 8 Dec: West Brom v Cardiff total O9.5 WON (6+9 = 15).
 - 9 Dec: Dortmund v Inter total O8.5 WON (4+6 = 10).
+
+## 2026-12-10 outcome
+St Truiden 2–0 Ajax, Corners O9.5 (LOST, ESPN shows 4: 2 each. The mirrored stats look suspicious but no other source was available). Lesson: avoid total-corners Overs when the underdog is at home against a possession side that may sit on a lead.

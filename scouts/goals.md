@@ -17,3 +17,6 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 - 5 Dec: AZ v PSV O1.5 1–2 won. Medium: Wolves O2.5 4–1 won; Santa Clara v Porto U3.5 LOST (2–2). Mega O2.5: Motor 2–2, Sparta 0–3, Braga 3–2 won; Augsburg 2–0 LOST. Unscored O1.5 picks: Frankfurt 2–1, Celtic 5–1, Zurich 1–1, Thun 3–3, Leverkusen 3–1, Freiburg 1–1, Motor 2–2 all would have won; Leipzig 1–3 too.
 - 8 Dec: O1.5 West Ham 0–2 and AEK 3–3 won; Wrexham U3.5 2–0 won; Barca v City U3.5 2–1 won. Mega O2.5: VVV 0–3 won; Spennymoor 0–1 and Aldershot 1–0 LOST (non-league Overs on thin data).
 - 9 Dec: O1.5 Liverpool 1–2 won; Betis 0–0 Como LOST (Como had 9 out and had blanked twice: the GG scout's flag should also have vetoed the Over 1.5). PSV U3.5 1–1 won; LASK U3.5 2–2 won. LESSON: when one scout flags a side that can't score, veto that fixture's goal legs in every market.
+
+## 2026-12-10 outcome
+Slate: Marseille 1–1 Celta U3.5 (won), Hajduk 0–4 Nordsjaelland O1.5 (won, all goals from the away side), Milan 3–0 Sunderland O1.5 (won). Medium: Levski 3–3 Lillestrom U3.5 (LOST), Mjallby 0–1 Pafos O2.5 (LOST). Getafe, vetoed for 0 goals in 7, won 4–1 against Inter d'Escaldes, so scoring droughts don't apply against minnows. Lesson: Unders in Conference/Europa ties between mid-level sides are volatile; prefer Over 1.5 for the Slate.

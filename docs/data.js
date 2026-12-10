@@ -24,7 +24,17 @@ window.SLATES = [
     tickets: [],
     acca: { code: "NJUTYA", legs: 6, odds: "6.15", booked: "01:28 UK", note: "Proven model: 3 home wins, 2 Over 1.5 and 1 Under 3.5." },
     mid: {
-      code: "TDF9H2", odds: "43.10", booked: "01:30 UK", landed: null, results: null,
+      code: "TDF9H2", odds: "43.10", booked: "01:30 UK", landed: false,
+      results: [
+        { status: "won", score: "2–1 (2nd half 2–0)", src: "https://site.web.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915733", srcName: "ESPN" },
+        { status: "lost", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210", srcName: "ESPN" },
+        { status: "lost", score: "3–3", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210", srcName: "ESPN" },
+        { status: "won", score: "1–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210", srcName: "ESPN" },
+        { status: "won", score: "2–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210", srcName: "ESPN" },
+        { status: "lost", score: "2–2, 24 shots (18+6)", src: "https://site.web.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915732", srcName: "ESPN" },
+        { status: "lost", score: "2–0, 4 corners (ESPN)", src: "https://site.web.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915630", srcName: "ESPN" },
+        { status: "lost", score: "0–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210", srcName: "ESPN" }
+      ],
       note: "Medium, 8 legs: 2nd-half goal, team goals, Under 3.5, home win, GG, total shots, total corners and Over 2.5. No fixture shared with the Slate. About a 3% chance.",
       legs: [
         { fx: "Freiburg v Panathinaikos", comp: "Conference League", ko: "17:45", mk: "2nd Half Over 0.5 Goals", odds: "1.24" },
@@ -37,7 +47,15 @@ window.SLATES = [
         { fx: "Mjällby v Pafos", comp: "Conference League", ko: "20:00", mk: "Over 2.5 Goals", odds: "1.93" }
       ]
     },
-    results: null
+    results: {
+      1: { status: "won", score: "1–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210", srcName: "ESPN" },
+      2: { status: "won", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210", srcName: "ESPN" },
+      3: { status: "won", score: "2–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210", srcName: "ESPN" },
+      4: { status: "won", score: "0–4", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210", srcName: "ESPN" },
+      5: { status: "lost", score: "2–3", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210", srcName: "ESPN" },
+      6: { status: "won", score: "3–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210", srcName: "ESPN" }
+    },
+    settled: "Slate 5/6 (lost on Bournemouth 2–3 Plzen). Medium 4/8 (Copenhagen 1–1, Levski 3–3, Brighton 24 shots v 27.5, St Truiden v Ajax 4 corners, Mjällby 0–1)."
   },
   {
     date: "2026-12-09",
