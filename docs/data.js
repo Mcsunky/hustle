@@ -5,6 +5,41 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-12-10",
+    label: "Thursday 10 December 2026",
+    built: "Built 01:30 UK (fallback model, 7 scouts + Chief Punter)",
+    comps: [
+      { name: "Europa League", windows: [ { ko: "17:45 UK", picks: [
+        { n: 1, fx: "AZ v Sturm Graz", mk: "Home Win", odds: "1.45" },
+        { n: 2, fx: "Marseille v Celta Vigo", mk: "Under 3.5 Goals", odds: "1.44" } ] } ] },
+      { name: "Conference League", windows: [ { ko: "17:45 UK", picks: [
+        { n: 3, fx: "Trabzonspor v Jablonec", mk: "Home Win", odds: "1.44" } ] } ] },
+      { name: "Conference League", windows: [ { ko: "20:00 UK", picks: [
+        { n: 4, fx: "Hajduk Split v Nordsjaelland", mk: "Over 1.5 Goals", odds: "1.23" } ] } ] },
+      { name: "Europa League", windows: [ { ko: "20:00 UK", picks: [
+        { n: 5, fx: "Bournemouth v Viktoria Plzen", mk: "Home Win", odds: "1.30" },
+        { n: 6, fx: "Milan v Sunderland", mk: "Over 1.5 Goals", odds: "1.28" } ] } ] }
+    ],
+    passes: "FALLBACK MODE, Europa and Conference League night. Three home wins, two Over 1.5 and one Under 3.5 (Marseille v Celta). Vetoes: Getafe (no goals in 7), Marseille 2nd half, Brighton GG. Rennes, Anderlecht and Brann left out. No Arsenal games today. Europa League 'SRL' virtual games excluded. Medium: eight different markets, including one shots leg (Brighton v Monaco) and one corners leg (St Truiden v Ajax). No Mega (weekday, not 12 genuine legs).",
+    tickets: [],
+    acca: { code: "NJUTYA", legs: 6, odds: "6.15", booked: "01:28 UK", note: "Proven model: 3 home wins, 2 Over 1.5 and 1 Under 3.5." },
+    mid: {
+      code: "TDF9H2", odds: "43.10", booked: "01:30 UK", landed: null, results: null,
+      note: "Medium, 8 legs: 2nd-half goal, team goals, Under 3.5, home win, GG, total shots, total corners and Over 2.5. No fixture shared with the Slate. About a 3% chance.",
+      legs: [
+        { fx: "Freiburg v Panathinaikos", comp: "Conference League", ko: "17:45", mk: "2nd Half Over 0.5 Goals", odds: "1.24" },
+        { fx: "Copenhagen v Lugano", comp: "Conference League", ko: "17:45", mk: "Copenhagen Over 1.5 Goals", odds: "1.76" },
+        { fx: "Levski Sofia v Lillestrøm", comp: "Europa League", ko: "20:00", mk: "Under 3.5 Goals", odds: "1.39" },
+        { fx: "Hearts v Borac Banja Luka", comp: "Conference League", ko: "20:00", mk: "Home Win", odds: "1.48" },
+        { fx: "Lyon v Union SG", comp: "Europa League", ko: "20:00", mk: "GG (both teams score)", odds: "1.70" },
+        { fx: "Brighton v Monaco", comp: "Conference League", ko: "20:00", mk: "Total Shots Over 27.5", odds: "1.59" },
+        { fx: "St Truiden v Ajax", comp: "Conference League", ko: "20:00", mk: "Total Corners Over 9.5", odds: "1.84" },
+        { fx: "Mjällby v Pafos", comp: "Conference League", ko: "20:00", mk: "Over 2.5 Goals", odds: "1.93" }
+      ]
+    },
+    results: null
+  },
+  {
     date: "2026-12-09",
     label: "Wednesday 9 December 2026",
     built: "Built 01:30 UK (fallback model, 7 scouts + Chief Punter)",
