@@ -16,3 +16,6 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 
 ## 2026-12-10 outcome
 Copenhagen v Lugano: Copenhagen O1.5 at 1.76 (LOST, 1–1). Lesson: team Over 1.5 at 1.70+ is close to a coin flip; keep it to one per slip.
+
+## 2026-12-11 outcome
+No team-goals leg used. Genk O1.5 (scouted 1.48) would have LOST (0–2). Legia O0.5 would have won (1–1). Almeria O1.5 would have won (3–3). Guingamp O1.5 veto correct (0–1).

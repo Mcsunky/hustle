@@ -18,3 +18,6 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 
 ## 2026-12-10 outcome
 Slate: AZ 1–0 Sturm (won), Trabzonspor 2–0 Jablonec (won), Bournemouth 2–3 Plzen (LOST, the leg that sank the Slate at 1.30). Medium: Hearts 1–0 Borac (won). Lesson: Bournemouth's European home win at 1.30 against a side that keeps scoring away was the weakest link; on European nights treat favourites below 1.35 whose opponents scored in most away games as 1X candidates.
+
+## 2026-12-11 outcome
+Slate: Heracles 4–0 (won), Eupen 4–2 (won), Legia 1–1 1X (won), Hamburg v Schalke 1X (LOST 1–3, Schalke 3–0 up at HT). Medium: Almeria 3–3 (LOST), Genk 0–2 OHL (LOST). Lesson: a 'can't score' veto on one market isn't evidence for the other side's win/1X. Schalke's 6-in-12 was a goals stat, not proof Hamburg would avoid defeat (Hamburg ~1 gpg at home, injuries). Medium home wins at 1.55-1.75 went 0/2; keep them to one per slip.

@@ -13,3 +13,6 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 
 ## 2026-12-10 outcome
 Lyon 2–2 Union SG GG (won).
+
+## 2026-12-11 outcome
+Salernitana 1–1 Cerignola (won), Auxerre 1–1 Toulouse (won), Lausanne-Ouchy 3–0 Aarau (LOST: Aarau's 0.2 away PPG was the warning). GG 2/3. Lesson: drop GG where the away side's away record is very poor, even with a strong H2H.

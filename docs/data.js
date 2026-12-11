@@ -25,7 +25,18 @@ window.SLATES = [
     tickets: [],
     acca: { code: "QSQXX5", legs: 6, odds: "4.68", booked: "01:48 UK", note: "Proven model: 2 home wins, 2 double chances, 1 Over 1.5 and 1 Under 3.5. About a 25% chance." },
     mid: {
-      code: "WHXPD3", odds: "41.45", booked: "01:51 UK", landed: null, results: null,
+      code: "WHXPD3", odds: "41.45", booked: "01:51 UK", landed: false,
+      results: [
+        { status: "lost", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211", srcName: "ESPN" },
+        { status: "won", score: "6–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261211", srcName: "ESPN" },
+        { status: "lost", score: "2–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261211", srcName: "ESPN" },
+        { status: "lost", score: "3–0", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72176674", srcName: "football.com" },
+        { status: "lost", score: "3–3", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261211", srcName: "ESPN" },
+        { status: "won", score: "1–1", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:73294918", srcName: "football.com" },
+        { status: "won", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261211", srcName: "ESPN" },
+        { status: "lost", score: "0–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261211", srcName: "ESPN" },
+        { status: "lost", score: "0–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261211", srcName: "ESPN" }
+      ],
       note: "Medium, 9 legs: three Over 2.5, three GG, two home wins and a 2nd-half goal. No fixture shared with the Slate. About a 3% chance.",
       legs: [
         { fx: "Magdeburg v Nuremberg", comp: "2. Bundesliga", ko: "17:30", mk: "Over 2.5 Goals", odds: "1.47" },
@@ -39,7 +50,15 @@ window.SLATES = [
         { fx: "Elche v Sevilla", comp: "LaLiga", ko: "20:00", mk: "2nd Half Over 0.5 Goals", odds: "1.26" }
       ]
     },
-    results: null
+    results: {
+      1: { status: "won", score: "4–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261211", srcName: "ESPN" },
+      2: { status: "won", score: "4–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261211", srcName: "ESPN" },
+      3: { status: "won", score: "4–2", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72302266", srcName: "football.com" },
+      4: { status: "lost", score: "1–3 (Schalke 3 up at HT)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261211", srcName: "ESPN" },
+      5: { status: "won", score: "1–1", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72043390", srcName: "football.com" },
+      6: { status: "won", score: "1–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261211", srcName: "ESPN" }
+    },
+    settled: "Slate 5/6 again (lost on Hamburg v Schalke 1X: Schalke led 3–0 at half-time). Medium 3/9 (Almere O2.5, Salernitana GG and Auxerre GG won)."
   },
   {
     date: "2026-12-10",

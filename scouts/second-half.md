@@ -17,3 +17,6 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 
 ## 2026-12-10 outcome
 Freiburg 2–1 Panathinaikos 2H O0.5 (won, goals at 49 and 53).
+
+## 2026-12-11 outcome
+Elche v Sevilla 2H O0.5 (LOST, 0–0); the interim-coach red flag was right. Bolton v Wrexham 2H (vetoed) would also have lost (1–0 at HT, 0–0 2H). Legia v Pogon 2H would have won (1–0 2H). Lesson: don't use a +2.5 2H pick flagged with a red flag; Legia was the better option.

@@ -13,3 +13,6 @@ Append one line per settled pick: date | fixture | market | odds | result | less
 
 ## 2026-12-10 outcome
 St Truiden 2–0 Ajax, Corners O9.5 (LOST, ESPN shows 4: 2 each. The mirrored stats look suspicious but no other source was available). Lesson: avoid total-corners Overs when the underdog is at home against a possession side that may sit on a lead.
+
+## 2026-12-11 outcome
+Bolton v Wrexham O9.5 not used (fixture taken by the Slate). It would have LOST: 7 corners (Bolton 2, Wrexham 5). Magdeburg O9.5 not used. Corners scout top pick has now missed 2 days running.
