@@ -5,6 +5,43 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-12-11",
+    label: "Friday 11 December 2026",
+    built: "Built 01:53 UK (fallback model, 7 scouts + Chief Punter)",
+    comps: [
+      { name: "Eerste Divisie", windows: [ { ko: "19:00 UK", picks: [
+        { n: 1, fx: "Jong Ajax v MVV Maastricht", mk: "Over 1.5 Goals", odds: "1.13" },
+        { n: 2, fx: "Heracles v Volendam", mk: "Home Win", odds: "1.28" } ] } ] },
+      { name: "Challenger Pro League", windows: [ { ko: "19:00 UK", picks: [
+        { n: 3, fx: "Eupen v Jong Gent", mk: "Home Win", odds: "1.41" } ] } ] },
+      { name: "Bundesliga", windows: [ { ko: "19:30 UK", picks: [
+        { n: 4, fx: "Hamburg v Schalke", mk: "Double Chance 1X", odds: "1.39" } ] } ] },
+      { name: "Ekstraklasa", windows: [ { ko: "19:30 UK", picks: [
+        { n: 5, fx: "Legia Warsaw v Pogoń Szczecin", mk: "Double Chance 1X", odds: "1.24" } ] } ] },
+      { name: "Championship", windows: [ { ko: "20:00 UK", picks: [
+        { n: 6, fx: "Bolton v Wrexham", mk: "Under 3.5 Goals", odds: "1.33" } ] } ] }
+    ],
+    passes: "FALLBACK MODE. Friday's 10.00 target not met: the strong home wins today are short, and padding with unverified fillers (First Vienna, Ashdod, Arda) is what sank yesterday's Slate. Vetoes from the scouts: Bolton goals (no goals in 3 against Wrexham), Hamburg v Schalke goals (Schalke 6 goals in 12), Guingamp and Bielefeld (scoring droughts). Shots: the only candidate (Al Hilal away shots Over 18.5) failed the 2-shot buffer, so no shots leg. Everton W v Arsenal W excluded (Arsenal rule). 'SRL' virtual copies of Elche, Auxerre and Hamburg excluded. No Mega (weekday, not 12 genuine legs).",
+    tickets: [],
+    acca: { code: "QSQXX5", legs: 6, odds: "4.68", booked: "01:48 UK", note: "Proven model: 2 home wins, 2 double chances, 1 Over 1.5 and 1 Under 3.5. About a 25% chance." },
+    mid: {
+      code: "WHXPD3", odds: "41.45", booked: "01:51 UK", landed: null, results: null,
+      note: "Medium, 9 legs: three Over 2.5, three GG, two home wins and a 2nd-half goal. No fixture shared with the Slate. About a 3% chance.",
+      legs: [
+        { fx: "Magdeburg v Nuremberg", comp: "2. Bundesliga", ko: "17:30", mk: "Over 2.5 Goals", odds: "1.47" },
+        { fx: "Almere City v VVV-Venlo", comp: "Eerste Divisie", ko: "19:00", mk: "Over 2.5 Goals", odds: "1.36" },
+        { fx: "De Graafschap v Dordrecht", comp: "Eerste Divisie", ko: "19:00", mk: "Over 2.5 Goals", odds: "1.48" },
+        { fx: "Lausanne-Ouchy v Aarau", comp: "Challenge League", ko: "19:15", mk: "GG (both teams score)", odds: "1.56" },
+        { fx: "Almería v Albacete", comp: "LaLiga 2", ko: "19:30", mk: "Home Win", odds: "1.71" },
+        { fx: "Salernitana v Audace Cerignola", comp: "Serie C", ko: "19:30", mk: "GG (both teams score)", odds: "1.57" },
+        { fx: "Auxerre v Toulouse", comp: "Ligue 1", ko: "19:45", mk: "GG (both teams score)", odds: "1.68" },
+        { fx: "Genk v OH Leuven", comp: "Pro League", ko: "19:45", mk: "Home Win", odds: "1.58" },
+        { fx: "Elche v Sevilla", comp: "LaLiga", ko: "20:00", mk: "2nd Half Over 0.5 Goals", odds: "1.26" }
+      ]
+    },
+    results: null
+  },
+  {
     date: "2026-12-10",
     label: "Thursday 10 December 2026",
     built: "Built 01:30 UK (fallback model, 7 scouts + Chief Punter)",
