@@ -5,6 +5,61 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-12-12",
+    label: "Saturday 12 December 2026",
+    built: "Built 02:11 UK (fallback model, 7 scouts + 2 extra Mega scouts)",
+    comps: [
+      { name: "LaLiga", windows: [ { ko: "13:00 UK", picks: [
+        { n: 1, fx: "Levante v Alavés", mk: "Over 1.5 Goals", odds: "1.28" } ] } ] },
+      { name: "Premier League", windows: [ { ko: "15:00 UK", picks: [
+        { n: 2, fx: "Liverpool v Leeds", mk: "Over 1.5 Goals", odds: "1.23" },
+        { n: 3, fx: "Fulham v Brentford", mk: "Over 1.5 Goals", odds: "1.25" } ] } ] },
+      { name: "Championship", windows: [ { ko: "15:00 UK", picks: [
+        { n: 4, fx: "Wolves v Millwall", mk: "Over 1.5 Goals", odds: "1.22" },
+        { n: 5, fx: "Sheffield United v Burnley", mk: "Over 1.5 Goals", odds: "1.25" },
+        { n: 6, fx: "Cardiff v Southampton", mk: "Over 1.5 Goals", odds: "1.13" } ] } ] },
+      { name: "Austrian Bundesliga", windows: [ { ko: "18:30 UK", picks: [
+        { n: 7, fx: "Rapid Vienna v Ried", mk: "Home Win", odds: "1.28" } ] } ] }
+    ],
+    passes: "FALLBACK MODE, weekend. Saturday's 10.00 Slate target not met: only one major-league home win (Rapid) passed team news, so the Slate leans on Over 1.5 in high-scoring fixtures. Home wins rejected on team news: Liverpool (7 out), Dortmund (Champions League midweek), Man City (1 win in 6), PSG (injuries, lost the last two to Paris FC), West Ham (1 win in 9), FCSB. Vetoes: Falkirk v Aberdeen goals (only Under 2.5 used), Cagliari v Venezia and QPR v Watford GG. Chief Punter crashed (its output ran too long), so the slips were built by hand from the scout reports, and two extra scouts were run to fill the mandatory Mega. One scout claimed made-up 'results' for today's 15:00 games; they were checked as not started and ignored. No Arsenal games today; SRL virtual games excluded.",
+    tickets: [],
+    acca: { code: "UAP07C", legs: 7, odds: "4.34", booked: "about 02:00 UK", note: "Proven model: 6 Over 1.5 and 1 home win. About a 30% chance." },
+    mid: {
+      code: "KA3ZP4", odds: "21.64", booked: "about 02:00 UK", landed: null, results: null,
+      note: "Medium, 9 legs: three 2nd-half goals, total shots, total corners, home win, GG, and two home-team goal lines. No fixture shared with the Slate or Mega. About a 5% chance.",
+      legs: [
+        { fx: "Stoke v West Brom", comp: "Championship", ko: "12:30", mk: "GG (both teams score)", odds: "1.89" },
+        { fx: "Dortmund v Augsburg", comp: "Bundesliga", ko: "14:30", mk: "Total Shots Over 26.5", odds: "1.21" },
+        { fx: "Palmeiras v Mamelodi Sundowns", comp: "Intercontinental Cup", ko: "17:00", mk: "2nd Half Over 0.5 Goals", odds: "1.26" },
+        { fx: "Zrinjski Mostar v Sloga Doboj", comp: "Bosnian Premijer Liga", ko: "17:30", mk: "2nd Half Over 0.5 Goals", odds: "1.21" },
+        { fx: "Heerenveen v Go Ahead Eagles", comp: "Eredivisie", ko: "17:45", mk: "Home Win", odds: "1.67" },
+        { fx: "Sampdoria v Vicenza", comp: "Serie B", ko: "18:30", mk: "2nd Half Over 0.5 Goals", odds: "1.28" },
+        { fx: "Dynamo Dresden v Energie Cottbus", comp: "2. Bundesliga", ko: "19:30", mk: "Total Corners Over 9.5", odds: "1.46" },
+        { fx: "Como v Bologna", comp: "Serie A", ko: "19:45", mk: "Como Over 1.5 Goals", odds: "1.70" },
+        { fx: "Brest v Troyes", comp: "Ligue 1", ko: "19:45", mk: "Brest to score (Over 0.5)", odds: "1.17" }
+      ]
+    },
+    mega: {
+      code: "WD1KFM", odds: "1352.63", booked: "02:11 UK", landed: null, results: null,
+      note: "Weekend Mega (mandatory), 12 legs: 4 Over 2.5, 3 home wins, 3 home-team Over 1.5, 1 GG, 1 Under 2.5. No fixture shared with the Slate or Medium. A long shot.",
+      legs: [
+        { fx: "Braunschweig v Karlsruhe", comp: "2. Bundesliga", ko: "12:00", mk: "Home Win", odds: "2.05" },
+        { fx: "Holstein Kiel v Hannover", comp: "2. Bundesliga", ko: "12:00", mk: "Over 2.5 Goals", odds: "1.69" },
+        { fx: "Preston v Middlesbrough", comp: "Championship", ko: "12:30", mk: "GG (both teams score)", odds: "1.76" },
+        { fx: "Mantova v Benevento", comp: "Serie B", ko: "14:00", mk: "Over 2.5 Goals", odds: "1.82" },
+        { fx: "Juve Stabia v Padova", comp: "Serie B", ko: "14:00", mk: "Over 2.5 Goals", odds: "1.94" },
+        { fx: "Spartak Trnava v Ružomberok", comp: "Slovak Niké Liga", ko: "14:30", mk: "Home Win", odds: "1.68" },
+        { fx: "Dundee United v St Mirren", comp: "Scottish Premiership", ko: "15:00", mk: "Home Win", odds: "1.66" },
+        { fx: "Falkirk v Aberdeen", comp: "Scottish Premiership", ko: "15:00", mk: "Under 2.5 Goals", odds: "1.99" },
+        { fx: "Kilmarnock v Dundee", comp: "Scottish Premiership", ko: "15:00", mk: "Kilmarnock Over 1.5 Goals", odds: "1.77" },
+        { fx: "Seraing v Beerschot", comp: "Challenger Pro League", ko: "15:00", mk: "Over 2.5 Goals", odds: "1.64" },
+        { fx: "Nice v Lens", comp: "Ligue 1", ko: "19:45", mk: "Nice Over 1.5 Goals", odds: "1.95" },
+        { fx: "PEC Zwolle v Excelsior", comp: "Eredivisie", ko: "20:00", mk: "PEC Zwolle Over 1.5 Goals", odds: "2.00" }
+      ]
+    },
+    results: null
+  },
+  {
     date: "2026-12-11",
     label: "Friday 11 December 2026",
     built: "Built 01:53 UK (fallback model, 7 scouts + Chief Punter)",
