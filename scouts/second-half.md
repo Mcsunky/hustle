@@ -20,3 +20,6 @@ Freiburg 2–1 Panathinaikos 2H O0.5 (won, goals at 49 and 53).
 
 ## 2026-12-11 outcome
 Elche v Sevilla 2H O0.5 (LOST, 0–0); the interim-coach red flag was right. Bolton v Wrexham 2H (vetoed) would also have lost (1–0 at HT, 0–0 2H). Legia v Pogon 2H would have won (1–0 2H). Lesson: don't use a +2.5 2H pick flagged with a red flag; Legia was the better option.
+
+## 2026-12-12 outcome
+Zrinjski 2–0 (both 2H, won), Sampdoria 1–1 2H (won), Palmeiras v Sundowns (LOST: 0–0 after 90, single-leg cup semi; avoid knockout ties for 2H). Fabricated 'results' check: claimed Sheffield 1–4 Burnley (actual 3–0) and Blackburn 1–2 Derby: confirmed fabricated.

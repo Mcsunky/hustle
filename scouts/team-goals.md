@@ -19,3 +19,6 @@ Copenhagen v Lugano: Copenhagen O1.5 at 1.76 (LOST, 1–1). Lesson: team Over 1.
 
 ## 2026-12-11 outcome
 No team-goals leg used. Genk O1.5 (scouted 1.48) would have LOST (0–2). Legia O0.5 would have won (1–1). Almeria O1.5 would have won (3–3). Guingamp O1.5 veto correct (0–1).
+
+## 2026-12-12 outcome
+Como O1.5 2–1 (won, both goals 2nd half). Kilmarnock O1.5 3–1 (won). Brest O0.5 (LOST, 0–1 v Troyes). Nice O1.5 (LOST, 1–2). PEC Zwolle O1.5 (LOST, 0–2). 2/5. Lesson: team O1.5 at 1.95-2.00 went 0/2; cap at ~1.80.

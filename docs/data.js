@@ -25,7 +25,18 @@ window.SLATES = [
     tickets: [],
     acca: { code: "UAP07C", legs: 7, odds: "4.34", booked: "about 02:00 UK", note: "Proven model: 6 Over 1.5 and 1 home win. About a 30% chance." },
     mid: {
-      code: "KA3ZP4", odds: "21.64", booked: "about 02:00 UK", landed: null, results: null,
+      code: "KA3ZP4", odds: "21.64", booked: "about 02:00 UK", landed: false,
+      results: [
+        { status: "lost", score: "1–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261212", srcName: "ESPN" },
+        { status: "won", score: "4–2, 29 shots (11+18)", src: "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884709", srcName: "ESPN" },
+        { status: "lost", score: "0–0 after 90 (Sundowns won on penalties)", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:76071904", srcName: "football.com" },
+        { status: "won", score: "2–0 (both goals 2nd half)", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:76161594", srcName: "football.com" },
+        { status: "won", score: "3–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261212", srcName: "ESPN" },
+        { status: "won", score: "2–1 (2nd half 1–1)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261212", srcName: "ESPN" },
+        { status: "lost", score: "3–0, 3 corners", src: "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885027", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:71945470", srcName: "football.com" },
+        { status: "lost", score: "0–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212", srcName: "ESPN" }
+      ],
       note: "Medium, 9 legs: three 2nd-half goals, total shots, total corners, home win, GG, and two home-team goal lines. No fixture shared with the Slate or Mega. About a 5% chance.",
       legs: [
         { fx: "Stoke v West Brom", comp: "Championship", ko: "12:30", mk: "GG (both teams score)", odds: "1.89" },
@@ -40,7 +51,21 @@ window.SLATES = [
       ]
     },
     mega: {
-      code: "WD1KFM", odds: "1352.63", booked: "02:11 UK", landed: null, results: null,
+      code: "WD1KFM", odds: "1352.63", booked: "02:11 UK", landed: false,
+      results: [
+        { status: "won", score: "4–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261212", srcName: "ESPN" },
+        { status: "won", score: "4–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261212", srcName: "ESPN" },
+        { status: "won", score: "1–3", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261212", srcName: "ESPN" },
+        { status: "lost", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261212", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261212", srcName: "ESPN" },
+        { status: "won", score: "3–2", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72042376", srcName: "football.com" },
+        { status: "lost", score: "0–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?dates=20261212", srcName: "ESPN" },
+        { status: "won", score: "0–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?dates=20261212", srcName: "ESPN" },
+        { status: "won", score: "3–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?dates=20261212", srcName: "ESPN" },
+        { status: "won", score: "1–2", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72302254", srcName: "football.com" },
+        { status: "lost", score: "1–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212", srcName: "ESPN" },
+        { status: "lost", score: "0–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261212", srcName: "ESPN" }
+      ],
       note: "Weekend Mega (mandatory), 12 legs: 4 Over 2.5, 3 home wins, 3 home-team Over 1.5, 1 GG, 1 Under 2.5. No fixture shared with the Slate or Medium. A long shot.",
       legs: [
         { fx: "Braunschweig v Karlsruhe", comp: "2. Bundesliga", ko: "12:00", mk: "Home Win", odds: "2.05" },
@@ -57,7 +82,16 @@ window.SLATES = [
         { fx: "PEC Zwolle v Excelsior", comp: "Eredivisie", ko: "20:00", mk: "PEC Zwolle Over 1.5 Goals", odds: "2.00" }
       ]
     },
-    results: null
+    results: {
+      1: { status: "won", score: "3–3", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261212", srcName: "ESPN" },
+      2: { status: "lost", score: "0–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261212", srcName: "ESPN" },
+      3: { status: "won", score: "0–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261212", srcName: "ESPN" },
+      4: { status: "won", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261212", srcName: "ESPN" },
+      5: { status: "won", score: "3–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261212", srcName: "ESPN" },
+      6: { status: "won", score: "4–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261212", srcName: "ESPN" },
+      7: { status: "won", score: "4–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/aut.1/scoreboard?dates=20261212", srcName: "ESPN" }
+    },
+    settled: "Slate 6/7 (lost only on Liverpool v Leeds, 0–0). Medium 5/9. Mega 8/12. Third day running the Slate missed by one leg."
   },
   {
     date: "2026-12-11",

@@ -23,3 +23,6 @@ Slate: Marseille 1–1 Celta U3.5 (won), Hajduk 0–4 Nordsjaelland O1.5 (won, a
 
 ## 2026-12-11 outcome
 Slate: Jong Ajax O1.5 4–1 (won), Bolton v Wrexham U3.5 1–0 (won). Medium O2.5: Almere 6–2 (won), Magdeburg 1–1 (LOST, 0–0 at HT), De Graafschap 2–0 (LOST; '12 of 14 home O2.5' claim with an inflated +12 edge). Vetoes: Schalke 'can't score' WRONG (scored 3 by HT); Bielefeld drought WRONG (2–2); Guingamp drought RIGHT (0–1); Bolton v Wrexham low-scoring RIGHT (1–0). Lesson: Eerste Divisie O1.5 at 1.10-1.15 keeps landing (Jong AZ, Almere and Jong Ajax all 3+); O2.5 in the same league is 1 of 2. Treat scout edges above +8 as a red flag, not a strength.
+
+## 2026-12-12 outcome
+Slate O1.5: Levante 3–3, Fulham 0–2, Wolves 1–1, Sheffield 3–0, Cardiff 4–1 (all won), Liverpool v Leeds 0–0 (LOST; 7 Liverpool absentees incl. Van Dijk/Mac Allister flagged by home scout should have downgraded the goals leg too). Mega O2.5: Kiel 4–0, Juve Stabia 2–1, Seraing 1–2 (won), Mantova 1–1 (LOST). Falkirk v Aberdeen U2.5 0–0 (won; veto right). Lesson: when a big side's spine is missing, treat their O1.5 as weaker too.

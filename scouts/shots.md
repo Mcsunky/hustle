@@ -7,3 +7,6 @@ Brighton 2–2 Monaco, Total Shots O27.5 (LOST, 24: Brighton 18, Monaco 6). Reco
 
 ## 2026-12-11 outcome
 No shots leg. The rejected Al Hilal away shots O18.5 at 1.47 would have WON: Al Hilal took 24 shots (ESPN). The 22.2 away split was right; the 2-shot buffer applied to the overall average was too strict for a dominant favourite away against the league's weakest side. Rule tweak: for team-shots lines, use the venue split when it has 6+ games. Record still 1 of 4 on used legs.
+
+## 2026-12-12 outcome
+Dortmund v Augsburg Total Shots O26.5 (WON, 29: Dortmund 11, Augsburg 18). Record 2 of 5 used legs. Note Dortmund took only 11 after leading 4–0 at HT; the 8-shot buffer absorbed it. Rejected West Ham home shots not checked.

@@ -16,3 +16,6 @@ Lyon 2–2 Union SG GG (won).
 
 ## 2026-12-11 outcome
 Salernitana 1–1 Cerignola (won), Auxerre 1–1 Toulouse (won), Lausanne-Ouchy 3–0 Aarau (LOST: Aarau's 0.2 away PPG was the warning). GG 2/3. Lesson: drop GG where the away side's away record is very poor, even with a strong H2H.
+
+## 2026-12-12 outcome
+Stoke 1–0 West Brom (LOST; Stoke's recent 2/5 GG was the warning). Preston 1–3 Middlesbrough (won). Fulham 0–2 Brentford would have LOST GG (O1.5 won). Levante 3–3 would have won. 1/2 used.

@@ -21,3 +21,6 @@ Slate: AZ 1–0 Sturm (won), Trabzonspor 2–0 Jablonec (won), Bournemouth 2–3
 
 ## 2026-12-11 outcome
 Slate: Heracles 4–0 (won), Eupen 4–2 (won), Legia 1–1 1X (won), Hamburg v Schalke 1X (LOST 1–3, Schalke 3–0 up at HT). Medium: Almeria 3–3 (LOST), Genk 0–2 OHL (LOST). Lesson: a 'can't score' veto on one market isn't evidence for the other side's win/1X. Schalke's 6-in-12 was a goals stat, not proof Hamburg would avoid defeat (Hamburg ~1 gpg at home, injuries). Medium home wins at 1.55-1.75 went 0/2; keep them to one per slip.
+
+## 2026-12-12 outcome
+Slate: Rapid 4–0 (won). Medium: Heerenveen 3–0 (won). Mega: Braunschweig 4–2 (won), Trnava 3–2 (won), Dundee Utd 0–2 St Mirren (LOST; the 4-absentee red flag was right). Team-news rejections: Liverpool 0–0 (right), Man City 3–3 (right), Dortmund 4–2 (wrong; CL fatigue did not bite), PSG 2–0 (wrong), West Ham 2–0 (wrong). 2/5. Lesson: injury lists alone over-reject big home favourites; reject only with a concrete form collapse.

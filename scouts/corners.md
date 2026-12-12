@@ -16,3 +16,6 @@ St Truiden 2–0 Ajax, Corners O9.5 (LOST, ESPN shows 4: 2 each. The mirrored st
 
 ## 2026-12-11 outcome
 Bolton v Wrexham O9.5 not used (fixture taken by the Slate). It would have LOST: 7 corners (Bolton 2, Wrexham 5). Magdeburg O9.5 not used. Corners scout top pick has now missed 2 days running.
+
+## 2026-12-12 outcome
+Dresden v Cottbus O9.5 (LOST: ESPN shows 3 corners, 2+1, despite both sides averaging 11-13). Third straight corners miss. Dortmund v Augsburg had 18 corners (O9.5 would have won). Lesson: pause corners Overs until the scout's averages are cross-checked against a second source.
