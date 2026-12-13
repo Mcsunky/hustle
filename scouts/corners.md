@@ -19,3 +19,6 @@ Bolton v Wrexham O9.5 not used (fixture taken by the Slate). It would have LOST:
 
 ## 2026-12-12 outcome
 Dresden v Cottbus O9.5 (LOST: ESPN shows 3 corners, 2+1, despite both sides averaging 11-13). Third straight corners miss. Dortmund v Augsburg had 18 corners (O9.5 would have won). Lesson: pause corners Overs until the scout's averages are cross-checked against a second source.
+
+## 2026-12-13 outcome
+Bochum v Heidenheim Over 8.5 WON with 16 (10+6). First win under the s17 rules (O8.5 max, two sources). Record: back on track.

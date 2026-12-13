@@ -24,7 +24,18 @@ window.SLATES = [
     tickets: [],
     acca: { code: "MNWL7G", legs: 6, odds: "3.26", booked: "about 00:00 UK", note: "2 home wins, 3 Over 1.5 and 1 Under 4.5. About a 40% chance." },
     mid: {
-      code: "LXTMBH", odds: "21.14", booked: "about 00:05 UK", landed: null, results: null,
+      code: "LXTMBH", odds: "21.14", booked: "about 00:05 UK", landed: false,
+      results: [
+        { status: "won", score: "0–2 (2nd half 0–1)", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72531724", srcName: "football.com" },
+        { status: "lost", score: "2–0", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72302730", srcName: "football.com" },
+        { status: "won", score: "4–2, 16 corners (10+6)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885028", srcName: "ESPN" },
+        { status: "won", score: "1–2 (2nd half 0–2)", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:73293416", srcName: "football.com" },
+        { status: "lost", score: "0–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261213", srcName: "ESPN" },
+        { status: "lost", score: "1–0 (2nd half 0–0)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261213", srcName: "ESPN" },
+        { status: "won", score: "4–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/aut.1/scoreboard?dates=20261213", srcName: "ESPN" },
+        { status: "lost", score: "1–2", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72796164", srcName: "football.com" },
+        { status: "won", score: "2–1, Ajax 21 shots", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/summary?event=401875520", srcName: "ESPN" }
+      ],
       note: "Medium, 9 legs: team shots, corners O8.5, three 2nd-half goals, GG, Over 2.5, home win and a home-team goal line. No fixture shared with the Slate or Mega. About a 6% chance.",
       legs: [
         { fx: "Farense v Amarante", comp: "Liga Portugal 2", ko: "11:00", mk: "2nd Half Over 0.5 Goals", odds: "1.28" },
@@ -39,7 +50,21 @@ window.SLATES = [
       ]
     },
     mega: {
-      code: "QMVB67", odds: "558.38", booked: "00:16 UK", landed: null, results: null,
+      code: "QMVB67", odds: "558.38", booked: "00:16 UK", landed: false,
+      results: [
+        { status: "won", score: "2–3", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72531734", srcName: "football.com" },
+        { status: "won", score: "2–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213", srcName: "ESPN" },
+        { status: "won", score: "2–0", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:73409374", srcName: "football.com" },
+        { status: "lost", score: "1–1", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72176676", srcName: "football.com" },
+        { status: "lost", score: "0–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261213", srcName: "ESPN" },
+        { status: "lost", score: "0–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261213", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:71913168", srcName: "football.com" },
+        { status: "won", score: "3–0", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72042380", srcName: "football.com" },
+        { status: "won", score: "2–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261213", srcName: "ESPN" },
+        { status: "lost", score: "2–2", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72388150", srcName: "football.com" },
+        { status: "won", score: "1–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261213", srcName: "ESPN" },
+        { status: "lost", score: "1–1", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72680352", srcName: "football.com" }
+      ],
       note: "Weekend Mega (mandatory), 12 legs: 4 win/draw & Under 4.5 combos, 4 Over 2.5, 2 GG, 1 Under 2.5, 1 home-team Over 1.5. No fixture shared with the Slate or Medium. A long shot.",
       legs: [
         { fx: "Sporting B v Académica", comp: "Liga Portugal 2", ko: "11:00", mk: "GG (both teams score)", odds: "1.70" },
@@ -56,7 +81,15 @@ window.SLATES = [
         { fx: "Hansa Rostock v Verl", comp: "3. Liga", ko: "18:30", mk: "Over 2.5 Goals", odds: "1.45" }
       ]
     },
-    results: null
+    results: {
+      1: { status: "lost", score: "2–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/aut.1/scoreboard?dates=20261213", srcName: "ESPN" },
+      2: { status: "won", score: "1–3", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/aut.1/scoreboard?dates=20261213", srcName: "ESPN" },
+      3: { status: "won", score: "1–4", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72043388", srcName: "football.com" },
+      4: { status: "won", score: "5–3", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:72043392", srcName: "football.com" },
+      5: { status: "lost", score: "3–3", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213", srcName: "ESPN" },
+      6: { status: "won", score: "1–3 (4 goals in 90 min)", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:76409812", srcName: "football.com" }
+    },
+    settled: "Slate 4/6 (Salzburg 2–2 and Inter 3–3 both drawn). Medium 5/9. Mega 7/12. New markets: win/draw & Under 4.5 combos 3/4, corners O8.5 won (16), home O1.5 under 1.65 won (LASK 4)."
   },
   {
     date: "2026-12-12",

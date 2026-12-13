@@ -23,3 +23,6 @@ Elche v Sevilla 2H O0.5 (LOST, 0–0); the interim-coach red flag was right. Bol
 
 ## 2026-12-12 outcome
 Zrinjski 2–0 (both 2H, won), Sampdoria 1–1 2H (won), Palmeiras v Sundowns (LOST: 0–0 after 90, single-leg cup semi; avoid knockout ties for 2H). Fabricated 'results' check: claimed Sheffield 1–4 Burnley (actual 3–0) and Blackburn 1–2 Derby: confirmed fabricated.
+
+## 2026-12-13 outcome
+Farense 0–1 2H (won), Arzignano 0–2 2H (won), Sudtirol v Verona 2H 0–0 (LOST; Sudtirol's tight home defence, 5 conceded in 8, was the warning). 2/3.

@@ -24,3 +24,6 @@ Slate: Heracles 4–0 (won), Eupen 4–2 (won), Legia 1–1 1X (won), Hamburg v 
 
 ## 2026-12-12 outcome
 Slate: Rapid 4–0 (won). Medium: Heerenveen 3–0 (won). Mega: Braunschweig 4–2 (won), Trnava 3–2 (won), Dundee Utd 0–2 St Mirren (LOST; the 4-absentee red flag was right). Team-news rejections: Liverpool 0–0 (right), Man City 3–3 (right), Dortmund 4–2 (wrong; CL fatigue did not bite), PSG 2–0 (wrong), West Ham 2–0 (wrong). 2/5. Lesson: injury lists alone over-reject big home favourites; reject only with a concrete form collapse.
+
+## 2026-12-13 outcome
+Slate: Salzburg 2–2 (LOST; the scout flagged 7 absentees and a 1-1 first meeting), Inter 3–3 (LOST; 5 absentees, which yesterday's lesson told us to ignore). Medium: Slavia 1–2 Liberec (LOST; Liberec were 2nd and in form, plus CL fatigue). Combos (s17): Lazio 1X&U4.5 2–1 won, Osijek 1X&U4.5 2–1 won, Modena H&U4.5 1–0 won, Rapid H&U4.5 2–2 LOST (3/4). Lesson: the two lessons conflict, so weigh absentees when the core attackers or defenders are out (Inter: Thuram, Bastoni, Calhanoglu), and prefer 1X&U4.5 over a straight home win at 1.20-1.30 when the side is depleted.

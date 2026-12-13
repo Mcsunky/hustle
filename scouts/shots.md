@@ -10,3 +10,6 @@ No shots leg. The rejected Al Hilal away shots O18.5 at 1.47 would have WON: Al 
 
 ## 2026-12-12 outcome
 Dortmund v Augsburg Total Shots O26.5 (WON, 29: Dortmund 11, Augsburg 18). Record 2 of 5 used legs. Note Dortmund took only 11 after leading 4–0 at HT; the 8-shot buffer absorbed it. Rejected West Ham home shots not checked.
+
+## 2026-12-13 outcome
+Ajax home shots O17.5 WON (Ajax 21). Record 3 of 6 used legs. The 5-shot buffer held even with Ajax injuries.

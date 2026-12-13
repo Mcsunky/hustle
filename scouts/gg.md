@@ -19,3 +19,6 @@ Salernitana 1–1 Cerignola (won), Auxerre 1–1 Toulouse (won), Lausanne-Ouchy 
 
 ## 2026-12-12 outcome
 Stoke 1–0 West Brom (LOST; Stoke's recent 2/5 GG was the warning). Preston 1–3 Middlesbrough (won). Fulham 0–2 Brentford would have LOST GG (O1.5 won). Levante 3–3 would have won. 1/2 used.
+
+## 2026-12-13 outcome
+Willem II 0–0 ADO (LOST; ADO's 0 away wins was the red flag). Mega: Sporting B 2–3 won, Granada 0–0 Girona LOST. 1/3. Lesson: two promotion rivals (Granada/Girona) played cautiously; avoid GG in tight top-of-table clashes.

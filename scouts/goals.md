@@ -26,3 +26,6 @@ Slate: Jong Ajax O1.5 4–1 (won), Bolton v Wrexham U3.5 1–0 (won). Medium O2.
 
 ## 2026-12-12 outcome
 Slate O1.5: Levante 3–3, Fulham 0–2, Wolves 1–1, Sheffield 3–0, Cardiff 4–1 (all won), Liverpool v Leeds 0–0 (LOST; 7 Liverpool absentees incl. Van Dijk/Mac Allister flagged by home scout should have downgraded the goals leg too). Mega O2.5: Kiel 4–0, Juve Stabia 2–1, Seraing 1–2 (won), Mantova 1–1 (LOST). Falkirk v Aberdeen U2.5 0–0 (won; veto right). Lesson: when a big side's spine is missing, treat their O1.5 as weaker too.
+
+## 2026-12-13 outcome
+Slate O1.5: Grazer 1–3, Cracovia 1–4, Katowice 5–3 (all won). Hibs v Rangers U4.5 1–3 won (4 goals). Medium: Zalaegerszeg O2.5 2–0 (LOST). Mega O2.5: Slovan 3–0 (won), Xamax 1–1, AZ 0–1, Rostock 1–1 (LOST). Real Sociedad U2.5 2–0 won (Getafe 0 away goals again). Lesson: O2.5 went 1/5 today and is the weakest Mega market; Ekstraklasa/Austrian O1.5 went 3/3.
