@@ -5,6 +5,60 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-12-13",
+    label: "Sunday 13 December 2026",
+    built: "Built 00:16 UK (fallback model + new s17 market menu; 7 scouts, slips built from the scout reports)",
+    comps: [
+      { name: "Austrian Bundesliga", windows: [ { ko: "13:30 UK", picks: [
+        { n: 1, fx: "Salzburg v Wolfsberger", mk: "Home Win", odds: "1.21" },
+        { n: 2, fx: "Grazer AK v Sturm Graz", mk: "Over 1.5 Goals", odds: "1.21" } ] } ] },
+      { name: "Ekstraklasa", windows: [ { ko: "13:45 UK", picks: [
+        { n: 3, fx: "Cracovia v Lech Poznań", mk: "Over 1.5 Goals", odds: "1.20" } ] }, { ko: "16:30 UK", picks: [
+        { n: 4, fx: "GKS Katowice v Wisła Kraków", mk: "Over 1.5 Goals", odds: "1.21" } ] } ] },
+      { name: "Serie A", windows: [ { ko: "14:00 UK", picks: [
+        { n: 5, fx: "Inter v Torino", mk: "Home Win", odds: "1.29" } ] } ] },
+      { name: "Scottish League Cup final", windows: [ { ko: "15:00 UK", picks: [
+        { n: 6, fx: "Hibernian v Rangers", mk: "Under 4.5 Goals", odds: "1.19" } ] } ] }
+    ],
+    passes: "FALLBACK MODE + new market menu (s17): each game got several stat-backed options and the best one was picked. Short, safe Slate (3.26) after three days of losing by one leg. First use of the new combos in the Mega: Home & Under 4.5 (Rapid, Modena) and 1X & Under 4.5 (Lazio v Roma, Osijek). Corners kept at Over 8.5 (two sources, ~11 expected). Arsenal v Bournemouth excluded (Arsenal rule). Skipped: Hajduk v Rijeka (derby), Ajax win (injuries, used Ajax shots instead), Bochum U2.5 (contradicts corners/GG). Away wins suggested by scouts are banned. Hibs v Rangers settles at 90 minutes.",
+    tickets: [],
+    acca: { code: "MNWL7G", legs: 6, odds: "3.26", booked: "about 00:00 UK", note: "2 home wins, 3 Over 1.5 and 1 Under 4.5. About a 40% chance." },
+    mid: {
+      code: "LXTMBH", odds: "21.14", booked: "about 00:05 UK", landed: null, results: null,
+      note: "Medium, 9 legs: team shots, corners O8.5, three 2nd-half goals, GG, Over 2.5, home win and a home-team goal line. No fixture shared with the Slate or Mega. About a 6% chance.",
+      legs: [
+        { fx: "Farense v Amarante", comp: "Liga Portugal 2", ko: "11:00", mk: "2nd Half Over 0.5 Goals", odds: "1.28" },
+        { fx: "Zalaegerszeg v Honvéd", comp: "Hungarian NB I", ko: "12:15", mk: "Over 2.5 Goals", odds: "1.74" },
+        { fx: "Bochum v Heidenheim", comp: "2. Bundesliga", ko: "12:30", mk: "Total Corners Over 8.5", odds: "1.31" },
+        { fx: "Arzignano v Dolomiti Bellunesi", comp: "Serie C", ko: "13:30", mk: "2nd Half Over 0.5 Goals", odds: "1.25" },
+        { fx: "Willem II v ADO Den Haag", comp: "Eredivisie", ko: "13:30", mk: "GG (both teams score)", odds: "1.56" },
+        { fx: "Südtirol v Hellas Verona", comp: "Serie B", ko: "14:00", mk: "2nd Half Over 0.5 Goals", odds: "1.25" },
+        { fx: "LASK v Austria Vienna", comp: "Austrian Bundesliga", ko: "16:00", mk: "LASK Over 1.5 Goals", odds: "1.43" },
+        { fx: "Slavia Prague v Liberec", comp: "Czech First League", ko: "17:00", mk: "Home Win", odds: "1.54" },
+        { fx: "Ajax v Cambuur", comp: "Eredivisie", ko: "19:00", mk: "Ajax Total Shots Over 17.5", odds: "1.35" }
+      ]
+    },
+    mega: {
+      code: "QMVB67", odds: "558.38", booked: "00:16 UK", landed: null, results: null,
+      note: "Weekend Mega (mandatory), 12 legs: 4 win/draw & Under 4.5 combos, 4 Over 2.5, 2 GG, 1 Under 2.5, 1 home-team Over 1.5. No fixture shared with the Slate or Medium. A long shot.",
+      legs: [
+        { fx: "Sporting B v Académica", comp: "Liga Portugal 2", ko: "11:00", mk: "GG (both teams score)", odds: "1.70" },
+        { fx: "Lazio v Roma", comp: "Serie A", ko: "11:30", mk: "Home or Draw & Under 4.5", odds: "1.96" },
+        { fx: "Qarabağ v Zira", comp: "Azerbaijan Premier League", ko: "12:00", mk: "Qarabağ Over 1.5 Goals", odds: "1.58" },
+        { fx: "Xamax v Wil", comp: "Swiss Challenge League", ko: "13:00", mk: "Over 2.5 Goals", odds: "1.61" },
+        { fx: "Granada v Girona", comp: "LaLiga 2", ko: "15:15", mk: "GG (both teams score)", odds: "1.81" },
+        { fx: "AZ v NEC", comp: "Eredivisie", ko: "15:45", mk: "Over 2.5 Goals", odds: "1.45" },
+        { fx: "Osijek v Varaždin", comp: "Croatian HNL", ko: "17:00", mk: "Home or Draw & Under 4.5", odds: "1.49" },
+        { fx: "Slovan Bratislava v DAC", comp: "Slovak Superliga", ko: "17:00", mk: "Over 2.5 Goals", odds: "1.56" },
+        { fx: "Real Sociedad v Getafe", comp: "LaLiga", ko: "17:30", mk: "Under 2.5 Goals", odds: "2.10" },
+        { fx: "Rapid Bucharest v UTA Arad", comp: "Romanian Superliga", ko: "18:30", mk: "Home Win & Under 4.5", odds: "2.05" },
+        { fx: "Modena v Catanzaro", comp: "Serie B", ko: "18:30", mk: "Home Win & Under 4.5", odds: "1.73" },
+        { fx: "Hansa Rostock v Verl", comp: "3. Liga", ko: "18:30", mk: "Over 2.5 Goals", odds: "1.45" }
+      ]
+    },
+    results: null
+  },
+  {
     date: "2026-12-12",
     label: "Saturday 12 December 2026",
     built: "Built 02:11 UK (fallback model, 7 scouts + 2 extra Mega scouts)",
