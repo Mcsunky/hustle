@@ -22,3 +22,6 @@ Stoke 1–0 West Brom (LOST; Stoke's recent 2/5 GG was the warning). Preston 1�
 
 ## 2026-12-13 outcome
 Willem II 0–0 ADO (LOST; ADO's 0 away wins was the red flag). Mega: Sporting B 2–3 won, Granada 0–0 Girona LOST. 1/3. Lesson: two promotion rivals (Granada/Girona) played cautiously; avoid GG in tight top-of-table clashes.
+
+## 2026-12-15 outcome
+Doncaster v Oxford GG 1.57: 1–0 (LOST). Oxford's 8-game scoring run ended away at a relegation side. Lesson: strong form runs aren't enough when the away side is a promotion contender that tends to draw tight away games; prefer O1.5 there.

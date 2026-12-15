@@ -25,3 +25,6 @@ Como O1.5 2–1 (won, both goals 2nd half). Kilmarnock O1.5 3–1 (won). Brest O
 
 ## 2026-12-13 outcome
 LASK Over 1.5 at 1.43 won (4–1). Qarabag Over 1.5 at 1.58 won (2–0). s17 cap (1.65) and elite-side filter: 2/2.
+
+## 2026-12-15 outcome
+Not used in slips. Al Ahli O1.5 (1.32) would have won (3–1); Barrow O0.5 void (not played).

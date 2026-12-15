@@ -27,3 +27,6 @@ Slate: Rapid 4–0 (won). Medium: Heerenveen 3–0 (won). Mega: Braunschweig 4�
 
 ## 2026-12-13 outcome
 Slate: Salzburg 2–2 (LOST; the scout flagged 7 absentees and a 1-1 first meeting), Inter 3–3 (LOST; 5 absentees, which yesterday's lesson told us to ignore). Medium: Slavia 1–2 Liberec (LOST; Liberec were 2nd and in form, plus CL fatigue). Combos (s17): Lazio 1X&U4.5 2–1 won, Osijek 1X&U4.5 2–1 won, Modena H&U4.5 1–0 won, Rapid H&U4.5 2–2 LOST (3/4). Lesson: the two lessons conflict, so weigh absentees when the core attackers or defenders are out (Inter: Thuram, Bastoni, Calhanoglu), and prefer 1X&U4.5 over a straight home win at 1.20-1.30 when the side is depleted.
+
+## 2026-12-15 outcome
+Al Ahli v Ettifaq Home & U4.5 1.91: 3–1 (won). Barrow v Forest Green 1X & U4.5: not played (void). Man City v Bradford Home & U4.5 1.78 (goals-scout alt): 5–0 (LOST). Lesson: never use Under 4.5 combos on huge mismatches (home 1.13), even with rotation; a second-string City still scored 5. Combos suit evenly-ish matched games with a favoured home side.

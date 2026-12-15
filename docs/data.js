@@ -22,7 +22,15 @@ window.SLATES = [
     tickets: [],
     acca: { code: "MJ0XWE", legs: 4, odds: "1.98", booked: "about 01:10 UK", note: "4 Over 1.5 legs: Barnsley concede 2+ in their last 8 and MK Dons have scored in every league game; Dunfermline 2nd v a Morton side conceding 1.8 away; Palermo (Serie B leaders) score in nearly every game. About a 60% chance." },
     mid: {
-      code: "VS9FX5", odds: "23.82", booked: "about 01:11 UK", landed: null, results: [],
+      code: "VS9FX5", odds: "23.82", booked: "about 01:11 UK", landed: false, results: [
+        { status: "won", score: "0–1, 12 corners (10+2)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/summary?event=401892157", srcName: "ESPN" },
+        { status: "won", score: "3–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261215", srcName: "ESPN" },
+        { status: "lost", score: "1–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261215", srcName: "ESPN" },
+        { status: "void", score: "not played (postponed/abandoned)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261215", srcName: "ESPN" },
+        { status: "won", score: "2–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261215", srcName: "ESPN" },
+        { status: "lost", score: "5–0 (5 goals)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.league_cup/scoreboard?dates=20261215", srcName: "ESPN" },
+        { status: "won", score: "1–1 at 90 min (Antequera won on penalties)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard?dates=20261215", srcName: "ESPN" }
+      ],
       note: "Medium, 7 legs: two Home & Under 4.5 combos, one 1X & Under 4.5, GG, corners O8.5, Over 1.5 and Under 3.5. No fixture shared with the Slate. About an 8% chance.",
       legs: [
         { fx: "Adelaide United v Brisbane Roar", comp: "A-League", ko: "08:30", mk: "Total Corners Over 8.5", odds: "1.41" },
@@ -35,8 +43,14 @@ window.SLATES = [
       ]
     },
     mega: null,
-    results: {},
-    audit: null
+    results: {
+      1: { status: "won", score: "1–6", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261215", srcName: "ESPN" },
+      2: { status: "won", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261215", srcName: "ESPN" },
+      3: { status: "lost", score: "1–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.2/scoreboard?dates=20261215", srcName: "ESPN" },
+      4: { status: "won", score: "1–1 at 90 min (Bologna won on penalties)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.coppa_italia/scoreboard?dates=20261215", srcName: "ESPN" }
+    },
+    audit: null,
+    settled: "Slate 3/4 (Dunfermline won 1–0, so Over 1.5 lost by one goal). Medium 4/6 + 1 void (Doncaster 1–0 killed GG; Man City 5–0 broke the Under 4.5). Barrow v Forest Green not played (void). Combos 1/2, corners O8.5 won (12)."
   },
   {
     date: "2026-12-13",

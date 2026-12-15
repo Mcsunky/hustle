@@ -26,3 +26,6 @@ Zrinjski 2–0 (both 2H, won), Sampdoria 1–1 2H (won), Palmeiras v Sundowns (L
 
 ## 2026-12-13 outcome
 Farense 0–1 2H (won), Arzignano 0–2 2H (won), Sudtirol v Verona 2H 0–0 (LOST; Sudtirol's tight home defence, 5 conceded in 8, was the warning). 2/3.
+
+## 2026-12-15 outcome
+Not used in slips. Bologna v Palermo 2H O0.5 would have won (2H 0–1).

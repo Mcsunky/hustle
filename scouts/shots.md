@@ -13,3 +13,6 @@ Dortmund v Augsburg Total Shots O26.5 (WON, 29: Dortmund 11, Augsburg 18). Recor
 
 ## 2026-12-13 outcome
 Ajax home shots O17.5 WON (Ajax 21). Record 3 of 6 used legs. The 5-shot buffer held even with Ajax injuries.
+
+## 2026-12-15 outcome
+No pick. (Adelaide had 20 shots and Brisbane 11 per ESPN; the Fox "10.5 avg" figure was wrong, the FootyStats total-attempts figure was closer.)

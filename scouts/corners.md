@@ -22,3 +22,6 @@ Dresden v Cottbus O9.5 (LOST: ESPN shows 3 corners, 2+1, despite both sides aver
 
 ## 2026-12-13 outcome
 Bochum v Heidenheim Over 8.5 WON with 16 (10+6). First win under the s17 rules (O8.5 max, two sources). Record: back on track.
+
+## 2026-12-15 outcome
+Adelaide v Brisbane total corners O8.5 1.41: 12 corners (10+2, ESPN) WON. Two-source O8.5 rule now 2/2.

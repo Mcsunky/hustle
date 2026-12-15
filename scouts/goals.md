@@ -29,3 +29,6 @@ Slate O1.5: Levante 3–3, Fulham 0–2, Wolves 1–1, Sheffield 3–0, Cardiff 
 
 ## 2026-12-13 outcome
 Slate O1.5: Grazer 1–3, Cracovia 1–4, Katowice 5–3 (all won). Hibs v Rangers U4.5 1–3 won (4 goals). Medium: Zalaegerszeg O2.5 2–0 (LOST). Mega O2.5: Slovan 3–0 (won), Xamax 1–1, AZ 0–1, Rostock 1–1 (LOST). Real Sociedad U2.5 2–0 won (Getafe 0 away goals again). Lesson: O2.5 went 1/5 today and is the weakest Mega market; Ekstraklasa/Austrian O1.5 went 3/3.
+
+## 2026-12-15 outcome
+Slate O1.5: Al-Hazm v Al Qadsiah 1–6 (won), Barnsley v MK Dons 1–1 (won), Bologna v Palermo 1–1 at 90 (won), Dunfermline v Morton 1–0 (LOST). Medium: Colchester v Port Vale O1.5 2–1 (won), Antequera v Villarreal U3.5 1–1 at 90 (won). Lesson: Scottish Championship is low-scoring (s17); Dunfermline's 6-0 the game before inflated the read. Keep Scottish O1.5 off the Slate unless both sides concede freely. Also: this scout claimed Barrow "already played 1-0" at 01:00 (false) and Peterborough "postponed" (it was played, 1–4). Never trust status claims; check football.com.
