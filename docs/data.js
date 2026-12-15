@@ -5,6 +5,40 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-12-15",
+    label: "Tuesday 15 December 2026",
+    built: "Built 01:12 UK (fallback model + s17 market menu; 7 scouts, slips built from the scout reports)",
+    comps: [
+      { name: "Saudi Pro League", windows: [ { ko: "14:50 UK", picks: [
+        { n: 1, fx: "Al-Hazm v Al Qadsiah", mk: "Over 1.5 Goals", odds: "1.12" } ] } ] },
+      { name: "League One", windows: [ { ko: "19:45 UK", picks: [
+        { n: 2, fx: "Barnsley v MK Dons", mk: "Over 1.5 Goals", odds: "1.15" } ] } ] },
+      { name: "Scottish Championship", windows: [ { ko: "19:45 UK", picks: [
+        { n: 3, fx: "Dunfermline v Morton", mk: "Over 1.5 Goals", odds: "1.22" } ] } ] },
+      { name: "Coppa Italia", windows: [ { ko: "20:00 UK", picks: [
+        { n: 4, fx: "Bologna v Palermo", mk: "Over 1.5 Goals", odds: "1.26" } ] } ] }
+    ],
+    passes: "Thin Tuesday card, so a short Slate (1.98), below the usual target. No Mega (weekday, fewer than 12 genuine legs). Shots: no pick (sources disagreed, cup rotation). Straight home wins: none had an edge (Man City and Bologna rotating; Kaizer Chiefs out of form). Peterborough v Notts County left out (postponement reports unconfirmed). Two scout claims were rejected as false: a 'result' for Barrow v Forest Green (the game kicks off 19:45) and conflicting league positions for Forest Green. Away-team suggestions from the scouts (banned) ignored. Scouts behind the legs: goals (Slate 2-4, Colchester), home (Al Ahli, Barrow), gg (Doncaster), corners (Adelaide), second-half and goals (Bologna), goals (Antequera U3.5, Man City combo).",
+    tickets: [],
+    acca: { code: "MJ0XWE", legs: 4, odds: "1.98", booked: "about 01:10 UK", note: "4 Over 1.5 legs: Barnsley concede 2+ in their last 8 and MK Dons have scored in every league game; Dunfermline 2nd v a Morton side conceding 1.8 away; Palermo (Serie B leaders) score in nearly every game. About a 60% chance." },
+    mid: {
+      code: "VS9FX5", odds: "23.82", booked: "about 01:11 UK", landed: null, results: [],
+      note: "Medium, 7 legs: two Home & Under 4.5 combos, one 1X & Under 4.5, GG, corners O8.5, Over 1.5 and Under 3.5. No fixture shared with the Slate. About an 8% chance.",
+      legs: [
+        { fx: "Adelaide United v Brisbane Roar", comp: "A-League", ko: "08:30", mk: "Total Corners Over 8.5", odds: "1.41" },
+        { fx: "Al Ahli v Al-Ettifaq", comp: "Saudi Pro League", ko: "17:00", mk: "Home Win & Under 4.5", odds: "1.91" },
+        { fx: "Doncaster v Oxford United", comp: "League One", ko: "19:45", mk: "GG (both teams score)", odds: "1.57" },
+        { fx: "Barrow v Forest Green", comp: "National League", ko: "19:45", mk: "Home or Draw & Under 4.5", odds: "1.46" },
+        { fx: "Colchester v Port Vale", comp: "League Two", ko: "19:45", mk: "Over 1.5 Goals", odds: "1.33" },
+        { fx: "Man City v Bradford", comp: "EFL Cup", ko: "20:00", mk: "Home Win & Under 4.5", odds: "1.78" },
+        { fx: "Antequera v Villarreal", comp: "Copa del Rey", ko: "20:00", mk: "Under 3.5 Goals", odds: "1.63" }
+      ]
+    },
+    mega: null,
+    results: {},
+    audit: null
+  },
+  {
     date: "2026-12-13",
     label: "Sunday 13 December 2026",
     built: "Built 00:16 UK (fallback model + new s17 market menu; 7 scouts, slips built from the scout reports)",
