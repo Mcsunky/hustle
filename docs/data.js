@@ -5,6 +5,43 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-12-17",
+    label: "Thursday 17 December 2026",
+    built: "Built 13:45 UK (fallback model + s17 market menu; 7 scouts, two rerun after API timeouts; slips built from the scout reports). Late because the Mac slept overnight.",
+    comps: [
+      { name: "Azerbaijan Premier League", windows: [ { ko: "14:30 UK", picks: [
+        { n: 1, fx: "Qarabağ v Kapaz", mk: "Home Win", odds: "1.26" } ] } ] },
+      { name: "UEFA Conference League", windows: [ { ko: "20:00 UK", picks: [
+        { n: 2, fx: "Braga v Egnatia", mk: "Over 1.5 Goals", odds: "1.16" },
+        { n: 3, fx: "Panathinaikos v Brighton", mk: "Over 1.5 Goals", odds: "1.21" },
+        { n: 4, fx: "Universitatea Craiova v Copenhagen", mk: "Over 1.5 Goals", odds: "1.29" } ] } ] },
+      { name: "EFL Cup", windows: [ { ko: "20:00 UK", picks: [
+        { n: 5, fx: "Fleetwood v Everton", mk: "Over 1.5 Goals", odds: "1.20" } ] } ] },
+      { name: "Taça de Portugal", windows: [ { ko: "20:45 UK", picks: [
+        { n: 6, fx: "Benfica v Tondela", mk: "Over 1.5 Goals", odds: "1.10" } ] } ] }
+    ],
+    passes: "Final Conference League matchday, so rotation was the key risk: Twente, Atalanta and Gent are already through. No Mega (weekday; the Medium already used the best legs). Rejected: Ajax home shots (16.3 home average, below the 18.5 line); Twente home shots (sources disagreed and they are already qualified); Monaco and Al Hilal (too short); corners in single-leg cup ties. Away wins and away double chances suggested by the scouts are banned and were ignored. Cup legs settle at 90 minutes. Scouts behind the legs: home (Qarabağ, Gent combo), goals (Slate 2-6, Atalanta O2.5, Lugano U3.5), team goals (Ajax, Midtjylland), gg (Cádiz, Wisła Płock), second-half (Andorra).",
+    tickets: [],
+    acca: { code: "JBRF9F", legs: 6, odds: "3.01", booked: "about 12:30 UK", note: "1 home win + 5 Over 1.5. Qarabağ score 2.5 a game at home; Braga need the win v an already-qualified Egnatia; Everton are strong in cups against lower-league sides; Benfica v a second-tier side. About a 45% chance." },
+    mid: {
+      code: "JRTXSJ", odds: "27.73", booked: "about 13:45 UK", landed: null, results: [],
+      note: "Medium, 8 legs: 2 GG, 2 home-team Over 1.5, Over 2.5, Under 3.5, 2nd-half goal and 1X & Under 4.5. No fixture shared with the Slate. About a 6% chance.",
+      legs: [
+        { fx: "Cádiz v Sporting Gijón", comp: "Copa del Rey", ko: "18:00", mk: "GG (both teams score)", odds: "1.85" },
+        { fx: "Andorra v Tenerife", comp: "Copa del Rey", ko: "18:00", mk: "2nd Half Over 0.5 Goals", odds: "1.30" },
+        { fx: "Wisła Płock v Lech Poznań", comp: "Ekstraklasa", ko: "19:00", mk: "GG (both teams score)", odds: "1.53" },
+        { fx: "Ajax v Getafe", comp: "Conference League", ko: "20:00", mk: "Ajax Over 1.5 Goals", odds: "1.47" },
+        { fx: "Atalanta v Mjällby", comp: "Conference League", ko: "20:00", mk: "Over 2.5 Goals", odds: "1.31" },
+        { fx: "Lugano v St Truiden", comp: "Conference League", ko: "20:00", mk: "Under 3.5 Goals", odds: "1.64" },
+        { fx: "Midtjylland v Hajduk Split", comp: "Conference League", ko: "20:00", mk: "Midtjylland Over 1.5 Goals", odds: "1.52" },
+        { fx: "Gent v Brann", comp: "Conference League", ko: "20:00", mk: "Home or Draw & Under 4.5", odds: "1.57" }
+      ]
+    },
+    mega: null,
+    results: {},
+    audit: null
+  },
+  {
     date: "2026-12-15",
     label: "Tuesday 15 December 2026",
     built: "Built 01:12 UK (fallback model + s17 market menu; 7 scouts, slips built from the scout reports)",
