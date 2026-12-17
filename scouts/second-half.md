@@ -29,3 +29,6 @@ Farense 0–1 2H (won), Arzignano 0–2 2H (won), Sudtirol v Verona 2H 0–0 (LO
 
 ## 2026-12-15 outcome
 Not used in slips. Bologna v Palermo 2H O0.5 would have won (2H 0–1).
+
+## 2026-12-17 outcome
+Andorra v Tenerife 2H O0.5 1.30: 2H 0–1 (won).

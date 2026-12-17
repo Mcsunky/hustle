@@ -25,3 +25,6 @@ Bochum v Heidenheim Over 8.5 WON with 16 (10+6). First win under the s17 rules (
 
 ## 2026-12-15 outcome
 Adelaide v Brisbane total corners O8.5 1.41: 12 corners (10+2, ESPN) WON. Two-source O8.5 rule now 2/2.
+
+## 2026-12-17 outcome
+Not used. (Atalanta v Mjallby and Gent v Brann went into slips with other markets.)

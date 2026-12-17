@@ -24,7 +24,16 @@ window.SLATES = [
     tickets: [],
     acca: { code: "JBRF9F", legs: 6, odds: "3.01", booked: "about 12:30 UK", note: "1 home win + 5 Over 1.5. Qarabağ score 2.5 a game at home; Braga need the win v an already-qualified Egnatia; Everton are strong in cups against lower-league sides; Benfica v a second-tier side. About a 45% chance." },
     mid: {
-      code: "JRTXSJ", odds: "27.73", booked: "about 13:45 UK", landed: null, results: [],
+      code: "JRTXSJ", odds: "27.73", booked: "about 13:45 UK", landed: false, results: [
+        { status: "won", score: "1–1 at 90 min (2–4 after extra time)", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:77140704", srcName: "football.com" },
+        { status: "won", score: "1–1 at 90 min (2nd half 0–1; Tenerife won on penalties)", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:77140706", srcName: "football.com" },
+        { status: "unverified", score: "one source reports 1–1; football.com feed frozen; re-check", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:77568300", srcName: "football.com" },
+        { status: "lost", score: "1–2 (Ajax scored 1)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261217", srcName: "ESPN" },
+        { status: "won", score: "4–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261217", srcName: "ESPN" },
+        { status: "won", score: "2–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261217", srcName: "ESPN" },
+        { status: "lost", score: "0–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261217", srcName: "ESPN" },
+        { status: "won", score: "2–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261217", srcName: "ESPN" }
+      ],
       note: "Medium, 8 legs: 2 GG, 2 home-team Over 1.5, Over 2.5, Under 3.5, 2nd-half goal and 1X & Under 4.5. No fixture shared with the Slate. About a 6% chance.",
       legs: [
         { fx: "Cádiz v Sporting Gijón", comp: "Copa del Rey", ko: "18:00", mk: "GG (both teams score)", odds: "1.85" },
@@ -38,8 +47,16 @@ window.SLATES = [
       ]
     },
     mega: null,
-    results: {},
-    audit: null
+    results: {
+      1: { status: "lost", score: "1–1", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:75240810", srcName: "football.com" },
+      2: { status: "won", score: "4–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261217", srcName: "ESPN" },
+      3: { status: "won", score: "1–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261217", srcName: "ESPN" },
+      4: { status: "won", score: "0–3", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261217", srcName: "ESPN" },
+      5: { status: "won", score: "0–4", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.league_cup/scoreboard?dates=20261217", srcName: "ESPN" },
+      6: { status: "won", score: "3–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/por.taca.portugal/scoreboard?dates=20261217", srcName: "ESPN" }
+    },
+    audit: null,
+    settled: "Slate 5/6 (Qarabağ drew 1–1 with Kapaz; all 5 Over 1.5 legs won). Medium 5/8 + 1 unverified (Ajax scored only 1 in a 1–2 loss; Midtjylland 0–0). Wisła Płock v Lech unverified (reported 1–1)."
   },
   {
     date: "2026-12-15",

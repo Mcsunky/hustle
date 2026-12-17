@@ -30,3 +30,6 @@ Slate: Salzburg 2–2 (LOST; the scout flagged 7 absentees and a 1-1 first meeti
 
 ## 2026-12-15 outcome
 Al Ahli v Ettifaq Home & U4.5 1.91: 3–1 (won). Barrow v Forest Green 1X & U4.5: not played (void). Man City v Bradford Home & U4.5 1.78 (goals-scout alt): 5–0 (LOST). Lesson: never use Under 4.5 combos on huge mismatches (home 1.13), even with rotation; a second-string City still scored 5. Combos suit evenly-ish matched games with a favoured home side.
+
+## 2026-12-17 outcome
+Qarabag v Kapaz Home Win 1.26: 1–1 (LOST; Slate's only loss, 5/6). Gent v Brann 1X&U4.5 1.57: 2–0 (won). Lesson: Azerbaijan league home wins at 1.25 still draw; a 9.10 away price does not make a banker. Prefer Qarabag O1.5/team goals only with recent home form, or 1X&U4.5.

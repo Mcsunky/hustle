@@ -28,3 +28,6 @@ LASK Over 1.5 at 1.43 won (4–1). Qarabag Over 1.5 at 1.58 won (2–0). s17 cap
 
 ## 2026-12-15 outcome
 Not used in slips. Al Ahli O1.5 (1.32) would have won (3–1); Barrow O0.5 void (not played).
+
+## 2026-12-17 outcome
+Ajax O1.5 1.47: Ajax 1–2 Getafe (LOST). Midtjylland O1.5 1.52: 0–0 (LOST). Lesson: home team O1.5 v disciplined/desperate opponents on a final matchday failed 0/2; s17 needs the 2.0+ home GPG from the domestic league too, not just a small UECL sample.

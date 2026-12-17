@@ -16,3 +16,6 @@ Ajax home shots O17.5 WON (Ajax 21). Record 3 of 6 used legs. The 5-shot buffer 
 
 ## 2026-12-15 outcome
 No pick. (Adelaide had 20 shots and Brisbane 11 per ESPN; the Fox "10.5 avg" figure was wrong, the FootyStats total-attempts figure was closer.)
+
+## 2026-12-17 outcome
+No pick (both rejected).

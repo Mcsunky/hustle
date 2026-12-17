@@ -32,3 +32,6 @@ Slate O1.5: Grazer 1–3, Cracovia 1–4, Katowice 5–3 (all won). Hibs v Range
 
 ## 2026-12-15 outcome
 Slate O1.5: Al-Hazm v Al Qadsiah 1–6 (won), Barnsley v MK Dons 1–1 (won), Bologna v Palermo 1–1 at 90 (won), Dunfermline v Morton 1–0 (LOST). Medium: Colchester v Port Vale O1.5 2–1 (won), Antequera v Villarreal U3.5 1–1 at 90 (won). Lesson: Scottish Championship is low-scoring (s17); Dunfermline's 6-0 the game before inflated the read. Keep Scottish O1.5 off the Slate unless both sides concede freely. Also: this scout claimed Barrow "already played 1-0" at 01:00 (false) and Peterborough "postponed" (it was played, 1–4). Never trust status claims; check football.com.
+
+## 2026-12-17 outcome
+Slate O1.5 5/5: Braga 4–2, Panathinaikos v Brighton 1–1, Craiova 0–3, Fleetwood v Everton 0–4, Benfica 3–1. Medium: Atalanta O2.5 4–0 (won), Lugano v St Truiden U3.5 2–0 (won). Lesson: UECL/cup O1.5 with a motivated favourite is reliable; Craiova v Copenhagen went the opposite way (away side scored all 3) but O1.5 still landed.

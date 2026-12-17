@@ -25,3 +25,6 @@ Willem II 0–0 ADO (LOST; ADO's 0 away wins was the red flag). Mega: Sporting B
 
 ## 2026-12-15 outcome
 Doncaster v Oxford GG 1.57: 1–0 (LOST). Oxford's 8-game scoring run ended away at a relegation side. Lesson: strong form runs aren't enough when the away side is a promotion contender that tends to draw tight away games; prefer O1.5 there.
+
+## 2026-12-17 outcome
+Cadiz v Gijon GG 1.85: 1–1 at 90 (won). Wisla Plock v Lech GG 1.53: unverified (one source 1–1; football.com feed frozen at H1 0:0). Re-check next run.
