@@ -5,6 +5,26 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-12-18",
+    label: "Friday 18 December 2026",
+    built: "Built 18:55 UK (fallback model). Very late: the Mac slept and most scouts hit API timeouts (home scout failed twice; goals and shots reruns did not finish in time).",
+    comps: [
+      { name: "Eerste Divisie", windows: [ { ko: "19:00 UK", picks: [
+        { n: 1, fx: "Dordrecht v Den Bosch", mk: "Over 1.5 Goals", odds: "1.17" },
+        { n: 2, fx: "MVV v TOP Oss", mk: "Over 1.5 Goals", odds: "1.23" },
+        { n: 3, fx: "NAC Breda v Roda JC", mk: "Over 1.5 Goals", odds: "1.18" } ] } ] },
+      { name: "Bundesliga", windows: [ { ko: "19:30 UK", picks: [
+        { n: 4, fx: "Bayern Munich v Werder Bremen", mk: "Home Win", odds: "1.27" } ] } ] }
+    ],
+    passes: "Short, late Slate (2.16). No Medium: its 19:00 legs (Telstar v Willem II GG, De Graafschap v Heracles O2.5) had kicked off before booking, leaving only 2 legs. No Mega (weekday). Home scout failed twice (API timeouts), so the Slate legs were checked by hand: Dordrecht, Den Bosch and MVV went over 1.5 goals in all of their last 3 (ESPN); NAC and Roda in 2 of 3; Eerste Divisie averages ~3.5 goals a game; Bayern score 3.1 a game at home (team-goals scout). Lecce v Inter and Nuremberg v Osnabrück avoided (GG scout: Lecce 0 goals in 7 v Inter; Osnabrück blanked 4 of last 5). 17 Dec: Wisła Płock v Lech still unverified.",
+    tickets: [],
+    acca: { code: "VR9YVT", legs: 4, odds: "2.16", booked: "about 18:55 UK", note: "3 Eerste Divisie Over 1.5 + Bayern home win. About a 50% chance." },
+    mid: null,
+    mega: null,
+    results: {},
+    audit: null
+  },
+  {
     date: "2026-12-17",
     label: "Thursday 17 December 2026",
     built: "Built 13:45 UK (fallback model + s17 market menu; 7 scouts, two rerun after API timeouts; slips built from the scout reports). Late because the Mac slept overnight.",
