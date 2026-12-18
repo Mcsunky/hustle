@@ -33,3 +33,6 @@ Al Ahli v Ettifaq Home & U4.5 1.91: 3–1 (won). Barrow v Forest Green 1X & U4.5
 
 ## 2026-12-17 outcome
 Qarabag v Kapaz Home Win 1.26: 1–1 (LOST; Slate's only loss, 5/6). Gent v Brann 1X&U4.5 1.57: 2–0 (won). Lesson: Azerbaijan league home wins at 1.25 still draw; a 9.10 away price does not make a banker. Prefer Qarabag O1.5/team goals only with recent home form, or 1X&U4.5.
+
+## 2026-12-18 outcome
+Bayern v Werder Home Win 1.27: 2–0 (won; picked by the main session after the home scout timed out twice, backed by team-goals scout's 3.14 home GPG).

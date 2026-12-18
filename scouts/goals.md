@@ -35,3 +35,6 @@ Slate O1.5: Al-Hazm v Al Qadsiah 1–6 (won), Barnsley v MK Dons 1–1 (won), Bo
 
 ## 2026-12-17 outcome
 Slate O1.5 5/5: Braga 4–2, Panathinaikos v Brighton 1–1, Craiova 0–3, Fleetwood v Everton 0–4, Benfica 3–1. Medium: Atalanta O2.5 4–0 (won), Lugano v St Truiden U3.5 2–0 (won). Lesson: UECL/cup O1.5 with a motivated favourite is reliable; Craiova v Copenhagen went the opposite way (away side scored all 3) but O1.5 still landed.
+
+## 2026-12-18 outcome
+Slate O1.5 3/3 (Eerste Divisie): Dordrecht v Den Bosch 2–2, MVV v TOP Oss 1–6, NAC v Roda 2–0. Lesson: Eerste Divisie O1.5 (league ~3.5 goals/game), checked against each team's last 3 on ESPN, is the most reliable Slate leg type. Keep using it on Fridays.

@@ -28,3 +28,9 @@ Doncaster v Oxford GG 1.57: 1–0 (LOST). Oxford's 8-game scoring run ended away
 
 ## 2026-12-17 outcome
 Cadiz v Gijon GG 1.85: 1–1 at 90 (won). Wisla Plock v Lech GG 1.53: unverified (one source 1–1; football.com feed frozen at H1 0:0). Re-check next run.
+
+## 2026-12-17 correction
+Wisla Plock v Lech GG: 1–1 confirmed (won). GG went 2/2 on 17 Dec.
+
+## 2026-12-18 outcome
+Not booked (Medium skipped: legs kicked off before the late booking).

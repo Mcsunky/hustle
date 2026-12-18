@@ -21,8 +21,14 @@ window.SLATES = [
     acca: { code: "VR9YVT", legs: 4, odds: "2.16", booked: "about 18:55 UK", note: "3 Eerste Divisie Over 1.5 + Bayern home win. About a 50% chance." },
     mid: null,
     mega: null,
-    results: {},
-    audit: null
+    results: {
+      1: { status: "won", score: "2–2", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261218", srcName: "ESPN" },
+      2: { status: "won", score: "1–6", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261218", srcName: "ESPN" },
+      3: { status: "won", score: "2–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261218", srcName: "ESPN" },
+      4: { status: "won", score: "2–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261218", srcName: "ESPN" }
+    },
+    audit: null,
+    settled: "Slate LANDED 4/4 (Dordrecht 2–2, MVV 1–6, NAC 2–0, Bayern 2–0). First Slate landed since 12 Dec's near-miss run."
   },
   {
     date: "2026-12-17",
@@ -47,7 +53,7 @@ window.SLATES = [
       code: "JRTXSJ", odds: "27.73", booked: "about 13:45 UK", landed: false, results: [
         { status: "won", score: "1–1 at 90 min (2–4 after extra time)", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:77140704", srcName: "football.com" },
         { status: "won", score: "1–1 at 90 min (2nd half 0–1; Tenerife won on penalties)", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:77140706", srcName: "football.com" },
-        { status: "unverified", score: "one source reports 1–1; football.com feed frozen; re-check", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:77568300", srcName: "football.com" },
+        { status: "won", score: "1–1 (confirmed 18 Dec)", src: "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:77568300", srcName: "football.com" },
         { status: "lost", score: "1–2 (Ajax scored 1)", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261217", srcName: "ESPN" },
         { status: "won", score: "4–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261217", srcName: "ESPN" },
         { status: "won", score: "2–0", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261217", srcName: "ESPN" },
@@ -76,7 +82,7 @@ window.SLATES = [
       6: { status: "won", score: "3–1", src: "https://site.api.espn.com/apis/site/v2/sports/soccer/por.taca.portugal/scoreboard?dates=20261217", srcName: "ESPN" }
     },
     audit: null,
-    settled: "Slate 5/6 (Qarabağ drew 1–1 with Kapaz; all 5 Over 1.5 legs won). Medium 5/8 + 1 unverified (Ajax scored only 1 in a 1–2 loss; Midtjylland 0–0). Wisła Płock v Lech unverified (reported 1–1)."
+    settled: "Slate 5/6 (Qarabağ drew 1–1 with Kapaz; all 5 Over 1.5 legs won). Medium 6/8 (Ajax scored only 1 in a 1–2 loss; Midtjylland 0–0). Wisła Płock v Lech 1–1 confirmed on 18 Dec."
   },
   {
     date: "2026-12-15",
