@@ -34,3 +34,6 @@ Wisla Plock v Lech GG: 1–1 confirmed (won). GG went 2/2 on 17 Dec.
 
 ## 2026-12-18 outcome
 Not booked (Medium skipped: legs kicked off before the late booking).
+
+## 2026-12-19 outcome
+GG 3/5: Mainz v Cologne 2–2, Cercle v Zulte 3–3, Hibs v St Johnstone 2–2 won; Birmingham 0–2 West Ham and Roma 0–3 Juventus lost (home side blanked). 1X & U4.5 2/3: Liverpool 2–1 won; Lommel 3–3 and Brentford 1–4 lost. Lesson: in big games (Roma v Juve) GG fails when the away side is the stronger defence; and U4.5 combos are only safe for low-scoring sides, not open Belgian games like Lommel.

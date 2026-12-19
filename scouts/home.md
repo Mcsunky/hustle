@@ -36,3 +36,6 @@ Qarabag v Kapaz Home Win 1.26: 1–1 (LOST; Slate's only loss, 5/6). Gent v Bran
 
 ## 2026-12-18 outcome
 Bayern v Werder Home Win 1.27: 2–0 (won; picked by the main session after the home scout timed out twice, backed by team-goals scout's 3.14 home GPG).
+
+## 2026-12-19 outcome
+Galatasaray v Alanyaspor 1–1 (Slate, lost at 1.22). Augsburg 3–2 Paderborn, Stockport 2–0 MK Dons, Southampton 3–2 Blackburn won; Almere 0–1 Vitesse lost. Lesson: big Süper Lig home favourites can still draw against low blocks; a 1.22 home win is not a "banker". Prefer O1.5 or Home & O1.5 checks for these. Eerste Divisie home wins remain risky (draw/upset rate high).

@@ -26,7 +26,7 @@ window.SLATES = [
     tickets: [],
     acca: { code: "TDJGQ8", legs: 7, odds: "3.07", booked: "before 01:20 UK", note: "6 Over 1.5 + Galatasaray home win. About a 35-40% chance." },
     mid: {
-      code: "VTRA4L", odds: "22.31", booked: "before 01:20 UK", landed: null, results: [],
+      code: "VTRA4L", odds: "22.31", booked: "before 01:20 UK", landed: false, results: [{"status": "won", "score": "1–4; corners 11–8 = 19 (ESPN and Scorestrike agree)", "src": "https://www.espn.com.sg/football/match/_/gameId/401885019", "srcName": "ESPN"}, {"status": "won", "score": "1–1 (2nd half 0–1)", "src": "https://www.football.com/ng/sport/football/x/x/x_vs_y/sr:match:73093244", "srcName": "football.com"}, {"status": "won", "score": "4–1", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219", "srcName": "ESPN"}, {"status": "won", "score": "3–2", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219", "srcName": "ESPN"}, {"status": "won", "score": "2–2", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219", "srcName": "ESPN"}, {"status": "won", "score": "2–0", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261219", "srcName": "ESPN"}, {"status": "won", "score": "2–1", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261219", "srcName": "ESPN"}, {"status": "lost", "score": "3–3 (6 goals)", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261219", "srcName": "ESPN"}],
       note: "Medium, 8 legs: 2 home wins, 2 home-or-draw & Under 4.5, GG, home-team Over 1.5, corners O8.5 and a 2nd-half goal. No fixture shared with the Slate or Mega. About a 7% chance.",
       legs: [
         { fx: "St Pauli v Hertha", comp: "2. Bundesliga", ko: "12:00", mk: "Total Corners Over 8.5", odds: "1.37" },
@@ -40,7 +40,7 @@ window.SLATES = [
       ]
     },
     mega: {
-      code: "PVLSEA", odds: "411.81", booked: "before 01:20 UK", landed: null, results: [],
+      code: "PVLSEA", odds: "411.81", booked: "before 01:20 UK", landed: false, results: [{"status": "won", "score": "3–4", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261219", "srcName": "ESPN"}, {"status": "lost", "score": "0–2", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261219", "srcName": "ESPN"}, {"status": "lost", "score": "1–4", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261219", "srcName": "ESPN"}, {"status": "won", "score": "3–2", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261219", "srcName": "ESPN"}, {"status": "won", "score": "1–0", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261219", "srcName": "ESPN"}, {"status": "won", "score": "2–2", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?dates=20261219", "srcName": "ESPN"}, {"status": "lost", "score": "1–1", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261219", "srcName": "ESPN"}, {"status": "won", "score": "2–2 (OneFootball; football.com agrees)", "src": "https://onefootball.com/en/match/2690907", "srcName": "OneFootball"}, {"status": "won", "score": "3–3", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261219", "srcName": "ESPN"}, {"status": "won", "score": "1–2", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261219", "srcName": "ESPN"}, {"status": "lost", "score": "0–1", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261219", "srcName": "ESPN"}, {"status": "lost", "score": "0–3", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219", "srcName": "ESPN"}],
       note: "Weekend Mega (mandatory), 12 legs: 4 GG, 4 Over 2.5, 2 home wins, 1 Under 2.5, 1 home-or-draw & Under 4.5. No fixture shared with the Slate or Medium. A long shot (well under 1%).",
       legs: [
         { fx: "Karlsruhe v Dynamo Dresden", comp: "2. Bundesliga", ko: "12:00", mk: "Over 2.5 Goals", odds: "1.56" },
@@ -57,8 +57,9 @@ window.SLATES = [
         { fx: "Roma v Juventus", comp: "Serie A", ko: "19:45", mk: "GG (both teams score)", odds: "1.63" }
       ]
     },
-    results: {},
-    audit: null
+    results: {"1": {"status": "won", "score": "1–1", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261219", "srcName": "ESPN"}, "2": {"status": "won", "score": "2–3", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261219", "srcName": "ESPN"}, "3": {"status": "won", "score": "1–1", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219", "srcName": "ESPN"}, "4": {"status": "won", "score": "2–1", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261219", "srcName": "ESPN"}, "5": {"status": "won", "score": "1–1", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261219", "srcName": "ESPN"}, "6": {"status": "lost", "score": "1–1", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261219", "srcName": "ESPN"}, "7": {"status": "lost", "score": "0–0", "src": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261219", "srcName": "ESPN"}},
+    audit: null,
+    settled: "Slate 5/7: five of six Over 1.5 legs won (Utrecht v Heerenveen finished 0–0) and Galatasaray drew 1–1 with Alanyaspor. Medium 7/8 (only Lommel 3–3 broke Under 4.5). Mega 7/12 (Almere lost, Birmingham and Roma failed to score, Waasland 1–1, Brentford 1–4)."
   },
   {
     date: "2026-12-18",

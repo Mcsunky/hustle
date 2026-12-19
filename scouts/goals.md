@@ -38,3 +38,6 @@ Slate O1.5 5/5: Braga 4–2, Panathinaikos v Brighton 1–1, Craiova 0–3, Flee
 
 ## 2026-12-18 outcome
 Slate O1.5 3/3 (Eerste Divisie): Dordrecht v Den Bosch 2–2, MVV v TOP Oss 1–6, NAC v Roda 2–0. Lesson: Eerste Divisie O1.5 (league ~3.5 goals/game), checked against each team's last 3 on ESPN, is the most reliable Slate leg type. Keep using it on Fridays.
+
+## 2026-12-19 outcome
+Slate O1.5 5/6: Wolfsburg v Bielefeld 1–1, Bochum v Magdeburg 2–3, Elversberg v HSV 1–1, Man City v Hull 2–1, Bournemouth v Coventry 1–1 won; Utrecht v Heerenveen 0–0 lost. Mega O2.5 3/4: Lausanne 2–2, Karlsruhe 3–4, Fortuna v Sparta 1–2 won; Waasland v Mechelen 1–1 lost. U2.5 Boro v Portsmouth 1–0 won. Lesson: three O1.5 legs only just landed at 2 goals. The Eredivisie late kickoff between two mid-table sides was the weak leg; prefer O1.5 where both teams average 1.4+ scored.

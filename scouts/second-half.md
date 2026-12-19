@@ -32,3 +32,6 @@ Not used in slips. Bologna v Palermo 2H O0.5 would have won (2H 0–1).
 
 ## 2026-12-17 outcome
 Andorra v Tenerife 2H O0.5 1.30: 2H 0–1 (won).
+
+## 2026-12-19 outcome
+Carrarese v Avellino 2H O0.5: 2nd half 0–1, won.

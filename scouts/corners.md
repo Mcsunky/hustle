@@ -28,3 +28,6 @@ Adelaide v Brisbane total corners O8.5 1.41: 12 corners (10+2, ESPN) WON. Two-so
 
 ## 2026-12-17 outcome
 Not used. (Atalanta v Mjallby and Gent v Brann went into slips with other markets.)
+
+## 2026-12-19 outcome
+St Pauli v Hertha O8.5: 19 corners (11–8; ESPN and Scorestrike), won easily.
