@@ -5,6 +5,62 @@
    - audit: the previous day's settlement (picks, tickets, lessons). settled: one-line summary once the day is audited. */
 window.SLATES = [
   {
+    date: "2026-12-19",
+    label: "Saturday 19 December 2026",
+    built: "Built about 01:20 UK (fallback model + s17 market menu; 7 scouts all reported; slips cross-checked against ESPN form data)",
+    comps: [
+      { name: "2. Bundesliga", windows: [ { ko: "12:00 UK", picks: [
+        { n: 1, fx: "Wolfsburg v Arminia Bielefeld", mk: "Over 1.5 Goals", odds: "1.22" } ] }, { ko: "19:30 UK", picks: [
+        { n: 2, fx: "Bochum v Magdeburg", mk: "Over 1.5 Goals", odds: "1.18" } ] } ] },
+      { name: "Bundesliga", windows: [ { ko: "14:30 UK", picks: [
+        { n: 3, fx: "Elversberg v Hamburger SV", mk: "Over 1.5 Goals", odds: "1.16" } ] } ] },
+      { name: "Premier League", windows: [ { ko: "15:00 UK", picks: [
+        { n: 4, fx: "Man City v Hull City", mk: "Over 1.5 Goals", odds: "1.12" },
+        { n: 5, fx: "Bournemouth v Coventry", mk: "Over 1.5 Goals", odds: "1.17" } ] } ] },
+      { name: "Süper Lig", windows: [ { ko: "16:00 UK", picks: [
+        { n: 6, fx: "Galatasaray v Alanyaspor", mk: "Home Win", odds: "1.22" } ] } ] },
+      { name: "Eredivisie", windows: [ { ko: "20:00 UK", picks: [
+        { n: 7, fx: "Utrecht v Heerenveen", mk: "Over 1.5 Goals", odds: "1.15" } ] } ] }
+    ],
+    passes: "Weekend Mega booked (mandatory). Slate Over 1.5 legs and several Mega legs were checked against ESPN last-8 form data, not just the scouts. Shots: no pick. Rejected: VVV Venlo O1.5 (scout claimed 3.0 home goals a game; ESPN shows 2 home goals in their last 3); Charleroi v Genk GG (Genk GG in 1 of 5); Konyaspor (poor home record); Man City Home & Under 4.5 (mismatch lesson from Man City 5-0). The goals scout wrongly claimed the Bundesliga/Eredivisie games were virtual-only (real ids confirmed). Away wins suggested by scouts (Girona, Südtirol) are banned. Sources: home scout (Galatasaray, Augsburg, Stockport, Southampton, Almere), goals scout (Wolfsburg, Bochum, Lausanne), team goals (Leverkusen), corners (St Pauli), second half (Carrarese), GG scout (Mainz, Birmingham, Cercle, Roma; Liverpool, Lommel and Brentford combos), ESPN form checks in the main session (Man City, Bournemouth, Utrecht, Elversberg, Karlsruhe, Waasland, Fortuna, Hibs, Middlesbrough U2.5).",
+    tickets: [],
+    acca: { code: "TDJGQ8", legs: 7, odds: "3.07", booked: "before 01:20 UK", note: "6 Over 1.5 + Galatasaray home win. About a 35-40% chance." },
+    mid: {
+      code: "VTRA4L", odds: "22.31", booked: "before 01:20 UK", landed: null, results: [],
+      note: "Medium, 8 legs: 2 home wins, 2 home-or-draw & Under 4.5, GG, home-team Over 1.5, corners O8.5 and a 2nd-half goal. No fixture shared with the Slate or Mega. About a 7% chance.",
+      legs: [
+        { fx: "St Pauli v Hertha", comp: "2. Bundesliga", ko: "12:00", mk: "Total Corners Over 8.5", odds: "1.37" },
+        { fx: "Carrarese v Avellino", comp: "Serie B", ko: "14:00", mk: "2nd Half Over 0.5 Goals", odds: "1.27" },
+        { fx: "Leverkusen v Frankfurt", comp: "Bundesliga", ko: "14:30", mk: "Leverkusen Over 1.5 Goals", odds: "1.25" },
+        { fx: "Augsburg v Paderborn", comp: "Bundesliga", ko: "14:30", mk: "Home Win", odds: "1.62" },
+        { fx: "Mainz v Cologne", comp: "Bundesliga", ko: "14:30", mk: "GG (both teams score)", odds: "1.54" },
+        { fx: "Stockport v MK Dons", comp: "League One", ko: "15:00", mk: "Home Win", odds: "1.69" },
+        { fx: "Liverpool v Tottenham", comp: "Premier League", ko: "17:30", mk: "Home or Draw & Under 4.5", odds: "1.54" },
+        { fx: "Lommel v La Louvière", comp: "Belgian Pro League", ko: "19:45", mk: "Home or Draw & Under 4.5", odds: "1.58" }
+      ]
+    },
+    mega: {
+      code: "PVLSEA", odds: "411.81", booked: "before 01:20 UK", landed: null, results: [],
+      note: "Weekend Mega (mandatory), 12 legs: 4 GG, 4 Over 2.5, 2 home wins, 1 Under 2.5, 1 home-or-draw & Under 4.5. No fixture shared with the Slate or Medium. A long shot (well under 1%).",
+      legs: [
+        { fx: "Karlsruhe v Dynamo Dresden", comp: "2. Bundesliga", ko: "12:00", mk: "Over 2.5 Goals", odds: "1.56" },
+        { fx: "Birmingham v West Ham", comp: "Championship", ko: "12:30", mk: "GG (both teams score)", odds: "1.65" },
+        { fx: "Brentford v Newcastle", comp: "Premier League", ko: "12:30", mk: "Home or Draw & Under 4.5", odds: "1.55" },
+        { fx: "Southampton v Blackburn", comp: "Championship", ko: "15:00", mk: "Home Win", odds: "1.65" },
+        { fx: "Middlesbrough v Portsmouth", comp: "Championship", ko: "15:00", mk: "Under 2.5 Goals", odds: "2.10" },
+        { fx: "Hibernian v St Johnstone", comp: "Scottish Premiership", ko: "15:00", mk: "GG (both teams score)", odds: "1.64" },
+        { fx: "Waasland-Beveren v Mechelen", comp: "Belgian Pro League", ko: "15:00", mk: "Over 2.5 Goals", odds: "1.66" },
+        { fx: "Lausanne v St Gallen", comp: "Swiss Super League", ko: "17:00", mk: "Over 2.5 Goals", odds: "1.56" },
+        { fx: "Cercle Brugge v Zulte Waregem", comp: "Belgian Pro League", ko: "17:15", mk: "GG (both teams score)", odds: "1.60" },
+        { fx: "Fortuna Sittard v Sparta Rotterdam", comp: "Eredivisie", ko: "17:45", mk: "Over 2.5 Goals", odds: "1.65" },
+        { fx: "Almere City v Vitesse", comp: "Eerste Divisie", ko: "19:00", mk: "Home Win", odds: "1.63" },
+        { fx: "Roma v Juventus", comp: "Serie A", ko: "19:45", mk: "GG (both teams score)", odds: "1.63" }
+      ]
+    },
+    results: {},
+    audit: null
+  },
+  {
     date: "2026-12-18",
     label: "Friday 18 December 2026",
     built: "Built 18:55 UK (fallback model). Very late: the Mac slept and most scouts hit API timeouts (home scout failed twice; goals and shots reruns did not finish in time).",
